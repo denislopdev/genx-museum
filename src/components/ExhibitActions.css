@@ -1,0 +1,25 @@
+.exhibit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  position: sticky;
+  bottom: calc(0.75rem + var(--safe-bottom));
+  z-index: 20;
+  padding: 0.65rem;
+  margin-top: 1rem;
+  background: rgba(20, 15, 12, 0.92);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  backdrop-filter: blur(8px);
+}
+
+.exhibit-actions .btn {
+  flex: 1 1 120px;
+  min-height: 48px;
+  font-size: 1rem;
+}
+
+.exhibit-actions .btn.is-on {
+  border-color: var(--accent);
+  color: var(--accent-soft);
+}

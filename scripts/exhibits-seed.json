@@ -1,0 +1,7173 @@
+[
+  {
+    "id": "rubiks-cube",
+    "slug": "rubiks-cube",
+    "name": "Rubik's Cube",
+    "category": "toys",
+    "introductionYear": 1980,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "other",
+      "united-states",
+      "united-kingdom",
+      "germany",
+      "france",
+      "canada",
+      "japan"
+    ],
+    "description": "Ernő Rubik's colorful 3×3 puzzle became a worldwide craze after its international launch, filling bedrooms and schoolbags through the 1980s.",
+    "commonsFile": "Rubik's_cube.svg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Rubik%27s_Cube",
+    "tags": [
+      "puzzle",
+      "toy"
+    ]
+  },
+  {
+    "id": "hot-wheels-car",
+    "slug": "hot-wheels-car",
+    "name": "Hot Wheels Die-Cast Car",
+    "category": "toys",
+    "introductionYear": 1968,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Mattel's miniature die-cast cars and orange track sets were a staple of Gen X playrooms long after their late-1960s debut.",
+    "commonsFile": "Hot_Wheels_car.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Hot_Wheels",
+    "tags": [
+      "cars",
+      "die-cast"
+    ]
+  },
+  {
+    "id": "barbie-doll",
+    "slug": "barbie-doll",
+    "name": "Barbie Doll",
+    "category": "toys",
+    "introductionYear": 1959,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "france",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Barbie's fashion-doll world remained a defining toy for many children across the late 1970s and 1980s.",
+    "commonsFile": "Barbie_doll.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Barbie",
+    "tags": [
+      "doll"
+    ]
+  },
+  {
+    "id": "stretch-armstrong",
+    "slug": "stretch-armstrong",
+    "name": "Stretch Armstrong",
+    "category": "toys",
+    "introductionYear": 1976,
+    "commonYears": [
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Kenner's stretchable action figure invited kids to pull, twist, and reshape a gel-filled hero.",
+    "commonsFile": "Stretch_Armstrong.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Stretch_Armstrong",
+    "tags": [
+      "action-figure"
+    ]
+  },
+  {
+    "id": "transformers-optimus",
+    "slug": "transformers-optimus",
+    "name": "Transformers Action Figure",
+    "category": "toys",
+    "introductionYear": 1984,
+    "commonYears": [
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "canada",
+      "united-kingdom",
+      "france",
+      "worldwide"
+    ],
+    "description": "Hasbro's Transformers robots-in-disguise line, launched from Takara designs, reshaped mid-1980s toy culture.",
+    "commonsFile": "Transformers_Optimus_Prime.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Transformers_(toy_line)",
+    "tags": [
+      "robot",
+      "action-figure"
+    ]
+  },
+  {
+    "id": "lego-bricks",
+    "slug": "lego-bricks",
+    "name": "LEGO Bricks",
+    "category": "toys",
+    "introductionYear": 1958,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "germany",
+      "united-kingdom",
+      "united-states",
+      "canada",
+      "france",
+      "japan"
+    ],
+    "description": "Interlocking plastic bricks remained a cornerstone of creative play throughout Gen X childhoods.",
+    "commonsFile": "Lego_bricks.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Lego",
+    "tags": [
+      "building"
+    ]
+  },
+  {
+    "id": "cabbage-patch-kids",
+    "slug": "cabbage-patch-kids",
+    "name": "Cabbage Patch Kids",
+    "category": "toys",
+    "introductionYear": 1982,
+    "commonYears": [
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Soft-sculpture dolls with adoption certificates sparked holiday store rushes in the early 1980s.",
+    "commonsFile": "Cabbage_Patch_Kids.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Cabbage_Patch_Kids",
+    "tags": [
+      "doll"
+    ]
+  },
+  {
+    "id": "my-little-pony",
+    "slug": "my-little-pony",
+    "name": "My Little Pony",
+    "category": "toys",
+    "introductionYear": 1983,
+    "commonYears": [
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "france",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Hasbro's colorful ponies and accompanying cartoons defined mid-1980s play for many children.",
+    "commonsFile": "My_Little_Pony.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/My_Little_Pony",
+    "tags": [
+      "pony"
+    ]
+  },
+  {
+    "id": "he-man",
+    "slug": "he-man",
+    "name": "He-Man Action Figure",
+    "category": "toys",
+    "introductionYear": 1982,
+    "commonYears": [
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "france",
+      "worldwide"
+    ],
+    "description": "Masters of the Universe figures brought Castle Grayskull into living rooms across the early 1980s.",
+    "commonsFile": "He-Man.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/He-Man",
+    "tags": [
+      "action-figure"
+    ]
+  },
+  {
+    "id": "g-i-joe",
+    "slug": "g-i-joe",
+    "name": "G.I. Joe Figure",
+    "category": "toys",
+    "introductionYear": 1982,
+    "commonYears": [
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "The 3.75-inch Real American Hero relaunch made G.I. Joe a major 1980s action-figure franchise.",
+    "commonsFile": "GI_Joe.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/G.I._Joe",
+    "tags": [
+      "action-figure"
+    ]
+  },
+  {
+    "id": "view-master",
+    "slug": "view-master",
+    "name": "View-Master",
+    "category": "toys",
+    "introductionYear": 1939,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Stereoscopic reel viewers kept delivering 3D postcard scenes and movie stills into Gen X bedrooms.",
+    "commonsFile": "View-Master.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/View-Master",
+    "tags": [
+      "viewer"
+    ]
+  },
+  {
+    "id": "silly-putty",
+    "slug": "silly-putty",
+    "name": "Silly Putty",
+    "category": "toys",
+    "introductionYear": 1950,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "The bouncing, stretching putty in its plastic egg remained a classic impulse toy for decades.",
+    "commonsFile": "Silly_Putty.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Silly_Putty",
+    "tags": [
+      "putty"
+    ]
+  },
+  {
+    "id": "frisbee",
+    "slug": "frisbee",
+    "name": "Frisbee",
+    "category": "outdoor-games",
+    "introductionYear": 1957,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "other",
+      "worldwide"
+    ],
+    "description": "Flying discs turned parks, beaches, and schoolyards into casual games of throw and catch.",
+    "commonsFile": "Frisbee.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Frisbee",
+    "tags": [
+      "disc"
+    ]
+  },
+  {
+    "id": "hula-hoop",
+    "slug": "hula-hoop",
+    "name": "Hula Hoop",
+    "category": "outdoor-games",
+    "introductionYear": 1958,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Plastic hoops spun around waists on playgrounds long after the original late-1950s fad.",
+    "commonsFile": "Hula_Hoop.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Hula_hoop",
+    "tags": [
+      "hoop"
+    ]
+  },
+  {
+    "id": "skateboard",
+    "slug": "skateboard",
+    "name": "Skateboard",
+    "category": "outdoor-games",
+    "introductionYear": 1950,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Urethane wheels and backyard ramps fueled skate culture that Gen X kids rode through the 1970s–90s.",
+    "commonsFile": "Skateboard.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Skateboarding",
+    "tags": [
+      "skate"
+    ]
+  },
+  {
+    "id": "jump-rope",
+    "slug": "jump-rope",
+    "name": "Jump Rope",
+    "category": "outdoor-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Skipping ropes and playground chants were everyday fixtures of elementary-school recesses.",
+    "commonsFile": "Jump_rope.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Skipping_rope",
+    "tags": [
+      "recess"
+    ]
+  },
+  {
+    "id": "marbles",
+    "slug": "marbles",
+    "name": "Marbles",
+    "category": "outdoor-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "united-kingdom",
+      "canada"
+    ],
+    "description": "Glass marble games filled schoolyard circles and coat pockets with colorful spheres.",
+    "commonsFile": "Marbles.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Marbles_(toy)",
+    "tags": [
+      "glass"
+    ]
+  },
+  {
+    "id": "yo-yo",
+    "slug": "yo-yo",
+    "name": "Yo-Yo",
+    "category": "toys",
+    "introductionYear": 1928,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "japan",
+      "worldwide"
+    ],
+    "description": "String-powered yo-yos returned in waves of playground popularity across Gen X years.",
+    "commonsFile": "Yo-yo.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Yo-yo",
+    "tags": [
+      "skill-toy"
+    ]
+  },
+  {
+    "id": "walkman",
+    "slug": "sony-walkman",
+    "name": "Sony Walkman",
+    "category": "music",
+    "introductionYear": 1979,
+    "commonYears": [
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "germany",
+      "france",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Sony's portable cassette player made personal headphones a public soundtrack for a generation.",
+    "commonsFile": "Sony_Walkman_TPS-L2.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Walkman",
+    "tags": [
+      "cassette",
+      "portable"
+    ]
+  },
+  {
+    "id": "boombox",
+    "slug": "boombox",
+    "name": "Boombox",
+    "category": "music",
+    "introductionYear": 1976,
+    "commonYears": [
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "united-kingdom",
+      "france",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Large portable cassette radios brought shared music to streets, parks, and bedrooms.",
+    "commonsFile": "Boombox.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Boombox",
+    "tags": [
+      "radio",
+      "cassette"
+    ]
+  },
+  {
+    "id": "cassette-tape",
+    "slug": "cassette-tape",
+    "name": "Compact Cassette",
+    "category": "music",
+    "introductionYear": 1963,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Philips' compact cassette became the everyday medium for albums, mixtapes, and answering machines.",
+    "commonsFile": "Compact_Cassette_logo.svg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Compact_Cassette",
+    "tags": [
+      "tape"
+    ]
+  },
+  {
+    "id": "vinyl-lp",
+    "slug": "vinyl-lp",
+    "name": "Vinyl LP Record",
+    "category": "music",
+    "introductionYear": 1948,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Long-playing vinyl records remained the primary album format in homes through much of the 1970s and 1980s.",
+    "commonsFile": "Vinyl_LP.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/LP_record",
+    "tags": [
+      "vinyl"
+    ]
+  },
+  {
+    "id": "compact-disc",
+    "slug": "compact-disc",
+    "name": "Compact Disc",
+    "category": "music",
+    "introductionYear": 1982,
+    "commonYears": [
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "germany",
+      "united-kingdom",
+      "france",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Digital CDs began replacing vinyl and cassettes in living-room stereos during the mid-to-late 1980s.",
+    "commonsFile": "CD_icon.svg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Compact_disc",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "record-player",
+    "slug": "record-player",
+    "name": "Record Player",
+    "category": "music",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Turntables and stereo consoles were the living-room heart of listening before CDs took over.",
+    "commonsFile": "Turntable.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Phonograph",
+    "tags": [
+      "turntable"
+    ]
+  },
+  {
+    "id": "headphones-80s",
+    "slug": "headphones-1980s",
+    "name": "Stereo Headphones",
+    "category": "music",
+    "introductionYear": 1979,
+    "commonYears": [
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "japan",
+      "united-states"
+    ],
+    "description": "Foam-padded portable headphones paired with Walkmans and home stereos for private listening.",
+    "commonsFile": "Headphones_icon.svg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Headphones",
+    "tags": [
+      "audio"
+    ]
+  },
+  {
+    "id": "mixtape",
+    "slug": "mixtape",
+    "name": "Mixtape",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Hand-recorded cassette compilations were love letters, party playlists, and friendship currency.",
+    "commonsFile": "Cassette_tape_mixtape.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Mixtape",
+    "tags": [
+      "cassette",
+      "teen"
+    ]
+  },
+  {
+    "id": "crt-television",
+    "slug": "crt-television",
+    "name": "CRT Television",
+    "category": "television",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Bulky cathode-ray tube sets glowed in living rooms before flat panels existed.",
+    "commonsFile": "CRT_television.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+    "tags": [
+      "tv"
+    ]
+  },
+  {
+    "id": "vcr",
+    "slug": "vcr",
+    "name": "VCR",
+    "category": "television",
+    "introductionYear": 1976,
+    "commonYears": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "germany",
+      "france",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Videocassette recorders let families time-shift TV and pause rented movies at home.",
+    "commonsFile": "VHS_VCR.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Videocassette_recorder",
+    "tags": [
+      "vhs"
+    ]
+  },
+  {
+    "id": "vhs-tape",
+    "slug": "vhs-tape",
+    "name": "VHS Cassette",
+    "category": "movies",
+    "introductionYear": 1976,
+    "commonYears": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "japan",
+      "united-states"
+    ],
+    "description": "VHS cassettes filled rental shelves and family cabinets as the dominant home-video format.",
+    "commonsFile": "VHS_cassette.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/VHS",
+    "tags": [
+      "video"
+    ]
+  },
+  {
+    "id": "remote-control",
+    "slug": "tv-remote",
+    "name": "TV Remote Control",
+    "category": "television",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Infrared remotes ended trips to the set and became couch-side essentials.",
+    "commonsFile": "Remote_control.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Remote_control",
+    "tags": [
+      "tv"
+    ]
+  },
+  {
+    "id": "antenna-tv",
+    "slug": "rabbit-ears",
+    "name": "Rabbit-Ear Antenna",
+    "category": "television",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Indoor dipole antennas were adjusted endlessly to clear up broadcast snow.",
+    "commonsFile": "Television_antenna_rabbit_ears.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Television_antenna",
+    "tags": [
+      "broadcast"
+    ]
+  },
+  {
+    "id": "laserdisc",
+    "slug": "laserdisc",
+    "name": "LaserDisc",
+    "category": "movies",
+    "introductionYear": 1978,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom"
+    ],
+    "description": "Large optical video discs offered higher quality than VHS for early home cinephiles.",
+    "commonsFile": "LaserDisc.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/LaserDisc",
+    "tags": [
+      "optical"
+    ]
+  },
+  {
+    "id": "movie-poster-standee",
+    "slug": "video-rental-shelf",
+    "name": "Video Rental Shelf",
+    "category": "movies",
+    "introductionYear": 1980,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Neighborhood video stores lined walls with VHS boxes that defined Friday-night rituals.",
+    "commonsFile": "Video_rental_store.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Video_rental_shop",
+    "tags": [
+      "rental"
+    ]
+  },
+  {
+    "id": "commodore-64",
+    "slug": "commodore-64",
+    "name": "Commodore 64",
+    "category": "computers",
+    "introductionYear": 1982,
+    "commonYears": [
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "france",
+      "worldwide"
+    ],
+    "description": "The best-selling home computer of its era powered games, BASIC homework, and early demoscene culture.",
+    "commonsFile": "Commodore-64-Computer.png",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Commodore_64",
+    "tags": [
+      "8-bit"
+    ]
+  },
+  {
+    "id": "apple-ii",
+    "slug": "apple-ii",
+    "name": "Apple II",
+    "category": "computers",
+    "introductionYear": 1977,
+    "commonYears": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Apple's beige classic brought personal computing into schools and family dens.",
+    "commonsFile": "Apple_II_typical_configuration_1977.png",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Apple_II",
+    "tags": [
+      "school",
+      "8-bit"
+    ]
+  },
+  {
+    "id": "ibm-pc",
+    "slug": "ibm-pc",
+    "name": "IBM Personal Computer",
+    "category": "computers",
+    "introductionYear": 1981,
+    "commonYears": [
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "worldwide"
+    ],
+    "description": "The IBM PC and its clones defined office and later home computing standards.",
+    "commonsFile": "IBM_PC_5150.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+    "tags": [
+      "pc"
+    ]
+  },
+  {
+    "id": "floppy-disk",
+    "slug": "floppy-disk",
+    "name": "Floppy Disk",
+    "category": "computers",
+    "introductionYear": 1971,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "5.25-inch and later 3.5-inch floppies carried games, documents, and boot disks everywhere.",
+    "commonsFile": "Floppy_disk.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Floppy_disk",
+    "tags": [
+      "storage"
+    ]
+  },
+  {
+    "id": "dot-matrix-printer",
+    "slug": "dot-matrix-printer",
+    "name": "Dot Matrix Printer",
+    "category": "computers",
+    "introductionYear": 1975,
+    "commonYears": [
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "japan"
+    ],
+    "description": "Tractor-fed paper and noisy print heads soundtracked homework and office reports.",
+    "commonsFile": "Dot_matrix_printer.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Dot_matrix_printing",
+    "tags": [
+      "printer"
+    ]
+  },
+  {
+    "id": "amiga-500",
+    "slug": "amiga-500",
+    "name": "Commodore Amiga 500",
+    "category": "computers",
+    "introductionYear": 1987,
+    "commonYears": [
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994
+    ],
+    "countries": [
+      "united-states",
+      "united-kingdom",
+      "germany",
+      "france",
+      "canada"
+    ],
+    "description": "The Amiga 500 delivered advanced graphics and sound that thrilled late-1980s home users.",
+    "commonsFile": "Amiga_500.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Amiga_500",
+    "tags": [
+      "16-bit"
+    ]
+  },
+  {
+    "id": "macintosh",
+    "slug": "macintosh-128k",
+    "name": "Macintosh",
+    "category": "computers",
+    "introductionYear": 1984,
+    "commonYears": [
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "france",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Apple's all-in-one Macintosh popularized the graphical desktop for many users.",
+    "commonsFile": "Macintosh_128k.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Macintosh_128K",
+    "tags": [
+      "gui"
+    ]
+  },
+  {
+    "id": "atari-2600",
+    "slug": "atari-2600",
+    "name": "Atari 2600",
+    "category": "video-games",
+    "introductionYear": 1977,
+    "commonYears": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Woodgrain consoles and cartridge slots launched living-room video gaming for millions.",
+    "commonsFile": "Atari_2600.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Atari_2600",
+    "tags": [
+      "console"
+    ]
+  },
+  {
+    "id": "nes",
+    "slug": "nintendo-entertainment-system",
+    "name": "Nintendo Entertainment System",
+    "category": "video-games",
+    "introductionYear": 1985,
+    "commonYears": [
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "canada",
+      "united-kingdom",
+      "france",
+      "germany",
+      "worldwide"
+    ],
+    "description": "The NES revived the console market after the early-1980s crash and defined late-1980s play.",
+    "commonsFile": "NES-Console-Set.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+    "tags": [
+      "console",
+      "8-bit"
+    ]
+  },
+  {
+    "id": "game-boy",
+    "slug": "game-boy",
+    "name": "Nintendo Game Boy",
+    "category": "video-games",
+    "introductionYear": 1989,
+    "commonYears": [
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "germany",
+      "france",
+      "canada",
+      "worldwide"
+    ],
+    "description": "The gray handheld and Tetris cartridge turned car rides and recess into gaming sessions.",
+    "commonsFile": "Game-Boy-FL.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Game_Boy",
+    "tags": [
+      "handheld"
+    ]
+  },
+  {
+    "id": "sega-genesis",
+    "slug": "sega-genesis",
+    "name": "Sega Genesis / Mega Drive",
+    "category": "video-games",
+    "introductionYear": 1988,
+    "commonYears": [
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "france",
+      "germany",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Sega's 16-bit console (Mega Drive / Genesis) battled Nintendo for living-room supremacy.",
+    "commonsFile": "Sega-Genesis-Mod1-Console-Set.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Sega_Genesis",
+    "tags": [
+      "console",
+      "16-bit"
+    ]
+  },
+  {
+    "id": "arcade-cabinet",
+    "slug": "arcade-cabinet",
+    "name": "Arcade Cabinet",
+    "category": "video-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Coin-op cabinets in malls and pizza parlors were pilgrimage sites for high-score hunters.",
+    "commonsFile": "Arcade_cabinet.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Arcade_cabinet",
+    "tags": [
+      "arcade"
+    ]
+  },
+  {
+    "id": "pac-man",
+    "slug": "pac-man",
+    "name": "Pac-Man",
+    "category": "video-games",
+    "introductionYear": 1980,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "worldwide"
+    ],
+    "description": "Namco's maze-chase icon spilled from arcades into merchandise and home ports worldwide.",
+    "commonsFile": "Pac-man.png",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pac-Man",
+    "tags": [
+      "arcade"
+    ]
+  },
+  {
+    "id": "tetris",
+    "slug": "tetris",
+    "name": "Tetris",
+    "category": "video-games",
+    "introductionYear": 1984,
+    "commonYears": [
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "ussr",
+      "united-states",
+      "japan",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Alexey Pajitnov's falling-block puzzle became a global phenomenon, especially with Game Boy.",
+    "commonsFile": "Tetris_basic_game_screenshot.png",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Tetris",
+    "tags": [
+      "puzzle"
+    ]
+  },
+  {
+    "id": "joystick",
+    "slug": "arcade-joystick",
+    "name": "Arcade Joystick",
+    "category": "video-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Ball-top joysticks and chunky buttons were the tactile interface of arcade and early home games.",
+    "commonsFile": "Joystick.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Joystick",
+    "tags": [
+      "controller"
+    ]
+  },
+  {
+    "id": "super-nintendo",
+    "slug": "super-nintendo",
+    "name": "Super Nintendo",
+    "category": "video-games",
+    "introductionYear": 1990,
+    "commonYears": [
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "france",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Nintendo's 16-bit successor arrived as the 1990s began, carrying Mode 7 spectacle into homes.",
+    "commonsFile": "SNES-Mod1-Console-Set.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+    "tags": [
+      "console",
+      "16-bit"
+    ]
+  },
+  {
+    "id": "de-lorean",
+    "slug": "de-lorean-dmc-12",
+    "name": "DeLorean DMC-12",
+    "category": "cars",
+    "introductionYear": 1981,
+    "commonYears": [
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Stainless gull-wing doors and Back to the Future cemented the DeLorean in Gen X imagination.",
+    "commonsFile": "DeLorean_DMC-12.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+    "tags": [
+      "car"
+    ]
+  },
+  {
+    "id": "volkswagen-beetle",
+    "slug": "volkswagen-beetle",
+    "name": "Volkswagen Beetle",
+    "category": "cars",
+    "introductionYear": 1938,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "germany",
+      "united-states",
+      "canada",
+      "other",
+      "worldwide"
+    ],
+    "description": "The Beetle remained a familiar street presence and first-car dream through Gen X youth.",
+    "commonsFile": "VW_Beetle.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Beetle",
+    "tags": [
+      "car"
+    ]
+  },
+  {
+    "id": "station-wagon",
+    "slug": "station-wagon",
+    "name": "Station Wagon",
+    "category": "cars",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Family wagons with woodgrain trim hauled kids, gear, and road-trip memories.",
+    "commonsFile": "Station_wagon.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Station_wagon",
+    "tags": [
+      "family-car"
+    ]
+  },
+  {
+    "id": "bmx-bike",
+    "slug": "bmx-bike",
+    "name": "BMX Bicycle",
+    "category": "cars",
+    "introductionYear": 1970,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "other",
+      "worldwide"
+    ],
+    "description": "Small-wheeled BMX bikes ruled neighborhood streets and dirt jumps.",
+    "commonsFile": "BMX_bike.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/BMX",
+    "tags": [
+      "bike"
+    ]
+  },
+  {
+    "id": "mustang",
+    "slug": "ford-mustang",
+    "name": "Ford Mustang",
+    "category": "cars",
+    "introductionYear": 1964,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Mustang pony cars remained cultural icons on posters and in driveways across North America.",
+    "commonsFile": "Ford_Mustang.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Ford_Mustang",
+    "tags": [
+      "muscle-car"
+    ]
+  },
+  {
+    "id": "denim-jeans",
+    "slug": "denim-jeans",
+    "name": "Blue Jeans",
+    "category": "fashion",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states"
+    ],
+    "description": "Denim jeans—from bell-bottoms to acid wash—were the everyday uniform of Gen X youth.",
+    "commonsFile": "Blue_jeans.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Jeans",
+    "tags": [
+      "clothing"
+    ]
+  },
+  {
+    "id": "sneakers",
+    "slug": "sneakers",
+    "name": "Sneakers",
+    "category": "fashion",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Athletic sneakers crossed from gym floors into everyday street fashion.",
+    "commonsFile": "Sneakers.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Sneakers",
+    "tags": [
+      "shoes"
+    ]
+  },
+  {
+    "id": "fanny-pack",
+    "slug": "fanny-pack",
+    "name": "Fanny Pack / Belt Bag",
+    "category": "fashion",
+    "introductionYear": 1980,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "france",
+      "worldwide"
+    ],
+    "description": "Waist-worn pouches freed hands for travel, theme parks, and mall walks.",
+    "commonsFile": "Fanny_pack.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Fanny_pack",
+    "tags": [
+      "accessory"
+    ]
+  },
+  {
+    "id": "scrunchie",
+    "slug": "scrunchie",
+    "name": "Scrunchie",
+    "category": "fashion",
+    "introductionYear": 1987,
+    "commonYears": [
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Fabric-covered elastic hair ties became a late-1980s and 1990s signature accessory.",
+    "commonsFile": "Scrunchie.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Scrunchie",
+    "tags": [
+      "hair"
+    ]
+  },
+  {
+    "id": "leg-warmers",
+    "slug": "leg-warmers",
+    "name": "Leg Warmers",
+    "category": "fashion",
+    "introductionYear": 1980,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "france",
+      "worldwide"
+    ],
+    "description": "Knit leg warmers leapt from dance studios into everyday 1980s street style.",
+    "commonsFile": "Leg_warmers.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Leg_warmer",
+    "tags": [
+      "80s"
+    ]
+  },
+  {
+    "id": "swatch-watch",
+    "slug": "swatch-watch",
+    "name": "Swatch Watch",
+    "category": "fashion",
+    "introductionYear": 1983,
+    "commonYears": [
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992
+    ],
+    "countries": [
+      "other",
+      "united-states",
+      "germany",
+      "france",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Colorful plastic Swiss watches turned timekeeping into a collectible fashion statement.",
+    "commonsFile": "Swatch_watch.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Swatch",
+    "tags": [
+      "watch"
+    ]
+  },
+  {
+    "id": "trapper-keeper",
+    "slug": "trapper-keeper",
+    "name": "Trapper Keeper",
+    "category": "school",
+    "introductionYear": 1978,
+    "commonYears": [
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Velcro-flap binders organized folders with loud covers that defined school hallways.",
+    "commonsFile": "Trapper_Keeper.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Trapper_Keeper",
+    "tags": [
+      "binder"
+    ]
+  },
+  {
+    "id": "lunchbox",
+    "slug": "metal-lunchbox",
+    "name": "Metal Lunchbox",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Character-covered metal lunchboxes and thermos bottles marched into cafeterias daily.",
+    "commonsFile": "Lunchbox.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Lunchbox",
+    "tags": [
+      "lunch"
+    ]
+  },
+  {
+    "id": "chalkboard",
+    "slug": "chalkboard",
+    "name": "Chalkboard",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Slate boards and chalk dust defined classrooms before whiteboards and projectors.",
+    "commonsFile": "Chalkboard.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Blackboard",
+    "tags": [
+      "classroom"
+    ]
+  },
+  {
+    "id": "pencil-case",
+    "slug": "pencil-case",
+    "name": "Pencil Case",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Zippered cases held No. 2 pencils, erasers, and the occasional illicit candy.",
+    "commonsFile": "Pencil_case.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pencil_case",
+    "tags": [
+      "stationery"
+    ]
+  },
+  {
+    "id": "overhead-projector",
+    "slug": "overhead-projector",
+    "name": "Overhead Projector",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Transparency sheets and bright lamps projected lessons onto classroom walls.",
+    "commonsFile": "Overhead_projector.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Overhead_projector",
+    "tags": [
+      "classroom"
+    ]
+  },
+  {
+    "id": "globe",
+    "slug": "classroom-globe",
+    "name": "Classroom Globe",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Spinning classroom globes taught geography before interactive maps.",
+    "commonsFile": "Globe.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Globe",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "peanut-butter-cup",
+    "slug": "reeses-cup",
+    "name": "Peanut Butter Cup",
+    "category": "food-candy",
+    "introductionYear": 1928,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Chocolate-and-peanut-butter cups were lunchbox legends and Halloween haul staples.",
+    "commonsFile": "Peanut_butter_cup.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Reese%27s_Peanut_Butter_Cups",
+    "tags": [
+      "candy"
+    ]
+  },
+  {
+    "id": "candy-cigarettes",
+    "slug": "candy-cigarettes",
+    "name": "Candy Cigarettes",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "france",
+      "germany"
+    ],
+    "description": "Chalky candy sticks packaged like cigarettes were a controversial corner-store treat of the era.",
+    "commonsFile": "Candy_cigarettes.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Candy_cigarette",
+    "tags": [
+      "candy"
+    ]
+  },
+  {
+    "id": "pop-rocks",
+    "slug": "pop-rocks",
+    "name": "Pop Rocks",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Carbonated candy that crackled on the tongue fueled playground myths and sugar rushes.",
+    "commonsFile": "Pop_Rocks.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pop_Rocks",
+    "tags": [
+      "candy"
+    ]
+  },
+  {
+    "id": "soda-can",
+    "slug": "soda-can",
+    "name": "Aluminum Soda Can",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Stay-tab soda cans chilled in coolers at barbecues, ball games, and convenience stores.",
+    "commonsFile": "Soda_can.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Beverage_can",
+    "tags": [
+      "drink"
+    ]
+  },
+  {
+    "id": "ice-cream-truck",
+    "slug": "ice-cream-truck",
+    "name": "Ice Cream Truck",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Jingles down the block meant sprinting for change and frozen treats.",
+    "commonsFile": "Ice_cream_truck.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Ice_cream_van",
+    "tags": [
+      "summer"
+    ]
+  },
+  {
+    "id": "tv-dinner",
+    "slug": "tv-dinner",
+    "name": "TV Dinner",
+    "category": "food-candy",
+    "introductionYear": 1953,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Compartmented frozen trays heated in ovens for evenings in front of the set.",
+    "commonsFile": "TV_dinner.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/TV_dinner",
+    "tags": [
+      "frozen"
+    ]
+  },
+  {
+    "id": "rotary-phone",
+    "slug": "rotary-phone",
+    "name": "Rotary Telephone",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "ussr",
+      "germany",
+      "france",
+      "israel"
+    ],
+    "description": "Finger-dial phones with coiled cords anchored kitchens and hall tables.",
+    "commonsFile": "Western_Electric_telephone_model_500_beige_black_bg.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Rotary_dial",
+    "tags": [
+      "phone"
+    ]
+  },
+  {
+    "id": "push-button-phone",
+    "slug": "push-button-phone",
+    "name": "Push-Button Phone",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada"
+    ],
+    "description": "Tone-dial phones gradually replaced rotary dials in homes and offices.",
+    "commonsFile": "Push-button_telephone.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Push-button_telephone",
+    "tags": [
+      "phone"
+    ]
+  },
+  {
+    "id": "pager",
+    "slug": "pager",
+    "name": "Pager / Beeper",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "united-kingdom",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Numeric pagers clipped to belts before mobile phones became common for teens.",
+    "commonsFile": "Pager.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pager",
+    "tags": [
+      "beeper"
+    ]
+  },
+  {
+    "id": "answering-machine",
+    "slug": "answering-machine",
+    "name": "Answering Machine",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "united-kingdom",
+      "canada",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Cassette answering machines captured missed calls with personalized outgoing messages.",
+    "commonsFile": "Answering_machine.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Answering_machine",
+    "tags": [
+      "phone"
+    ]
+  },
+  {
+    "id": "fax-machine",
+    "slug": "fax-machine",
+    "name": "Fax Machine",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "germany",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Thermal paper and screeching handshakes moved documents across offices worldwide.",
+    "commonsFile": "Fax_machine.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Fax",
+    "tags": [
+      "office"
+    ]
+  },
+  {
+    "id": "payphone",
+    "slug": "payphone",
+    "name": "Payphone",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "ussr",
+      "israel",
+      "france",
+      "germany"
+    ],
+    "description": "Coin-operated street phones were the public lifeline before everyone carried a mobile.",
+    "commonsFile": "Payphone.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Payphone",
+    "tags": [
+      "phone"
+    ]
+  },
+  {
+    "id": "microwave",
+    "slug": "microwave-oven",
+    "name": "Microwave Oven",
+    "category": "household",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Countertop microwaves remade after-school snacks and leftovers.",
+    "commonsFile": "Microwave_oven.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Microwave_oven",
+    "tags": [
+      "kitchen"
+    ]
+  },
+  {
+    "id": "polaroid-camera",
+    "slug": "polaroid-camera",
+    "name": "Polaroid Instant Camera",
+    "category": "household",
+    "introductionYear": 1972,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Instant film cameras delivered prints that developed in hand at parties and trips.",
+    "commonsFile": "Polaroid_Land_Camera_SquareShooter_2.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Instant_camera",
+    "tags": [
+      "camera"
+    ]
+  },
+  {
+    "id": "film-camera",
+    "slug": "35mm-camera",
+    "name": "35mm Film Camera",
+    "category": "household",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "germany",
+      "united-states",
+      "worldwide"
+    ],
+    "description": "Point-and-shoot and SLR film cameras documented childhood before digital snapshots.",
+    "commonsFile": "35mm_camera.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/135_film",
+    "tags": [
+      "photography"
+    ]
+  },
+  {
+    "id": "alarm-clock",
+    "slug": "digital-alarm-clock",
+    "name": "Digital Alarm Clock",
+    "category": "household",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "LED and flip clocks glowed on nightstands, waking kids for school.",
+    "commonsFile": "Digital_alarm_clock.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Alarm_clock",
+    "tags": [
+      "bedroom"
+    ]
+  },
+  {
+    "id": "lava-lamp",
+    "slug": "lava-lamp",
+    "name": "Lava Lamp",
+    "category": "household",
+    "introductionYear": 1963,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-kingdom",
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Blobbing wax lamps cast slow psychedelic light in dens and teen bedrooms.",
+    "commonsFile": "Lava_lamp.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Lava_lamp",
+    "tags": [
+      "decor"
+    ]
+  },
+  {
+    "id": "bean-bag-chair",
+    "slug": "bean-bag-chair",
+    "name": "Bean Bag Chair",
+    "category": "household",
+    "introductionYear": 1968,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "other",
+      "worldwide"
+    ],
+    "description": "Floppy vinyl sacks of beads were the informal seating of dens and dorms.",
+    "commonsFile": "Bean_bag_chair.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Bean_bag_chair",
+    "tags": [
+      "furniture"
+    ]
+  },
+  {
+    "id": "board-game-monopoly",
+    "slug": "monopoly",
+    "name": "Monopoly Board Game",
+    "category": "toys",
+    "introductionYear": 1935,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "united-kingdom",
+      "canada"
+    ],
+    "description": "Family game nights stretched for hours around property trading and hotel building.",
+    "commonsFile": "Monopoly_board_game.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+    "tags": [
+      "board-game"
+    ]
+  },
+  {
+    "id": "operation-game",
+    "slug": "operation-game",
+    "name": "Operation Game",
+    "category": "toys",
+    "introductionYear": 1965,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Tweezers, buzzing noses, and plastic ailments made careful hands a party skill.",
+    "commonsFile": "Operation_game.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Operation_(game)",
+    "tags": [
+      "board-game"
+    ]
+  },
+  {
+    "id": "national-geographic",
+    "slug": "national-geographic",
+    "name": "National Geographic Magazine",
+    "category": "magazines",
+    "introductionYear": 1888,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Yellow-bordered magazines stacked in living rooms brought the world to coffee tables.",
+    "commonsFile": "National_Geographic_magazine.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/National_Geographic",
+    "tags": [
+      "magazine"
+    ]
+  },
+  {
+    "id": "comic-book",
+    "slug": "comic-book",
+    "name": "Comic Book",
+    "category": "magazines",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "france",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Spin racks of comics at drugstores and newsstands fueled after-school reading.",
+    "commonsFile": "Comic_book.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Comic_book",
+    "tags": [
+      "comics"
+    ]
+  },
+  {
+    "id": "tv-guide",
+    "slug": "tv-guide",
+    "name": "TV Guide",
+    "category": "magazines",
+    "introductionYear": 1953,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Weekly listings told families what was on before on-screen guides.",
+    "commonsFile": "TV_Guide.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/TV_Guide",
+    "tags": [
+      "listings"
+    ]
+  },
+  {
+    "id": "baseball-glove",
+    "slug": "baseball-glove",
+    "name": "Baseball Glove",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "japan"
+    ],
+    "description": "Oiled leather gloves and sandlot games filled summers for countless kids.",
+    "commonsFile": "Baseball_glove.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Baseball_glove",
+    "tags": [
+      "baseball"
+    ]
+  },
+  {
+    "id": "soccer-ball",
+    "slug": "soccer-ball",
+    "name": "Soccer Ball",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-kingdom",
+      "germany",
+      "france",
+      "israel",
+      "ussr",
+      "japan"
+    ],
+    "description": "Black-and-white panels bounced across schoolyards and neighborhood parks.",
+    "commonsFile": "Soccer_ball.svg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Ball_(association_football)",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "basketball",
+    "slug": "basketball",
+    "name": "Basketball",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Driveway hoops and school gyms made basketball a year-round childhood sport.",
+    "commonsFile": "Basketball.png",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Basketball",
+    "tags": [
+      "hoops"
+    ]
+  },
+  {
+    "id": "roller-skates",
+    "slug": "roller-skates",
+    "name": "Roller Skates",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Quad skates filled rinks with disco lights and birthday parties.",
+    "commonsFile": "Roller_skates.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Roller_skates",
+    "tags": [
+      "skating"
+    ]
+  },
+  {
+    "id": "bicycle",
+    "slug": "bicycle",
+    "name": "Bicycle",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Bikes meant freedom—to friends' houses, corner stores, and beyond the block.",
+    "commonsFile": "Bicycle.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Bicycle",
+    "tags": [
+      "bike"
+    ]
+  },
+  {
+    "id": "swing-set",
+    "slug": "swing-set",
+    "name": "Swing Set",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Backyard and park swings launched kids toward sky and scraped knees.",
+    "commonsFile": "Swing_set.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Swing_(seat)",
+    "tags": [
+      "playground"
+    ]
+  },
+  {
+    "id": "slide",
+    "slug": "playground-slide",
+    "name": "Playground Slide",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Metal slides that burned in summer sun were playground rites of passage.",
+    "commonsFile": "Playground_slide.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Playground_slide",
+    "tags": [
+      "playground"
+    ]
+  },
+  {
+    "id": "teddy-bear",
+    "slug": "teddy-bear",
+    "name": "Teddy Bear",
+    "category": "childhood",
+    "introductionYear": 1902,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Stuffed bears kept watch from pillows through nightmares and sick days.",
+    "commonsFile": "Teddy_bear.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Teddy_bear",
+    "tags": [
+      "plush"
+    ]
+  },
+  {
+    "id": "sleepover",
+    "slug": "sleeping-bag",
+    "name": "Sleeping Bag",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Sleepovers meant bags on the floor, flashlights, and whispered secrets.",
+    "commonsFile": "Sleeping_bag.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Sleeping_bag",
+    "tags": [
+      "sleepover"
+    ]
+  },
+  {
+    "id": "locker",
+    "slug": "school-locker",
+    "name": "School Locker",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Metal lockers held textbooks, notes, and the smell of gym clothes.",
+    "commonsFile": "School_locker.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Locker",
+    "tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "yearbook",
+    "slug": "yearbook",
+    "name": "Yearbook",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Signed yearbooks froze friendships and hairstyles in glossy pages.",
+    "commonsFile": "Yearbook.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Yearbook",
+    "tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "calculator",
+    "slug": "pocket-calculator",
+    "name": "Pocket Calculator",
+    "category": "technology",
+    "introductionYear": 1972,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "worldwide"
+    ],
+    "description": "Solar and battery calculators moved from novelty to required school gear.",
+    "commonsFile": "Pocket_calculator.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Calculator",
+    "tags": [
+      "math"
+    ]
+  },
+  {
+    "id": "digital-watch",
+    "slug": "digital-watch",
+    "name": "Digital Watch",
+    "category": "technology",
+    "introductionYear": 1972,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "worldwide"
+    ],
+    "description": "LED and LCD wristwatches flashed time with a button press.",
+    "commonsFile": "Digital_watch.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Digital_watch",
+    "tags": [
+      "watch"
+    ]
+  },
+  {
+    "id": "walkie-talkie",
+    "slug": "walkie-talkie",
+    "name": "Walkie-Talkie",
+    "category": "technology",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Kid-sized radios stretched neighborhood adventures across a few blocks.",
+    "commonsFile": "Walkie-talkie.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Walkie-talkie",
+    "tags": [
+      "radio"
+    ]
+  },
+  {
+    "id": "tape-recorder",
+    "slug": "cassette-recorder",
+    "name": "Cassette Recorder",
+    "category": "technology",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "japan",
+      "worldwide"
+    ],
+    "description": "Portable recorders captured radio hits, jokes, and bedroom interviews.",
+    "commonsFile": "Cassette_recorder.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Cassette_deck",
+    "tags": [
+      "audio"
+    ]
+  },
+  {
+    "id": "soviet-tetris-console",
+    "slug": "elektronika-im-02",
+    "name": "Elektronika Handheld Game",
+    "category": "video-games",
+    "introductionYear": 1984,
+    "commonYears": [
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991
+    ],
+    "countries": [
+      "ussr"
+    ],
+    "description": "Soviet Elektronika handheld LCD games brought Nu, pogodi! and similar titles to kids across the USSR.",
+    "commonsFile": "Elektronika_IM-02.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Elektronika_(Soviet_brand)",
+    "tags": [
+      "ussr",
+      "handheld"
+    ]
+  },
+  {
+    "id": "soviet-camera",
+    "slug": "zenit-camera",
+    "name": "Zenit Camera",
+    "category": "technology",
+    "introductionYear": 1952,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "ussr"
+    ],
+    "description": "Zenit SLR cameras were widely used by amateur photographers in the Soviet Union.",
+    "commonsFile": "Zenit_camera.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Zenit_(camera)",
+    "tags": [
+      "ussr",
+      "camera"
+    ]
+  },
+  {
+    "id": "lada",
+    "slug": "lada-car",
+    "name": "Lada Automobile",
+    "category": "cars",
+    "introductionYear": 1970,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "ussr",
+      "other"
+    ],
+    "description": "Lada family cars based on Fiat designs were everyday transportation across the Soviet sphere.",
+    "commonsFile": "Lada.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Lada",
+    "tags": [
+      "ussr",
+      "car"
+    ]
+  },
+  {
+    "id": "soviet-tv",
+    "slug": "soviet-television",
+    "name": "Soviet Television Set",
+    "category": "television",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "ussr"
+    ],
+    "description": "Domestic CRT televisions brought state channels into Soviet living rooms.",
+    "commonsFile": "Soviet_TV.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Television_in_the_Soviet_Union",
+    "tags": [
+      "ussr",
+      "tv"
+    ]
+  },
+  {
+    "id": "matryoshka",
+    "slug": "matryoshka",
+    "name": "Matryoshka Dolls",
+    "category": "toys",
+    "introductionYear": 1890,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "ussr",
+      "other"
+    ],
+    "description": "Nesting wooden dolls remained a familiar folk toy and souvenir across Soviet childhoods.",
+    "commonsFile": "Matryoshka_doll.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Matryoshka_doll",
+    "tags": [
+      "ussr",
+      "folk"
+    ]
+  },
+  {
+    "id": "israeli-shekel-coin",
+    "slug": "israeli-coins",
+    "name": "Israeli Coins of the Era",
+    "category": "childhood",
+    "introductionYear": 1980,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "israel"
+    ],
+    "description": "Pocket change for kiosk candy and bus fare was part of everyday Israeli childhood.",
+    "commonsFile": "Israeli_coins.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Israeli_new_shekel",
+    "tags": [
+      "israel"
+    ]
+  },
+  {
+    "id": "falafel",
+    "slug": "falafel",
+    "name": "Falafel",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "israel",
+      "other"
+    ],
+    "description": "Street falafel in pita was a defining after-school and weekend food for many Israeli kids.",
+    "commonsFile": "Falafel.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Falafel",
+    "tags": [
+      "israel",
+      "food"
+    ]
+  },
+  {
+    "id": "game-watch",
+    "slug": "nintendo-game-and-watch",
+    "name": "Game & Watch",
+    "category": "video-games",
+    "introductionYear": 1980,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "france",
+      "germany",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Nintendo's LCD handhelds with dual screens and flip cases predates the Game Boy.",
+    "commonsFile": "Game_and_Watch.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Game_%26_Watch",
+    "tags": [
+      "handheld"
+    ]
+  },
+  {
+    "id": "space-invaders",
+    "slug": "space-invaders",
+    "name": "Space Invaders",
+    "category": "video-games",
+    "introductionYear": 1978,
+    "commonYears": [
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Taito's descending aliens sparked the golden age of arcade gaming.",
+    "commonsFile": "Space_Invaders_flyer.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Space_Invaders",
+    "tags": [
+      "arcade"
+    ]
+  },
+  {
+    "id": "pogs",
+    "slug": "pogs",
+    "name": "Pogs",
+    "category": "toys",
+    "introductionYear": 1991,
+    "commonYears": [
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Milk-cap stacking games and metal slashers swept schoolyards in the early 1990s.",
+    "commonsFile": "Pogs.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pogs",
+    "tags": [
+      "90s"
+    ]
+  },
+  {
+    "id": "slap-bracelet",
+    "slug": "slap-bracelet",
+    "name": "Slap Bracelet",
+    "category": "fashion",
+    "introductionYear": 1990,
+    "commonYears": [
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Metal-core slap wraps coiled onto wrists and then into school bans.",
+    "commonsFile": "Slap_bracelet.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Slap_bracelet",
+    "tags": [
+      "90s"
+    ]
+  },
+  {
+    "id": "discman",
+    "slug": "discman",
+    "name": "Discman",
+    "category": "music",
+    "introductionYear": 1984,
+    "commonYears": [
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "germany",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Sony's portable CD players brought skipping-prone digital albums on the go.",
+    "commonsFile": "Discman.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/CD_player",
+    "tags": [
+      "cd",
+      "portable"
+    ]
+  },
+  {
+    "id": "betamax",
+    "slug": "betamax",
+    "name": "Betamax",
+    "category": "movies",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "canada"
+    ],
+    "description": "Sony's Betamax fought—and largely lost—the format war with VHS.",
+    "commonsFile": "Betamax.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Betamax",
+    "tags": [
+      "video"
+    ]
+  },
+  {
+    "id": "super-8",
+    "slug": "super-8-camera",
+    "name": "Super 8 Camera",
+    "category": "technology",
+    "introductionYear": 1965,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Home movie cameras captured birthdays and vacations on flickering film.",
+    "commonsFile": "Super_8_camera.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Super_8_film",
+    "tags": [
+      "film"
+    ]
+  },
+  {
+    "id": "typewriter",
+    "slug": "typewriter",
+    "name": "Typewriter",
+    "category": "technology",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "germany",
+      "japan",
+      "ussr"
+    ],
+    "description": "Manual and electric typewriters clacked through school papers before word processors.",
+    "commonsFile": "Typewriter.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Typewriter",
+    "tags": [
+      "writing"
+    ]
+  },
+  {
+    "id": "etch-a-sketch",
+    "slug": "etch-a-sketch",
+    "name": "Etch A Sketch",
+    "category": "toys",
+    "introductionYear": 1960,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "france",
+      "worldwide"
+    ],
+    "description": "Two white knobs drew shaky lines on a gray screen that shook clean.",
+    "commonsFile": "Etch_A_Sketch.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Etch_A_Sketch",
+    "tags": [
+      "drawing"
+    ]
+  },
+  {
+    "id": "lite-brite",
+    "slug": "lite-brite",
+    "name": "Lite-Brite",
+    "category": "toys",
+    "introductionYear": 1967,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Colored pegs pushed into a lit grid made glowing bedroom artwork.",
+    "commonsFile": "Lite-Brite.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Lite-Brite",
+    "tags": [
+      "art"
+    ]
+  },
+  {
+    "id": "speak-and-spell",
+    "slug": "speak-and-spell",
+    "name": "Speak & Spell",
+    "category": "toys",
+    "introductionYear": 1978,
+    "commonYears": [
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Texas Instruments' talking toy taught spelling with a robotic voice kids still recall.",
+    "commonsFile": "Speak_and_Spell.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Speak_%26_Spell_(toy)",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "simon",
+    "slug": "simon-game",
+    "name": "Simon",
+    "category": "toys",
+    "introductionYear": 1978,
+    "commonYears": [
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Four colored pads flashed sequences that tested memory at parties.",
+    "commonsFile": "Simon_game.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Simon_(game)",
+    "tags": [
+      "electronic"
+    ]
+  },
+  {
+    "id": "magic-8-ball",
+    "slug": "magic-8-ball",
+    "name": "Magic 8 Ball",
+    "category": "toys",
+    "introductionYear": 1950,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "The fortune-telling sphere answered yes-or-no questions with floating wisdom.",
+    "commonsFile": "Magic_8_Ball.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Magic_8_Ball",
+    "tags": [
+      "fortune"
+    ]
+  },
+  {
+    "id": "slinky",
+    "slug": "slinky",
+    "name": "Slinky",
+    "category": "toys",
+    "introductionYear": 1945,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "The walking spring toy tumbled downstairs in commercials and living rooms alike.",
+    "commonsFile": "Slinky.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Slinky",
+    "tags": [
+      "spring"
+    ]
+  },
+  {
+    "id": "nerf-ball",
+    "slug": "nerf-ball",
+    "name": "Nerf Ball",
+    "category": "outdoor-games",
+    "introductionYear": 1969,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Foam balls made indoor throwing slightly less disastrous for lamps.",
+    "commonsFile": "Nerf_ball.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Nerf",
+    "tags": [
+      "foam"
+    ]
+  },
+  {
+    "id": "hacky-sack",
+    "slug": "hacky-sack",
+    "name": "Hacky Sack",
+    "category": "outdoor-games",
+    "introductionYear": 1972,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Footbags kept circles of friends kicking on campus lawns.",
+    "commonsFile": "Hacky_sack.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Footbag",
+    "tags": [
+      "footbag"
+    ]
+  },
+  {
+    "id": "sidewalk-chalk",
+    "slug": "sidewalk-chalk",
+    "name": "Sidewalk Chalk",
+    "category": "outdoor-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Giant chalk sticks turned driveways into temporary galleries.",
+    "commonsFile": "Sidewalk_chalk.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Sidewalk_chalk",
+    "tags": [
+      "art"
+    ]
+  },
+  {
+    "id": "water-gun",
+    "slug": "water-gun",
+    "name": "Water Gun",
+    "category": "outdoor-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada"
+    ],
+    "description": "Plastic pistols and later high-capacity blasters ruled summer backyard wars.",
+    "commonsFile": "Water_gun.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Water_gun",
+    "tags": [
+      "summer"
+    ]
+  },
+  {
+    "id": "kite",
+    "slug": "kite",
+    "name": "Kite",
+    "category": "outdoor-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Diamond kites and tangled string filled windy park afternoons.",
+    "commonsFile": "Kite.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Kite",
+    "tags": [
+      "park"
+    ]
+  },
+  {
+    "id": "jenga",
+    "slug": "jenga",
+    "name": "Jenga",
+    "category": "toys",
+    "introductionYear": 1983,
+    "commonYears": [
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-kingdom",
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Wooden block towers tested steady hands at family tables.",
+    "commonsFile": "Jenga.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Jenga",
+    "tags": [
+      "board-game"
+    ]
+  },
+  {
+    "id": "connect-four",
+    "slug": "connect-four",
+    "name": "Connect Four",
+    "category": "toys",
+    "introductionYear": 1974,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Gravity-drop discs raced to four-in-a-row on a vertical grid.",
+    "commonsFile": "Connect_Four.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Connect_Four",
+    "tags": [
+      "board-game"
+    ]
+  },
+  {
+    "id": "ouija",
+    "slug": "ouija-board",
+    "name": "Ouija Board",
+    "category": "teenage-life",
+    "introductionYear": 1890,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Sleepover séances with planchettes were a rite of spooky teenage curiosity.",
+    "commonsFile": "Ouija_board.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Ouija",
+    "tags": [
+      "sleepover"
+    ]
+  },
+  {
+    "id": "diary",
+    "slug": "lockable-diary",
+    "name": "Lockable Diary",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Tiny keys guarded crushes, secrets, and sticker-covered pages.",
+    "commonsFile": "Diary.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Diary",
+    "tags": [
+      "journal"
+    ]
+  },
+  {
+    "id": "poster",
+    "slug": "bedroom-poster",
+    "name": "Bedroom Poster",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Thumbtacked band and movie posters wallpapered teenage rooms.",
+    "commonsFile": "Poster.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Poster",
+    "tags": [
+      "decor"
+    ]
+  },
+  {
+    "id": "backpack",
+    "slug": "school-backpack",
+    "name": "School Backpack",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Overstuffed packs carried books, notes, and the weight of the school day.",
+    "commonsFile": "Backpack.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Backpack",
+    "tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "protractor",
+    "slug": "protractor",
+    "name": "Protractor",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Clear plastic half-circles measured angles in geometry class.",
+    "commonsFile": "Protractor.svg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Protractor",
+    "tags": [
+      "math"
+    ]
+  },
+  {
+    "id": "filmstrip",
+    "slug": "filmstrip-projector",
+    "name": "Filmstrip Projector",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Beeping filmstrips advanced frame by frame in darkened classrooms.",
+    "commonsFile": "Filmstrip_projector.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Filmstrip",
+    "tags": [
+      "classroom"
+    ]
+  },
+  {
+    "id": "library-card",
+    "slug": "library-card",
+    "name": "Library Card",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "A stamped card was a passport to Saturday stacks and summer reading.",
+    "commonsFile": "Library_card.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Library_card",
+    "tags": [
+      "books"
+    ]
+  },
+  {
+    "id": "penny-candy",
+    "slug": "penny-candy",
+    "name": "Penny Candy",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Corner-store jars of cheap sweets stretched allowance into many small joys.",
+    "commonsFile": "Candy.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Penny_candy",
+    "tags": [
+      "candy"
+    ]
+  },
+  {
+    "id": "bubblegum",
+    "slug": "bubblegum",
+    "name": "Bubblegum",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Pink gumballs and comic wrappers filled pockets and bike baskets.",
+    "commonsFile": "Bubblegum.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Bubble_gum",
+    "tags": [
+      "candy"
+    ]
+  },
+  {
+    "id": "popsicle",
+    "slug": "popsicle",
+    "name": "Ice Pop",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Frozen sugar on a stick dripped down wrists on hot afternoons.",
+    "commonsFile": "Popsicle.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Ice_pop",
+    "tags": [
+      "summer"
+    ]
+  },
+  {
+    "id": "wall-phone",
+    "slug": "wall-telephone",
+    "name": "Wall Telephone",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Kitchen wall phones with long cords stretched into hallways for privacy.",
+    "commonsFile": "Wall_telephone.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Telephone",
+    "tags": [
+      "phone"
+    ]
+  },
+  {
+    "id": "address-book",
+    "slug": "address-book",
+    "name": "Address Book",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Alphabetical paper books held phone numbers before contacts lived in phones.",
+    "commonsFile": "Address_book.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Address_book",
+    "tags": [
+      "paper"
+    ]
+  },
+  {
+    "id": "toaster",
+    "slug": "toaster",
+    "name": "Toaster",
+    "category": "household",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Pop-up toasters browned morning bread in kitchens everywhere.",
+    "commonsFile": "Toaster.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Toaster",
+    "tags": [
+      "kitchen"
+    ]
+  },
+  {
+    "id": "blender",
+    "slug": "blender",
+    "name": "Blender",
+    "category": "household",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "worldwide",
+      "united-states"
+    ],
+    "description": "Countertop blenders whirred milkshakes and family recipes.",
+    "commonsFile": "Blender.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Blender",
+    "tags": [
+      "kitchen"
+    ]
+  },
+  {
+    "id": "thermos",
+    "slug": "thermos",
+    "name": "Thermos",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada"
+    ],
+    "description": "Vacuum bottles kept soup hot and juice cold inside lunchboxes.",
+    "commonsFile": "Thermos.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Vacuum_flask",
+    "tags": [
+      "lunch"
+    ]
+  },
+  {
+    "id": "hockey-stick",
+    "slug": "hockey-stick",
+    "name": "Hockey Stick",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "canada",
+      "united-states",
+      "ussr",
+      "other"
+    ],
+    "description": "Wooden sticks and frozen ponds defined winters for many Canadian and northern kids.",
+    "commonsFile": "Hockey_stick.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Hockey_stick",
+    "tags": [
+      "canada",
+      "hockey"
+    ]
+  },
+  {
+    "id": "tennis-racket",
+    "slug": "tennis-racket",
+    "name": "Tennis Racket",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "united-kingdom",
+      "france",
+      "germany"
+    ],
+    "description": "Wooden and early graphite rackets rode the tennis boom into suburban clubs.",
+    "commonsFile": "Tennis_racket.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Tennis_racket",
+    "tags": [
+      "tennis"
+    ]
+  },
+  {
+    "id": "football",
+    "slug": "american-football",
+    "name": "American Football",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Pigskin spirals filled autumn yards and Friday-night lights.",
+    "commonsFile": "American_football.svg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/American_football",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "mad-magazine",
+    "slug": "mad-magazine",
+    "name": "MAD Magazine",
+    "category": "magazines",
+    "introductionYear": 1952,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Satirical folds and Alfred E. Neuman grins filled backpacks with subversive humor.",
+    "commonsFile": "MAD_Magazine.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Mad_(magazine)",
+    "tags": [
+      "satire"
+    ]
+  },
+  {
+    "id": "rolling-stone",
+    "slug": "rolling-stone-magazine",
+    "name": "Rolling Stone Magazine",
+    "category": "magazines",
+    "introductionYear": 1967,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Music journalism and iconic covers chronicled the soundtracks of youth.",
+    "commonsFile": "Rolling_Stone_magazine.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Rolling_Stone",
+    "tags": [
+      "music"
+    ]
+  },
+  {
+    "id": "computer-mouse",
+    "slug": "computer-mouse",
+    "name": "Computer Mouse",
+    "category": "computers",
+    "introductionYear": 1984,
+    "commonYears": [
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "worldwide"
+    ],
+    "description": "The pointing device became essential as graphical interfaces spread from Macs to PCs.",
+    "commonsFile": "Computer_mouse.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Computer_mouse",
+    "tags": [
+      "input"
+    ]
+  },
+  {
+    "id": "keyboard",
+    "slug": "computer-keyboard",
+    "name": "Computer Keyboard",
+    "category": "computers",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Clicky keys and beige cases typed BASIC, essays, and early chats.",
+    "commonsFile": "Computer_keyboard.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Computer_keyboard",
+    "tags": [
+      "input"
+    ]
+  },
+  {
+    "id": "monitor-crt",
+    "slug": "crt-monitor",
+    "name": "CRT Computer Monitor",
+    "category": "computers",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Heavy glass monitors glowed green or full color on bedroom desks.",
+    "commonsFile": "CRT_monitor.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Computer_monitor",
+    "tags": [
+      "display"
+    ]
+  },
+  {
+    "id": "joystick-atari",
+    "slug": "atari-joystick",
+    "name": "Atari Joystick",
+    "category": "video-games",
+    "introductionYear": 1977,
+    "commonYears": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "The single-button CX40 stick was the iconic controller of early console gaming.",
+    "commonsFile": "Atari_joystick.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Atari_CX40_joystick",
+    "tags": [
+      "controller"
+    ]
+  },
+  {
+    "id": "nintendo-controller",
+    "slug": "nes-controller",
+    "name": "NES Controller",
+    "category": "video-games",
+    "introductionYear": 1985,
+    "commonYears": [
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "The cross-pad and red buttons taught a generation precise thumb control.",
+    "commonsFile": "NES_controller.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_controller",
+    "tags": [
+      "controller"
+    ]
+  },
+  {
+    "id": "walkman-headphones",
+    "slug": "foam-headphones",
+    "name": "Foam Headphones",
+    "category": "music",
+    "introductionYear": 1979,
+    "commonYears": [
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "japan",
+      "worldwide"
+    ],
+    "description": "Orange foam earpads sealed personal cassette soundtracks from the world.",
+    "commonsFile": "Foam_headphones.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Headphones",
+    "tags": [
+      "audio"
+    ]
+  },
+  {
+    "id": "jukebox",
+    "slug": "jukebox",
+    "name": "Jukebox",
+    "category": "music",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Coin-fed jukeboxes curated diners and arcades with glowing song lists.",
+    "commonsFile": "Jukebox.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Jukebox",
+    "tags": [
+      "music"
+    ]
+  },
+  {
+    "id": "eight-track",
+    "slug": "eight-track",
+    "name": "8-Track Cartridge",
+    "category": "music",
+    "introductionYear": 1964,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Chunky tape cartridges ruled car stereos before cassettes fully took over.",
+    "commonsFile": "8-track_cartridge.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/8-track_cartridge",
+    "tags": [
+      "tape"
+    ]
+  },
+  {
+    "id": "transistor-radio",
+    "slug": "transistor-radio",
+    "name": "Transistor Radio",
+    "category": "music",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985
+    ],
+    "countries": [
+      "japan",
+      "worldwide",
+      "united-states"
+    ],
+    "description": "Pocket radios tuned AM hits under pillows after lights-out.",
+    "commonsFile": "Transistor_radio.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Transistor_radio",
+    "tags": [
+      "radio"
+    ]
+  },
+  {
+    "id": "coloring-book",
+    "slug": "coloring-book",
+    "name": "Coloring Book",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Crayons and printed outlines filled rainy afternoons at the kitchen table.",
+    "commonsFile": "Coloring_book.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Coloring_book",
+    "tags": [
+      "art"
+    ]
+  },
+  {
+    "id": "crayons",
+    "slug": "crayons",
+    "name": "Crayons",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states"
+    ],
+    "description": "Wax sticks in familiar cardboard boxes colored every school project.",
+    "commonsFile": "Crayons.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Crayon",
+    "tags": [
+      "art"
+    ]
+  },
+  {
+    "id": "boardwalk",
+    "slug": "roller-coaster",
+    "name": "Amusement Park Ride",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada",
+      "japan",
+      "germany"
+    ],
+    "description": "Summer theme-park trips meant tickets, cotton candy, and stomach-flipping rides.",
+    "commonsFile": "Roller_coaster.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Roller_coaster",
+    "tags": [
+      "summer"
+    ]
+  },
+  {
+    "id": "campfire",
+    "slug": "campfire",
+    "name": "Campfire",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "canada",
+      "united-states"
+    ],
+    "description": "Scout and family campfires meant songs, smoke, and sticky marshmallows.",
+    "commonsFile": "Campfire.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Campfire",
+    "tags": [
+      "outdoors"
+    ]
+  },
+  {
+    "id": "scout-uniform",
+    "slug": "scout-uniform",
+    "name": "Scout Uniform",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "israel"
+    ],
+    "description": "Badges on khaki shirts marked skills earned at meetings and camps.",
+    "commonsFile": "Scout_uniform.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Scouting",
+    "tags": [
+      "scouts"
+    ]
+  },
+  {
+    "id": "report-card",
+    "slug": "report-card",
+    "name": "Report Card",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Envelope grades brought pride or dread at the end of each term.",
+    "commonsFile": "Report_card.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Report_card",
+    "tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "hall-pass",
+    "slug": "hall-pass",
+    "name": "Hall Pass",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Wooden or paper passes authorized the rare mid-class hallway walk.",
+    "commonsFile": "Hall_pass.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Hall_pass",
+    "tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "bell-bottoms",
+    "slug": "bell-bottoms",
+    "name": "Bell-Bottom Pants",
+    "category": "fashion",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980
+    ],
+    "countries": [
+      "united-states",
+      "united-kingdom",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Flared jeans carried late-1970s style into early Gen X wardrobes.",
+    "commonsFile": "Bell-bottoms.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Bell-bottoms",
+    "tags": [
+      "70s"
+    ]
+  },
+  {
+    "id": "mullet",
+    "slug": "mullet-hairstyle",
+    "name": "Mullet Hairstyle",
+    "category": "fashion",
+    "introductionYear": 1980,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "other",
+      "worldwide"
+    ],
+    "description": "Business in front, party in back—an unmistakable 1980s silhouette.",
+    "commonsFile": "Mullet_hairstyle.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Mullet_(haircut)",
+    "tags": [
+      "80s",
+      "hair"
+    ]
+  },
+  {
+    "id": "members-only",
+    "slug": "members-only-jacket",
+    "name": "Members Only Jacket",
+    "category": "fashion",
+    "introductionYear": 1978,
+    "commonYears": [
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Epaulet racing jackets with bold collars were 1980s mall-fashion staples.",
+    "commonsFile": "Members_Only_jacket.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Members_Only",
+    "tags": [
+      "jacket"
+    ]
+  },
+  {
+    "id": "high-tops",
+    "slug": "high-top-sneakers",
+    "name": "High-Top Sneakers",
+    "category": "fashion",
+    "introductionYear": 1985,
+    "commonYears": [
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Basketball high-tops crossed into everyday streetwear for teens.",
+    "commonsFile": "High-top_sneakers.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Sneakers",
+    "tags": [
+      "shoes"
+    ]
+  },
+  {
+    "id": "minivan",
+    "slug": "minivan",
+    "name": "Minivan",
+    "category": "cars",
+    "introductionYear": 1984,
+    "commonYears": [
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Sliding-door family vans replaced many station wagons for 1990s carpools.",
+    "commonsFile": "Minivan.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Minivan",
+    "tags": [
+      "family-car"
+    ]
+  },
+  {
+    "id": "convertible",
+    "slug": "convertible-car",
+    "name": "Convertible Car",
+    "category": "cars",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "germany",
+      "united-kingdom",
+      "france",
+      "worldwide"
+    ],
+    "description": "Open-top rides were summer fantasy cars on posters and rare driveway days.",
+    "commonsFile": "Convertible.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Convertible",
+    "tags": [
+      "car"
+    ]
+  },
+  {
+    "id": "traffic-light",
+    "slug": "traffic-light",
+    "name": "Traffic Light",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Learning to cross with the light was an early independence milestone.",
+    "commonsFile": "Traffic_light.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Traffic_light",
+    "tags": [
+      "street"
+    ]
+  },
+  {
+    "id": "bus-pass",
+    "slug": "bus-pass",
+    "name": "Bus Pass",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "israel",
+      "germany",
+      "france"
+    ],
+    "description": "Monthly transit passes unlocked city independence for older kids and teens.",
+    "commonsFile": "Bus_pass.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Transit_pass",
+    "tags": [
+      "transit"
+    ]
+  },
+  {
+    "id": "driver-license",
+    "slug": "drivers-license",
+    "name": "Driver's License",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada"
+    ],
+    "description": "Getting a license marked the leap from passenger to freedom on four wheels.",
+    "commonsFile": "Drivers_license.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Driver%27s_license",
+    "tags": [
+      "teen"
+    ]
+  },
+  {
+    "id": "prom",
+    "slug": "prom-corsage",
+    "name": "Prom Corsage",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Wrist flowers and rented tuxes marked formal dances at the end of school years.",
+    "commonsFile": "Corsage.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Prom",
+    "tags": [
+      "dance"
+    ]
+  },
+  {
+    "id": "arcade-token",
+    "slug": "arcade-token",
+    "name": "Arcade Token",
+    "category": "video-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Brass or plastic tokens bought another credit at the mall arcade.",
+    "commonsFile": "Arcade_token.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Token_coin",
+    "tags": [
+      "arcade"
+    ]
+  },
+  {
+    "id": "cartridge",
+    "slug": "game-cartridge",
+    "name": "Game Cartridge",
+    "category": "video-games",
+    "introductionYear": 1977,
+    "commonYears": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "japan",
+      "united-states"
+    ],
+    "description": "Plastic cartridges clicked into consoles and collected dust on shelves.",
+    "commonsFile": "Game_cartridge.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/ROM_cartridge",
+    "tags": [
+      "games"
+    ]
+  },
+  {
+    "id": "modem",
+    "slug": "dial-up-modem",
+    "name": "Dial-Up Modem",
+    "category": "technology",
+    "introductionYear": 1981,
+    "commonYears": [
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Screeching handshakes connected early BBSes and later the web over phone lines.",
+    "commonsFile": "Modem.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Modem",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "vhs-camcorder",
+    "slug": "vhs-camcorder",
+    "name": "VHS Camcorder",
+    "category": "technology",
+    "introductionYear": 1983,
+    "commonYears": [
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Shoulder-mounted camcorders recorded birthdays in noisy autofocus glory.",
+    "commonsFile": "Camcorder.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Camcorder",
+    "tags": [
+      "video"
+    ]
+  },
+  {
+    "id": "pager-90s",
+    "slug": "alphanumeric-pager",
+    "name": "Alphanumeric Pager",
+    "category": "communications",
+    "introductionYear": 1980,
+    "commonYears": [
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Text pagers let teens send coded messages before SMS was common.",
+    "commonsFile": "Alphanumeric_pager.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pager",
+    "tags": [
+      "90s"
+    ]
+  },
+  {
+    "id": "cordless-phone",
+    "slug": "cordless-phone",
+    "name": "Cordless Phone",
+    "category": "communications",
+    "introductionYear": 1980,
+    "commonYears": [
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Base-station handsets freed conversations from the kitchen wall cord.",
+    "commonsFile": "Cordless_telephone.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Cordless_telephone",
+    "tags": [
+      "phone"
+    ]
+  },
+  {
+    "id": "stereo-system",
+    "slug": "hi-fi-stereo",
+    "name": "Hi-Fi Stereo System",
+    "category": "music",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Component stereos with equalizers were living-room status symbols.",
+    "commonsFile": "Hi-Fi_stereo.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/High_fidelity",
+    "tags": [
+      "audio"
+    ]
+  },
+  {
+    "id": "equalizer",
+    "slug": "graphic-equalizer",
+    "name": "Graphic Equalizer",
+    "category": "music",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "worldwide"
+    ],
+    "description": "Sliding EQ bands glowed on stereo racks as listeners fine-tuned bass.",
+    "commonsFile": "Graphic_equalizer.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Equalization_(audio)",
+    "tags": [
+      "audio"
+    ]
+  },
+  {
+    "id": "french-baguette",
+    "slug": "baguette",
+    "name": "Baguette",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "france",
+      "worldwide"
+    ],
+    "description": "Fresh baguettes under the arm were an everyday French childhood errand.",
+    "commonsFile": "Baguette.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Baguette",
+    "tags": [
+      "france",
+      "food"
+    ]
+  },
+  {
+    "id": "fish-and-chips",
+    "slug": "fish-and-chips",
+    "name": "Fish and Chips",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-kingdom"
+    ],
+    "description": "Newspaper-wrapped chip-shop meals were a British childhood treat.",
+    "commonsFile": "Fish_and_chips.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Fish_and_chips",
+    "tags": [
+      "uk",
+      "food"
+    ]
+  },
+  {
+    "id": "pretzel",
+    "slug": "pretzel",
+    "name": "Soft Pretzel",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "germany",
+      "united-states",
+      "worldwide"
+    ],
+    "description": "Salted pretzels were bakery and street-snack staples in German childhoods and beyond.",
+    "commonsFile": "Pretzel.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pretzel",
+    "tags": [
+      "germany",
+      "food"
+    ]
+  },
+  {
+    "id": "bento",
+    "slug": "bento-box",
+    "name": "Bento Box",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan"
+    ],
+    "description": "Carefully packed lunch boxes were everyday school fare for Japanese kids.",
+    "commonsFile": "Bento.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Bento",
+    "tags": [
+      "japan",
+      "food"
+    ]
+  },
+  {
+    "id": "pachinko",
+    "slug": "pachinko",
+    "name": "Pachinko",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan"
+    ],
+    "description": "Cascading pinball parlors were a loud fixture of Japanese urban youth culture.",
+    "commonsFile": "Pachinko.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pachinko",
+    "tags": [
+      "japan"
+    ]
+  },
+  {
+    "id": "autobahn-sign",
+    "slug": "autobahn",
+    "name": "Autobahn Signage",
+    "category": "cars",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "germany"
+    ],
+    "description": "Unlimited-speed stretches and bold road signs shaped German driving culture.",
+    "commonsFile": "Autobahn.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Autobahn",
+    "tags": [
+      "germany"
+    ]
+  },
+  {
+    "id": "double-decker",
+    "slug": "double-decker-bus",
+    "name": "Double-Decker Bus",
+    "category": "cars",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-kingdom"
+    ],
+    "description": "Red double-deckers were the everyday skyline of British childhood streets.",
+    "commonsFile": "Double-decker_bus.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Double-decker_bus",
+    "tags": [
+      "uk"
+    ]
+  },
+  {
+    "id": "maple-syrup",
+    "slug": "maple-syrup",
+    "name": "Maple Syrup",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "canada"
+    ],
+    "description": "Pancake Sundays and sugar-shack visits sweetened Canadian childhoods.",
+    "commonsFile": "Maple_syrup.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Maple_syrup",
+    "tags": [
+      "canada",
+      "food"
+    ]
+  },
+  {
+    "id": "timbits",
+    "slug": "doughnut-holes",
+    "name": "Doughnut Holes",
+    "category": "food-candy",
+    "introductionYear": 1976,
+    "commonYears": [
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "canada",
+      "united-states"
+    ],
+    "description": "Bite-sized doughnut treats became a Canadian coffee-shop childhood classic.",
+    "commonsFile": "Doughnut_holes.jpg",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Doughnut",
+    "tags": [
+      "canada",
+      "food"
+    ]
+  }
+]

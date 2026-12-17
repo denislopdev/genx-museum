@@ -1,0 +1,69 @@
+.memories h1 {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+}
+
+.memories__lead {
+  color: var(--ink-muted);
+}
+
+.memories__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.memories__toolbar .field {
+  flex: 1 1 220px;
+}
+
+.memories__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.collage-hidden {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+}
+
+.collage {
+  width: 1080px;
+  height: 1080px;
+  background: #1a130e;
+  color: #f3e6d4;
+  padding: 40px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-display);
+}
+
+.collage__title {
+  font-size: 48px;
+  letter-spacing: 0.06em;
+  color: #e8a05c;
+  margin-bottom: 24px;
+}
+
+.collage__grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.collage__grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.collage__foot {
+  margin-top: 20px;
+  font-family: var(--font-body);
+  font-size: 22px;
+  color: #b9a48a;
+}

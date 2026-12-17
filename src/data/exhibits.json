@@ -1,0 +1,8283 @@
+[
+  {
+    "id": "rubiks-cube",
+    "slug": "rubiks-cube",
+    "name": "Rubik's Cube",
+    "category": "toys",
+    "introductionYear": 1980,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "other",
+      "united-states",
+      "united-kingdom",
+      "germany",
+      "france",
+      "canada",
+      "japan"
+    ],
+    "description": "Ernő Rubik's colorful 3×3 puzzle became a worldwide craze after its international launch, filling bedrooms and schoolbags through the 1980s.",
+    "imagePath": "images/exhibits/rubiks-cube.svg",
+    "imageAuthor": "This image was created by me, Booyabazooka",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Rubik%27s_cube.svg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Rubik%27s_Cube",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Rubik's_cube.svg",
+    "tags": [
+      "puzzle",
+      "toy"
+    ],
+    "relatedIds": [
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon",
+      "transformers-optimus"
+    ]
+  },
+  {
+    "id": "hot-wheels-car",
+    "slug": "hot-wheels-car",
+    "name": "Hot Wheels Die-Cast Car",
+    "category": "toys",
+    "introductionYear": 1968,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Mattel's miniature die-cast cars and orange track sets were a staple of Gen X playrooms long after their late-1960s debut.",
+    "imagePath": "images/exhibits/hot-wheels-car.png",
+    "imageAuthor": "Eddie August Schneider",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Eddie_August_Schneider_(1911-1940)_in_Flying_magazine_on_October_1,_1931_with_I_Break_a_Record._This_is_page_27_of_the_magazine._This_is_page_1_of_5_of_the_article.png",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Hot_Wheels",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Eddie August Schneider (1911-1940) in Flying magazine on October 1, 1931 with I Break a Record. This is page 27 of the magazine. This is page 1 of 5 of the article.png",
+    "tags": [
+      "cars",
+      "die-cast"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "lego-bricks",
+      "simon",
+      "transformers-optimus"
+    ]
+  },
+  {
+    "id": "lego-bricks",
+    "slug": "lego-bricks",
+    "name": "LEGO Bricks",
+    "category": "toys",
+    "introductionYear": 1958,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "germany",
+      "united-kingdom",
+      "united-states",
+      "canada",
+      "france",
+      "japan"
+    ],
+    "description": "Interlocking plastic bricks remained a cornerstone of creative play throughout Gen X childhoods.",
+    "imagePath": "images/exhibits/lego-bricks.jpg",
+    "imageAuthor": "Benjamin D. Esham (bdesham)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lego_bricks.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Lego",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Lego_bricks.jpg",
+    "tags": [
+      "building"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "simon",
+      "transformers-optimus"
+    ]
+  },
+  {
+    "id": "frisbee",
+    "slug": "frisbee",
+    "name": "Frisbee",
+    "category": "outdoor-games",
+    "introductionYear": 1957,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "other",
+      "worldwide"
+    ],
+    "description": "Flying discs turned parks, beaches, and schoolyards into casual games of throw and catch.",
+    "imagePath": "images/exhibits/frisbee.jpg",
+    "imageAuthor": "Sara.alnassir",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Frisbee.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Frisbee",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Frisbee.jpg",
+    "tags": [
+      "disc"
+    ],
+    "relatedIds": [
+      "skateboard",
+      "marbles",
+      "hula-hoop",
+      "jump-rope"
+    ]
+  },
+  {
+    "id": "skateboard",
+    "slug": "skateboard",
+    "name": "Skateboard",
+    "category": "outdoor-games",
+    "introductionYear": 1950,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Urethane wheels and backyard ramps fueled skate culture that Gen X kids rode through the 1970s–90s.",
+    "imagePath": "images/exhibits/skateboard.jpg",
+    "imageAuthor": "Muhammad_Ali_Iqbal",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Skateboard.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Skateboarding",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Skateboard.jpg",
+    "tags": [
+      "skate"
+    ],
+    "relatedIds": [
+      "frisbee",
+      "marbles",
+      "hula-hoop",
+      "jump-rope"
+    ]
+  },
+  {
+    "id": "marbles",
+    "slug": "marbles",
+    "name": "Marbles",
+    "category": "outdoor-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "united-kingdom",
+      "canada"
+    ],
+    "description": "Glass marble games filled schoolyard circles and coat pockets with colorful spheres.",
+    "imagePath": "images/exhibits/marbles.jpg",
+    "imageAuthor": "Joe Mabel",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:JM_marbles_01.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Marbles_(toy)",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "JM marbles 01.jpg",
+    "tags": [
+      "glass"
+    ],
+    "relatedIds": [
+      "frisbee",
+      "skateboard",
+      "hula-hoop",
+      "jump-rope"
+    ]
+  },
+  {
+    "id": "boombox",
+    "slug": "boombox",
+    "name": "Boombox",
+    "category": "music",
+    "introductionYear": 1976,
+    "commonYears": [
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "united-kingdom",
+      "france",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Large portable cassette radios brought shared music to streets, parks, and bedrooms.",
+    "imagePath": "images/exhibits/boombox.jpg",
+    "imageAuthor": "Vilimish",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Boombox.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Boombox",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Boombox.jpg",
+    "tags": [
+      "radio",
+      "cassette"
+    ],
+    "relatedIds": [
+      "vinyl-lp",
+      "record-player",
+      "headphones-80s",
+      "walkman"
+    ]
+  },
+  {
+    "id": "vinyl-lp",
+    "slug": "vinyl-lp",
+    "name": "Vinyl LP Record",
+    "category": "music",
+    "introductionYear": 1948,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Long-playing vinyl records remained the primary album format in homes through much of the 1970s and 1980s.",
+    "imagePath": "images/exhibits/vinyl-lp.jpg",
+    "imageAuthor": "能無しさん",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Vinyl_record_LP_10inch.JPG",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/LP_record",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Vinyl record LP 10inch.JPG",
+    "tags": [
+      "vinyl"
+    ],
+    "relatedIds": [
+      "boombox",
+      "record-player",
+      "headphones-80s",
+      "walkman"
+    ]
+  },
+  {
+    "id": "record-player",
+    "slug": "record-player",
+    "name": "Record Player",
+    "category": "music",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Turntables and stereo consoles were the living-room heart of listening before CDs took over.",
+    "imagePath": "images/exhibits/record-player.jpg",
+    "imageAuthor": "Published 2007 by the California Department of Industrial Relations",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Turntable.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Phonograph",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Turntable.jpg",
+    "tags": [
+      "turntable"
+    ],
+    "relatedIds": [
+      "boombox",
+      "vinyl-lp",
+      "headphones-80s",
+      "walkman"
+    ]
+  },
+  {
+    "id": "headphones-80s",
+    "slug": "headphones-1980s",
+    "name": "Stereo Headphones",
+    "category": "music",
+    "introductionYear": 1979,
+    "commonYears": [
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "japan",
+      "united-states"
+    ],
+    "description": "Foam-padded portable headphones paired with Walkmans and home stereos for private listening.",
+    "imagePath": "images/exhibits/headphones-1980s.svg",
+    "imageAuthor": "Marek Mazurkiewicz",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Headphones_icon.svg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Headphones",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Headphones_icon.svg",
+    "tags": [
+      "audio"
+    ],
+    "relatedIds": [
+      "boombox",
+      "vinyl-lp",
+      "record-player",
+      "walkman"
+    ]
+  },
+  {
+    "id": "mixtape",
+    "slug": "mixtape",
+    "name": "Mixtape",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Hand-recorded cassette compilations were love letters, party playlists, and friendship currency.",
+    "imagePath": "images/exhibits/mixtape.jpg",
+    "imageAuthor": "Teamgoon at English Wikipedia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:8trackmixtape.JPG",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Mixtape",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "8trackmixtape.JPG",
+    "tags": [
+      "cassette",
+      "teen"
+    ],
+    "relatedIds": [
+      "yearbook",
+      "diary",
+      "prom",
+      "pachinko"
+    ]
+  },
+  {
+    "id": "crt-television",
+    "slug": "crt-television",
+    "name": "CRT Television",
+    "category": "television",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Bulky cathode-ray tube sets glowed in living rooms before flat panels existed.",
+    "imagePath": "images/exhibits/crt-television.jpg",
+    "imageAuthor": "Stefan Kühn",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Fernseher.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Fernseher.jpg",
+    "tags": [
+      "tv"
+    ],
+    "relatedIds": [
+      "vcr",
+      "remote-control",
+      "antenna-tv"
+    ]
+  },
+  {
+    "id": "vcr",
+    "slug": "vcr",
+    "name": "VCR",
+    "category": "television",
+    "introductionYear": 1976,
+    "commonYears": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "germany",
+      "france",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Videocassette recorders let families time-shift TV and pause rented movies at home.",
+    "imagePath": "images/exhibits/vcr.jpg",
+    "imageAuthor": "Priwo at German Wikipedia Later versions were uploaded by Joni2 at de.wikipedia.",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:VCR-03.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Videocassette_recorder",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "VCR-03.jpg",
+    "tags": [
+      "vhs"
+    ],
+    "relatedIds": [
+      "crt-television",
+      "remote-control",
+      "antenna-tv"
+    ]
+  },
+  {
+    "id": "vhs-tape",
+    "slug": "vhs-tape",
+    "name": "VHS Cassette",
+    "category": "movies",
+    "introductionYear": 1976,
+    "commonYears": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "japan",
+      "united-states"
+    ],
+    "description": "VHS cassettes filled rental shelves and family cabinets as the dominant home-video format.",
+    "imagePath": "images/exhibits/vhs-tape.jpg",
+    "imageAuthor": "Unknown",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:VHS_cassette.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/VHS",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "VHS_cassette.jpg",
+    "tags": [
+      "video"
+    ],
+    "relatedIds": [
+      "laserdisc",
+      "betamax"
+    ]
+  },
+  {
+    "id": "remote-control",
+    "slug": "tv-remote",
+    "name": "TV Remote Control",
+    "category": "television",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Infrared remotes ended trips to the set and became couch-side essentials.",
+    "imagePath": "images/exhibits/tv-remote.jpg",
+    "imageAuthor": "Sergei",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Remote_control.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Remote_control",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Remote_control.jpg",
+    "tags": [
+      "tv"
+    ],
+    "relatedIds": [
+      "crt-television",
+      "vcr",
+      "antenna-tv"
+    ]
+  },
+  {
+    "id": "laserdisc",
+    "slug": "laserdisc",
+    "name": "LaserDisc",
+    "category": "movies",
+    "introductionYear": 1978,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom"
+    ],
+    "description": "Large optical video discs offered higher quality than VHS for early home cinephiles.",
+    "imagePath": "images/exhibits/laserdisc.jpg",
+    "imageAuthor": "Windell Oskay",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:LaserDisc.jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/LaserDisc",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "LaserDisc.jpg",
+    "tags": [
+      "optical"
+    ],
+    "relatedIds": [
+      "vhs-tape",
+      "betamax"
+    ]
+  },
+  {
+    "id": "ibm-pc",
+    "slug": "ibm-pc",
+    "name": "IBM Personal Computer",
+    "category": "computers",
+    "introductionYear": 1981,
+    "commonYears": [
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "worldwide"
+    ],
+    "description": "The IBM PC and its clones defined office and later home computing standards.",
+    "imagePath": "images/exhibits/ibm-pc.jpg",
+    "imageAuthor": "Unknown",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:IBM_PC_5150.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "IBM_PC_5150.jpg",
+    "tags": [
+      "pc"
+    ],
+    "relatedIds": [
+      "macintosh",
+      "commodore-64",
+      "apple-ii",
+      "floppy-disk"
+    ]
+  },
+  {
+    "id": "macintosh",
+    "slug": "macintosh-128k",
+    "name": "Macintosh",
+    "category": "computers",
+    "introductionYear": 1984,
+    "commonYears": [
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "france",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Apple's all-in-one Macintosh popularized the graphical desktop for many users.",
+    "imagePath": "images/exhibits/macintosh-128k.jpg",
+    "imageAuthor": "Unknown",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Macintosh_128k.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Macintosh_128K",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Macintosh_128k.jpg",
+    "tags": [
+      "gui"
+    ],
+    "relatedIds": [
+      "ibm-pc",
+      "commodore-64",
+      "apple-ii",
+      "floppy-disk"
+    ]
+  },
+  {
+    "id": "atari-2600",
+    "slug": "atari-2600",
+    "name": "Atari 2600",
+    "category": "video-games",
+    "introductionYear": 1977,
+    "commonYears": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Woodgrain consoles and cartridge slots launched living-room video gaming for millions.",
+    "imagePath": "images/exhibits/atari-2600.jpg",
+    "imageAuthor": "Evan-Amos",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Atari_2600",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Atari-2600-Wood-4Sw-Set.jpg",
+    "tags": [
+      "console"
+    ],
+    "relatedIds": [
+      "nes",
+      "game-boy",
+      "arcade-cabinet",
+      "pac-man"
+    ]
+  },
+  {
+    "id": "denim-jeans",
+    "slug": "denim-jeans",
+    "name": "Blue Jeans",
+    "category": "fashion",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states"
+    ],
+    "description": "Denim jeans—from bell-bottoms to acid wash—were the everyday uniform of Gen X youth.",
+    "imagePath": "images/exhibits/denim-jeans.jpg",
+    "imageAuthor": "iluvrhinestones from seattle, oceania, upload by Herrick 08:08, 7 December 2007 (UTC)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:High_waisted_jeans_1435042736.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Jeans",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "High waisted jeans 1435042736.jpg",
+    "tags": [
+      "clothing"
+    ],
+    "relatedIds": [
+      "sneakers",
+      "leg-warmers",
+      "swatch-watch",
+      "slap-bracelet"
+    ]
+  },
+  {
+    "id": "basketball",
+    "slug": "basketball",
+    "name": "Basketball",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Driveway hoops and school gyms made basketball a year-round childhood sport.",
+    "imagePath": "images/exhibits/basketball.png",
+    "imageAuthor": "Reisio",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Basketball.png",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Basketball",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Basketball.png",
+    "tags": [
+      "hoops"
+    ],
+    "relatedIds": [
+      "soccer-ball",
+      "roller-skates",
+      "hockey-stick",
+      "tennis-racket"
+    ]
+  },
+  {
+    "id": "betamax",
+    "slug": "betamax",
+    "name": "Betamax",
+    "category": "movies",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "canada"
+    ],
+    "description": "Sony's Betamax fought—and largely lost—the format war with VHS.",
+    "imagePath": "images/exhibits/betamax.jpg",
+    "imageAuthor": "Beta_Max_Tape.jpg: Original uploader was Stevo81989 at en.wikipedia derivative work: Ubcule (talk)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Betamax_Tape_v2.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Betamax",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Betamax Tape v2.jpg",
+    "tags": [
+      "video"
+    ],
+    "relatedIds": [
+      "vhs-tape",
+      "laserdisc"
+    ]
+  },
+  {
+    "id": "simon",
+    "slug": "simon-game",
+    "name": "Simon",
+    "category": "toys",
+    "introductionYear": 1978,
+    "commonYears": [
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Four colored pads flashed sequences that tested memory at parties.",
+    "imagePath": "images/exhibits/simon-game.jpg",
+    "imageAuthor": "Larry D. Moore",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Simon_game.jpg",
+    "imageLicense": "CC BY 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Simon_(game)",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Simon_game.jpg",
+    "tags": [
+      "electronic"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "transformers-optimus"
+    ]
+  },
+  {
+    "id": "transformers-optimus",
+    "slug": "transformers-optimus",
+    "name": "Transformers Action Figure",
+    "category": "toys",
+    "introductionYear": 1984,
+    "commonYears": [
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "canada",
+      "united-kingdom",
+      "france",
+      "worldwide"
+    ],
+    "description": "Hasbro's Transformers robots-in-disguise line, launched from Takara designs, reshaped mid-1980s toy culture.",
+    "imagePath": "images/exhibits/transformers-optimus.jpg",
+    "imageAuthor": "tinyfroglet",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bumble_Bee_Cosplayer_at_SDCC_2008.jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Transformers_(toy_line)",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Bumble Bee Cosplayer at SDCC 2008.jpg",
+    "tags": [
+      "robot",
+      "action-figure"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "cabbage-patch-kids",
+    "slug": "cabbage-patch-kids",
+    "name": "Cabbage Patch Kids",
+    "category": "toys",
+    "introductionYear": 1982,
+    "commonYears": [
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Soft-sculpture dolls with adoption certificates sparked holiday store rushes in the early 1980s.",
+    "imagePath": "images/exhibits/cabbage-patch-kids.jpg",
+    "imageAuthor": "API data Catalogue record Photo",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Clothes,_doll_(AM_1999.176.35-2).jpg",
+    "imageLicense": "CC BY 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Cabbage_Patch_Kids",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Clothes, doll (AM 1999.176.35-2).jpg",
+    "tags": [
+      "doll"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "my-little-pony",
+    "slug": "my-little-pony",
+    "name": "My Little Pony",
+    "category": "toys",
+    "introductionYear": 1983,
+    "commonYears": [
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "france",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Hasbro's colorful ponies and accompanying cartoons defined mid-1980s play for many children.",
+    "imagePath": "images/exhibits/my-little-pony.jpg",
+    "imageAuthor": "cris sloan",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:My_Little_Pony_-_geograph.org.uk_-_312718.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/My_Little_Pony",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "My Little Pony - geograph.org.uk - 312718.jpg",
+    "tags": [
+      "pony"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "hula-hoop",
+    "slug": "hula-hoop",
+    "name": "Hula Hoop",
+    "category": "outdoor-games",
+    "introductionYear": 1958,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Plastic hoops spun around waists on playgrounds long after the original late-1950s fad.",
+    "imagePath": "images/exhibits/hula-hoop.jpg",
+    "imageAuthor": "Unterberg, Rolf",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F006150-0005,_M%C3%A4dchen_mit_%22Hula_Hupp%22_Reifen.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Hula_hoop",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Bundesarchiv B 145 Bild-F006150-0005, Mädchen mit \"Hula Hupp\" Reifen.jpg",
+    "tags": [
+      "hoop"
+    ],
+    "relatedIds": [
+      "frisbee",
+      "skateboard",
+      "marbles",
+      "jump-rope"
+    ]
+  },
+  {
+    "id": "jump-rope",
+    "slug": "jump-rope",
+    "name": "Jump Rope",
+    "category": "outdoor-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Skipping ropes and playground chants were everyday fixtures of elementary-school recesses.",
+    "imagePath": "images/exhibits/jump-rope.jpg",
+    "imageAuthor": "Osupon",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Jump_rope_for_children.JPG",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Skipping_rope",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Jump rope for children.JPG",
+    "tags": [
+      "recess"
+    ],
+    "relatedIds": [
+      "frisbee",
+      "skateboard",
+      "marbles",
+      "hula-hoop"
+    ]
+  },
+  {
+    "id": "yo-yo",
+    "slug": "yo-yo",
+    "name": "Yo-Yo",
+    "category": "toys",
+    "introductionYear": 1928,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "japan",
+      "worldwide"
+    ],
+    "description": "String-powered yo-yos returned in waves of playground popularity across Gen X years.",
+    "imagePath": "images/exhibits/yo-yo.jpg",
+    "imageAuthor": "Sam Felder",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yo-Yo_Ma.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Yo-yo",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Yo-Yo Ma.jpg",
+    "tags": [
+      "skill-toy"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "walkman",
+    "slug": "sony-walkman",
+    "name": "Sony Walkman",
+    "category": "music",
+    "introductionYear": 1979,
+    "commonYears": [
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "germany",
+      "france",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Sony's portable cassette player made personal headphones a public soundtrack for a generation.",
+    "imagePath": "images/exhibits/sony-walkman.jpg",
+    "imageAuthor": "Binarysequence",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Original_Sony_Walkman_TPS-L2.JPG",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Walkman",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Original Sony Walkman TPS-L2.JPG",
+    "tags": [
+      "cassette",
+      "portable"
+    ],
+    "relatedIds": [
+      "boombox",
+      "vinyl-lp",
+      "record-player",
+      "headphones-80s"
+    ]
+  },
+  {
+    "id": "cassette-tape",
+    "slug": "cassette-tape",
+    "name": "Compact Cassette",
+    "category": "music",
+    "introductionYear": 1963,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Philips' compact cassette became the everyday medium for albums, mixtapes, and answering machines.",
+    "imagePath": "images/exhibits/cassette-tape.jpg",
+    "imageAuthor": "Colin",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Photoelasticity_-_TDK_Head_Cleaner_-_Black_background.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Compact_Cassette",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Photoelasticity - TDK Head Cleaner - Black background.jpg",
+    "tags": [
+      "tape"
+    ],
+    "relatedIds": [
+      "boombox",
+      "vinyl-lp",
+      "record-player",
+      "headphones-80s"
+    ]
+  },
+  {
+    "id": "compact-disc",
+    "slug": "compact-disc",
+    "name": "Compact Disc",
+    "category": "music",
+    "introductionYear": 1982,
+    "commonYears": [
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "germany",
+      "united-kingdom",
+      "france",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Digital CDs began replacing vinyl and cassettes in living-room stereos during the mid-to-late 1980s.",
+    "imagePath": "images/exhibits/compact-disc.svg",
+    "imageAuthor": "The original uploader was Sakurambo~commonswiki at Wikimedia Commons.",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:OD_Compact_disc.svg",
+    "imageLicense": "CC BY-SA 2.5",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Compact_disc",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "OD Compact disc.svg",
+    "tags": [
+      "digital"
+    ],
+    "relatedIds": [
+      "boombox",
+      "vinyl-lp",
+      "record-player",
+      "headphones-80s"
+    ]
+  },
+  {
+    "id": "antenna-tv",
+    "slug": "rabbit-ears",
+    "name": "Rabbit-Ear Antenna",
+    "category": "television",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Indoor dipole antennas were adjusted endlessly to clear up broadcast snow.",
+    "imagePath": "images/exhibits/rabbit-ears.jpg",
+    "imageAuthor": "20px|link=User:Kcida10|Kcida10 Kcida10 (talk) (Uploads).",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:OTA_antenna.jpeg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Television_antenna",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "OTA antenna.jpeg",
+    "tags": [
+      "broadcast"
+    ],
+    "relatedIds": [
+      "crt-television",
+      "vcr",
+      "remote-control"
+    ]
+  },
+  {
+    "id": "commodore-64",
+    "slug": "commodore-64",
+    "name": "Commodore 64",
+    "category": "computers",
+    "introductionYear": 1982,
+    "commonYears": [
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "france",
+      "worldwide"
+    ],
+    "description": "The best-selling home computer of its era powered games, BASIC homework, and early demoscene culture.",
+    "imagePath": "images/exhibits/commodore-64.jpg",
+    "imageAuthor": "shane doucette from Saskatoon, CA",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Commodore_64.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Commodore_64",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Commodore 64.jpg",
+    "tags": [
+      "8-bit"
+    ],
+    "relatedIds": [
+      "ibm-pc",
+      "macintosh",
+      "apple-ii",
+      "floppy-disk"
+    ]
+  },
+  {
+    "id": "apple-ii",
+    "slug": "apple-ii",
+    "name": "Apple II",
+    "category": "computers",
+    "introductionYear": 1977,
+    "commonYears": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Apple's beige classic brought personal computing into schools and family dens.",
+    "imagePath": "images/exhibits/apple-ii.jpg",
+    "imageAuthor": "Marcin Wichary",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_II_Plus,_Museum_of_the_Moving_Image.jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Apple_II",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Apple II.jpg",
+    "tags": [
+      "school",
+      "8-bit"
+    ],
+    "relatedIds": [
+      "ibm-pc",
+      "macintosh",
+      "commodore-64",
+      "floppy-disk"
+    ]
+  },
+  {
+    "id": "floppy-disk",
+    "slug": "floppy-disk",
+    "name": "Floppy Disk",
+    "category": "computers",
+    "introductionYear": 1971,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "5.25-inch and later 3.5-inch floppies carried games, documents, and boot disks everywhere.",
+    "imagePath": "images/exhibits/floppy-disk.jpg",
+    "imageAuthor": "Shizhao",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Floppy_disk.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Floppy_disk",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Floppy disk.jpg",
+    "tags": [
+      "storage"
+    ],
+    "relatedIds": [
+      "ibm-pc",
+      "macintosh",
+      "commodore-64",
+      "apple-ii"
+    ]
+  },
+  {
+    "id": "dot-matrix-printer",
+    "slug": "dot-matrix-printer",
+    "name": "Dot Matrix Printer",
+    "category": "computers",
+    "introductionYear": 1975,
+    "commonYears": [
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "japan"
+    ],
+    "description": "Tractor-fed paper and noisy print heads soundtracked homework and office reports.",
+    "imagePath": "images/exhibits/dot-matrix-printer.jpg",
+    "imageAuthor": "Joel21 at Hebrew Wikipedia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Olivetti_Underwood_typewriter.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Dot_matrix_printing",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Dot matrix printer.jpg",
+    "tags": [
+      "printer"
+    ],
+    "relatedIds": [
+      "ibm-pc",
+      "macintosh",
+      "commodore-64",
+      "apple-ii"
+    ]
+  },
+  {
+    "id": "amiga-500",
+    "slug": "amiga-500",
+    "name": "Commodore Amiga 500",
+    "category": "computers",
+    "introductionYear": 1987,
+    "commonYears": [
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994
+    ],
+    "countries": [
+      "united-states",
+      "united-kingdom",
+      "germany",
+      "france",
+      "canada"
+    ],
+    "description": "The Amiga 500 delivered advanced graphics and sound that thrilled late-1980s home users.",
+    "imagePath": "images/exhibits/amiga-500.jpg",
+    "imageAuthor": "Bill Bertram",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Amiga500_system.jpg",
+    "imageLicense": "CC BY-SA 2.5",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Amiga_500",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Amiga500 system.jpg",
+    "tags": [
+      "16-bit"
+    ],
+    "relatedIds": [
+      "ibm-pc",
+      "macintosh",
+      "commodore-64",
+      "apple-ii"
+    ]
+  },
+  {
+    "id": "nes",
+    "slug": "nintendo-entertainment-system",
+    "name": "Nintendo Entertainment System",
+    "category": "video-games",
+    "introductionYear": 1985,
+    "commonYears": [
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "canada",
+      "united-kingdom",
+      "france",
+      "germany",
+      "worldwide"
+    ],
+    "description": "The NES revived the console market after the early-1980s crash and defined late-1980s play.",
+    "imagePath": "images/exhibits/nintendo-entertainment-system.jpg",
+    "imageAuthor": "Evan-Amos",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "NES-Console-Set.jpg",
+    "tags": [
+      "console",
+      "8-bit"
+    ],
+    "relatedIds": [
+      "atari-2600",
+      "game-boy",
+      "arcade-cabinet",
+      "pac-man"
+    ]
+  },
+  {
+    "id": "game-boy",
+    "slug": "game-boy",
+    "name": "Nintendo Game Boy",
+    "category": "video-games",
+    "introductionYear": 1989,
+    "commonYears": [
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "germany",
+      "france",
+      "canada",
+      "worldwide"
+    ],
+    "description": "The gray handheld and Tetris cartridge turned car rides and recess into gaming sessions.",
+    "imagePath": "images/exhibits/game-boy.jpg",
+    "imageAuthor": "PiaCarrot",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Game_Boy.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Game_Boy",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Game Boy.jpg",
+    "tags": [
+      "handheld"
+    ],
+    "relatedIds": [
+      "atari-2600",
+      "nes",
+      "arcade-cabinet",
+      "pac-man"
+    ]
+  },
+  {
+    "id": "arcade-cabinet",
+    "slug": "arcade-cabinet",
+    "name": "Arcade Cabinet",
+    "category": "video-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Coin-op cabinets in malls and pizza parlors were pilgrimage sites for high-score hunters.",
+    "imagePath": "images/exhibits/arcade-cabinet.png",
+    "imageAuthor": "Arthur E. Helm, Stuart J. Keane",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Arcade_cabinet_patent_image.png",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Arcade_cabinet",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Arcade cabinet patent image.png",
+    "tags": [
+      "arcade"
+    ],
+    "relatedIds": [
+      "atari-2600",
+      "nes",
+      "game-boy",
+      "pac-man"
+    ]
+  },
+  {
+    "id": "pac-man",
+    "slug": "pac-man",
+    "name": "Pac-Man",
+    "category": "video-games",
+    "introductionYear": 1980,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "worldwide"
+    ],
+    "description": "Namco's maze-chase icon spilled from arcades into merchandise and home ports worldwide.",
+    "imagePath": "images/exhibits/pac-man.jpg",
+    "imageAuthor": "Marshall Astor from San Pedro, United States",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Super_Pac-Man_-_Bally_Midway_Namco_arcade_cabinet.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pac-Man",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Super Pac-Man - Bally Midway Namco arcade cabinet.jpg",
+    "tags": [
+      "arcade"
+    ],
+    "relatedIds": [
+      "atari-2600",
+      "nes",
+      "game-boy",
+      "arcade-cabinet"
+    ]
+  },
+  {
+    "id": "tetris",
+    "slug": "tetris",
+    "name": "Tetris",
+    "category": "video-games",
+    "introductionYear": 1984,
+    "commonYears": [
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "ussr",
+      "united-states",
+      "japan",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Alexey Pajitnov's falling-block puzzle became a global phenomenon, especially with Game Boy.",
+    "imagePath": "images/exhibits/tetris.png",
+    "imageAuthor": "Unknown",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Tetris_gravity_(natural).png",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Tetris",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Tetris gravity (natural).png",
+    "tags": [
+      "puzzle"
+    ],
+    "relatedIds": [
+      "atari-2600",
+      "nes",
+      "game-boy",
+      "arcade-cabinet"
+    ]
+  },
+  {
+    "id": "joystick",
+    "slug": "arcade-joystick",
+    "name": "Arcade Joystick",
+    "category": "video-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Ball-top joysticks and chunky buttons were the tactile interface of arcade and early home games.",
+    "imagePath": "images/exhibits/arcade-joystick.jpg",
+    "imageAuthor": "User DopefishJustin on en.wikipedia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Joystick.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Joystick",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Joystick.jpg",
+    "tags": [
+      "controller"
+    ],
+    "relatedIds": [
+      "atari-2600",
+      "nes",
+      "game-boy",
+      "arcade-cabinet"
+    ]
+  },
+  {
+    "id": "super-nintendo",
+    "slug": "super-nintendo",
+    "name": "Super Nintendo",
+    "category": "video-games",
+    "introductionYear": 1990,
+    "commonYears": [
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "france",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Nintendo's 16-bit successor arrived as the 1990s began, carrying Mode 7 spectacle into homes.",
+    "imagePath": "images/exhibits/super-nintendo.jpg",
+    "imageAuthor": "Evan-Amos",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:SNES-Mod1-Console-Set.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "SNES-Mod1-Console-Set.jpg",
+    "tags": [
+      "console",
+      "16-bit"
+    ],
+    "relatedIds": [
+      "atari-2600",
+      "nes",
+      "game-boy",
+      "arcade-cabinet"
+    ]
+  },
+  {
+    "id": "de-lorean",
+    "slug": "de-lorean-dmc-12",
+    "name": "DeLorean DMC-12",
+    "category": "cars",
+    "introductionYear": 1981,
+    "commonYears": [
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Stainless gull-wing doors and Back to the Future cemented the DeLorean in Gen X imagination.",
+    "imagePath": "images/exhibits/de-lorean-dmc-12.jpg",
+    "imageAuthor": "Jesusbella",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:DeLorean_DMC-12.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "DeLorean DMC-12.jpg",
+    "tags": [
+      "car"
+    ],
+    "relatedIds": [
+      "volkswagen-beetle",
+      "station-wagon",
+      "lada",
+      "minivan"
+    ]
+  },
+  {
+    "id": "volkswagen-beetle",
+    "slug": "volkswagen-beetle",
+    "name": "Volkswagen Beetle",
+    "category": "cars",
+    "introductionYear": 1938,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "germany",
+      "united-states",
+      "canada",
+      "other",
+      "worldwide"
+    ],
+    "description": "The Beetle remained a familiar street presence and first-car dream through Gen X youth.",
+    "imagePath": "images/exhibits/volkswagen-beetle.jpg",
+    "imageAuthor": "IFCAR",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:VW_Beetle.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Beetle",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "VW Beetle.jpg",
+    "tags": [
+      "car"
+    ],
+    "relatedIds": [
+      "de-lorean",
+      "station-wagon",
+      "lada",
+      "minivan"
+    ]
+  },
+  {
+    "id": "station-wagon",
+    "slug": "station-wagon",
+    "name": "Station Wagon",
+    "category": "cars",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Family wagons with woodgrain trim hauled kids, gear, and road-trip memories.",
+    "imagePath": "images/exhibits/station-wagon.jpg",
+    "imageAuthor": "Lars-Göran Lindgren Sweden",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Plymouth_Station_Wagon_1954_two-door.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Station_wagon",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Plymouth Station Wagon 1954 two-door.jpg",
+    "tags": [
+      "family-car"
+    ],
+    "relatedIds": [
+      "de-lorean",
+      "volkswagen-beetle",
+      "lada",
+      "minivan"
+    ]
+  },
+  {
+    "id": "sneakers",
+    "slug": "sneakers",
+    "name": "Sneakers",
+    "category": "fashion",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Athletic sneakers crossed from gym floors into everyday street fashion.",
+    "imagePath": "images/exhibits/sneakers.jpg",
+    "imageAuthor": "Nagarjun",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sneakers.jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Sneakers",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Sneakers.jpg",
+    "tags": [
+      "shoes"
+    ],
+    "relatedIds": [
+      "denim-jeans",
+      "leg-warmers",
+      "swatch-watch",
+      "slap-bracelet"
+    ]
+  },
+  {
+    "id": "leg-warmers",
+    "slug": "leg-warmers",
+    "name": "Leg Warmers",
+    "category": "fashion",
+    "introductionYear": 1980,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "france",
+      "worldwide"
+    ],
+    "description": "Knit leg warmers leapt from dance studios into everyday 1980s street style.",
+    "imagePath": "images/exhibits/leg-warmers.jpg",
+    "imageAuthor": "David Ring",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Leg_warmers.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Leg_warmer",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Leg warmers.jpg",
+    "tags": [
+      "80s"
+    ],
+    "relatedIds": [
+      "denim-jeans",
+      "sneakers",
+      "swatch-watch",
+      "slap-bracelet"
+    ]
+  },
+  {
+    "id": "swatch-watch",
+    "slug": "swatch-watch",
+    "name": "Swatch Watch",
+    "category": "fashion",
+    "introductionYear": 1983,
+    "commonYears": [
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992
+    ],
+    "countries": [
+      "other",
+      "united-states",
+      "germany",
+      "france",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Colorful plastic Swiss watches turned timekeeping into a collectible fashion statement.",
+    "imagePath": "images/exhibits/swatch-watch.svg",
+    "imageAuthor": "Swatch",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Swatch_beat_Logo.svg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Swatch",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Swatch beat Logo.svg",
+    "tags": [
+      "watch"
+    ],
+    "relatedIds": [
+      "denim-jeans",
+      "sneakers",
+      "leg-warmers",
+      "slap-bracelet"
+    ]
+  },
+  {
+    "id": "trapper-keeper",
+    "slug": "trapper-keeper",
+    "name": "Trapper Keeper",
+    "category": "school",
+    "introductionYear": 1978,
+    "commonYears": [
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Velcro-flap binders organized folders with loud covers that defined school hallways.",
+    "imagePath": "images/exhibits/trapper-keeper.jpg",
+    "imageAuthor": "Yortizsoto16",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Trapper_Keeper.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Trapper_Keeper",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Trapper Keeper.jpg",
+    "tags": [
+      "binder"
+    ],
+    "relatedIds": [
+      "chalkboard",
+      "pencil-case",
+      "overhead-projector",
+      "globe"
+    ]
+  },
+  {
+    "id": "chalkboard",
+    "slug": "chalkboard",
+    "name": "Chalkboard",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Slate boards and chalk dust defined classrooms before whiteboards and projectors.",
+    "imagePath": "images/exhibits/chalkboard.jpg",
+    "imageAuthor": "Unknown",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Chalkboard.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Blackboard",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Chalkboard.jpg",
+    "tags": [
+      "classroom"
+    ],
+    "relatedIds": [
+      "trapper-keeper",
+      "pencil-case",
+      "overhead-projector",
+      "globe"
+    ]
+  },
+  {
+    "id": "pencil-case",
+    "slug": "pencil-case",
+    "name": "Pencil Case",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Zippered cases held No. 2 pencils, erasers, and the occasional illicit candy.",
+    "imagePath": "images/exhibits/pencil-case.jpg",
+    "imageAuthor": "No machine-readable author provided. Xjaja~commonswiki assumed (based on copyright claims).",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pencil_case.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pencil_case",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Pencil case.jpg",
+    "tags": [
+      "stationery"
+    ],
+    "relatedIds": [
+      "trapper-keeper",
+      "chalkboard",
+      "overhead-projector",
+      "globe"
+    ]
+  },
+  {
+    "id": "overhead-projector",
+    "slug": "overhead-projector",
+    "name": "Overhead Projector",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Transparency sheets and bright lamps projected lessons onto classroom walls.",
+    "imagePath": "images/exhibits/overhead-projector.jpg",
+    "imageAuthor": "Swadim",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Overhead_projector.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Overhead_projector",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Overhead projector.jpg",
+    "tags": [
+      "classroom"
+    ],
+    "relatedIds": [
+      "trapper-keeper",
+      "chalkboard",
+      "pencil-case",
+      "globe"
+    ]
+  },
+  {
+    "id": "globe",
+    "slug": "classroom-globe",
+    "name": "Classroom Globe",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Spinning classroom globes taught geography before interactive maps.",
+    "imagePath": "images/exhibits/classroom-globe.jpg",
+    "imageAuthor": "Laure5493",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Globe.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Globe",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Globe.jpg",
+    "tags": [
+      "geography"
+    ],
+    "relatedIds": [
+      "trapper-keeper",
+      "chalkboard",
+      "pencil-case",
+      "overhead-projector"
+    ]
+  },
+  {
+    "id": "candy-cigarettes",
+    "slug": "candy-cigarettes",
+    "name": "Candy Cigarettes",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "france",
+      "germany"
+    ],
+    "description": "Chalky candy sticks packaged like cigarettes were a controversial corner-store treat of the era.",
+    "imagePath": "images/exhibits/candy-cigarettes.jpg",
+    "imageAuthor": "Shayan (USA)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:No_candy_for_babies.jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Candy_cigarette",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "No candy for babies.jpg",
+    "tags": [
+      "candy"
+    ],
+    "relatedIds": [
+      "pop-rocks",
+      "ice-cream-truck",
+      "falafel",
+      "penny-candy"
+    ]
+  },
+  {
+    "id": "pop-rocks",
+    "slug": "pop-rocks",
+    "name": "Pop Rocks",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Carbonated candy that crackled on the tongue fueled playground myths and sugar rushes.",
+    "imagePath": "images/exhibits/pop-rocks.jpg",
+    "imageAuthor": "Robert M. Lavinsky",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Grossular-Vesuvianite-usa22abg.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pop_Rocks",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Grossular-Vesuvianite-usa22abg.jpg",
+    "tags": [
+      "candy"
+    ],
+    "relatedIds": [
+      "candy-cigarettes",
+      "ice-cream-truck",
+      "falafel",
+      "penny-candy"
+    ]
+  },
+  {
+    "id": "ice-cream-truck",
+    "slug": "ice-cream-truck",
+    "name": "Ice Cream Truck",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Jingles down the block meant sprinting for change and frozen treats.",
+    "imagePath": "images/exhibits/ice-cream-truck.jpg",
+    "imageAuthor": "klara from urbana, usa",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Ice_cream_truck.jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Ice_cream_van",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Ice cream truck.jpg",
+    "tags": [
+      "summer"
+    ],
+    "relatedIds": [
+      "candy-cigarettes",
+      "pop-rocks",
+      "falafel",
+      "penny-candy"
+    ]
+  },
+  {
+    "id": "rotary-phone",
+    "slug": "rotary-phone",
+    "name": "Rotary Telephone",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "ussr",
+      "germany",
+      "france",
+      "israel"
+    ],
+    "description": "Finger-dial phones with coiled cords anchored kitchens and hall tables.",
+    "imagePath": "images/exhibits/rotary-phone.jpg",
+    "imageAuthor": "Maksym Kozlenko",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Rotary_dial_telephone.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Rotary_dial",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Rotary dial telephone.jpg",
+    "tags": [
+      "phone"
+    ],
+    "relatedIds": [
+      "push-button-phone",
+      "pager",
+      "answering-machine",
+      "fax-machine"
+    ]
+  },
+  {
+    "id": "push-button-phone",
+    "slug": "push-button-phone",
+    "name": "Push-Button Phone",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada"
+    ],
+    "description": "Tone-dial phones gradually replaced rotary dials in homes and offices.",
+    "imagePath": "images/exhibits/push-button-phone.svg",
+    "imageAuthor": "RRZEicons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Phone_1.svg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Push-button_telephone",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Phone 1.svg",
+    "tags": [
+      "phone"
+    ],
+    "relatedIds": [
+      "rotary-phone",
+      "pager",
+      "answering-machine",
+      "fax-machine"
+    ]
+  },
+  {
+    "id": "pager",
+    "slug": "pager",
+    "name": "Pager / Beeper",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "united-kingdom",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Numeric pagers clipped to belts before mobile phones became common for teens.",
+    "imagePath": "images/exhibits/pager.jpg",
+    "imageAuthor": "Hades2k",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pager.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pager",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Pager.jpg",
+    "tags": [
+      "beeper"
+    ],
+    "relatedIds": [
+      "rotary-phone",
+      "push-button-phone",
+      "answering-machine",
+      "fax-machine"
+    ]
+  },
+  {
+    "id": "answering-machine",
+    "slug": "answering-machine",
+    "name": "Answering Machine",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "united-kingdom",
+      "canada",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Cassette answering machines captured missed calls with personalized outgoing messages.",
+    "imagePath": "images/exhibits/answering-machine.jpg",
+    "imageAuthor": "Kitsya",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Autoanswer-mikrokassete.JPG",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Answering_machine",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Autoanswer-mikrokassete.JPG",
+    "tags": [
+      "phone"
+    ],
+    "relatedIds": [
+      "rotary-phone",
+      "push-button-phone",
+      "pager",
+      "fax-machine"
+    ]
+  },
+  {
+    "id": "fax-machine",
+    "slug": "fax-machine",
+    "name": "Fax Machine",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "germany",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Thermal paper and screeching handshakes moved documents across offices worldwide.",
+    "imagePath": "images/exhibits/fax-machine.png",
+    "imageAuthor": "Iconshock",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Fax_icon.png",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Fax",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Fax icon.png",
+    "tags": [
+      "office"
+    ],
+    "relatedIds": [
+      "rotary-phone",
+      "push-button-phone",
+      "pager",
+      "answering-machine"
+    ]
+  },
+  {
+    "id": "payphone",
+    "slug": "payphone",
+    "name": "Payphone",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "ussr",
+      "israel",
+      "france",
+      "germany"
+    ],
+    "description": "Coin-operated street phones were the public lifeline before everyone carried a mobile.",
+    "imagePath": "images/exhibits/payphone.png",
+    "imageAuthor": "Takuya Nakayama 中山 卓也 Takuya~commonswiki",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1C_Payphone_-_Bell_System,_Made_by_Western_Electric,_July_1979.png",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Payphone",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "1C Payphone - Bell System, Made by Western Electric, July 1979.png",
+    "tags": [
+      "phone"
+    ],
+    "relatedIds": [
+      "rotary-phone",
+      "push-button-phone",
+      "pager",
+      "answering-machine"
+    ]
+  },
+  {
+    "id": "microwave",
+    "slug": "microwave-oven",
+    "name": "Microwave Oven",
+    "category": "household",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Countertop microwaves remade after-school snacks and leftovers.",
+    "imagePath": "images/exhibits/microwave-oven.jpg",
+    "imageAuthor": "Apoltix",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Microwave_oven.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Microwave_oven",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Microwave oven.jpg",
+    "tags": [
+      "kitchen"
+    ],
+    "relatedIds": [
+      "polaroid-camera",
+      "lava-lamp",
+      "toaster",
+      "blender"
+    ]
+  },
+  {
+    "id": "polaroid-camera",
+    "slug": "polaroid-camera",
+    "name": "Polaroid Instant Camera",
+    "category": "household",
+    "introductionYear": 1972,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Instant film cameras delivered prints that developed in hand at parties and trips.",
+    "imagePath": "images/exhibits/polaroid-camera.jpg",
+    "imageAuthor": "Odojl,",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Polaroid_camera.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Instant_camera",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Polaroid camera.jpg",
+    "tags": [
+      "camera"
+    ],
+    "relatedIds": [
+      "microwave",
+      "lava-lamp",
+      "toaster",
+      "blender"
+    ]
+  },
+  {
+    "id": "lava-lamp",
+    "slug": "lava-lamp",
+    "name": "Lava Lamp",
+    "category": "household",
+    "introductionYear": 1963,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-kingdom",
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Blobbing wax lamps cast slow psychedelic light in dens and teen bedrooms.",
+    "imagePath": "images/exhibits/lava-lamp.jpg",
+    "imageAuthor": "The original uploader was Shadster at Czech Wikipedia.",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lava_lamp.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Lava_lamp",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Lava lamp.jpg",
+    "tags": [
+      "decor"
+    ],
+    "relatedIds": [
+      "microwave",
+      "polaroid-camera",
+      "toaster",
+      "blender"
+    ]
+  },
+  {
+    "id": "board-game-monopoly",
+    "slug": "monopoly",
+    "name": "Monopoly Board Game",
+    "category": "toys",
+    "introductionYear": 1935,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "united-kingdom",
+      "canada"
+    ],
+    "description": "Family game nights stretched for hours around property trading and hotel building.",
+    "imagePath": "images/exhibits/monopoly.jpg",
+    "imageAuthor": "Yahya",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Monopoly_board_game.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Monopoly board game.jpg",
+    "tags": [
+      "board-game"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "operation-game",
+    "slug": "operation-game",
+    "name": "Operation Game",
+    "category": "toys",
+    "introductionYear": 1965,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Tweezers, buzzing noses, and plastic ailments made careful hands a party skill.",
+    "imagePath": "images/exhibits/operation-game.png",
+    "imageAuthor": "Duval, Pierre (1619-1683)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Game_of_France_WDL3026.png",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Operation_(game)",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "The Game of France WDL3026.png",
+    "tags": [
+      "board-game"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "national-geographic",
+    "slug": "national-geographic",
+    "name": "National Geographic Magazine",
+    "category": "magazines",
+    "introductionYear": 1888,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Yellow-bordered magazines stacked in living rooms brought the world to coffee tables.",
+    "imagePath": "images/exhibits/national-geographic.jpg",
+    "imageAuthor": "National Geographic Magazine",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1915NatGeog.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/National_Geographic",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "1915NatGeog.jpg",
+    "tags": [
+      "magazine"
+    ],
+    "relatedIds": [
+      "comic-book",
+      "tv-guide",
+      "mad-magazine"
+    ]
+  },
+  {
+    "id": "comic-book",
+    "slug": "comic-book",
+    "name": "Comic Book",
+    "category": "magazines",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "france",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Spin racks of comics at drugstores and newsstands fueled after-school reading.",
+    "imagePath": "images/exhibits/comic-book.jpg",
+    "imageAuthor": "The original uploader was Konczewski at English Wikipedia.",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Fantastic_Comics_1.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Comic_book",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Fantastic Comics 1.jpg",
+    "tags": [
+      "comics"
+    ],
+    "relatedIds": [
+      "national-geographic",
+      "tv-guide",
+      "mad-magazine"
+    ]
+  },
+  {
+    "id": "tv-guide",
+    "slug": "tv-guide",
+    "name": "TV Guide",
+    "category": "magazines",
+    "introductionYear": 1953,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Weekly listings told families what was on before on-screen guides.",
+    "imagePath": "images/exhibits/tv-guide.jpg",
+    "imageAuthor": "number1twcfan",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:TV_Guide_Channel_Hardware.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/TV_Guide",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "TV Guide Channel Hardware.jpg",
+    "tags": [
+      "listings"
+    ],
+    "relatedIds": [
+      "national-geographic",
+      "comic-book",
+      "mad-magazine"
+    ]
+  },
+  {
+    "id": "soccer-ball",
+    "slug": "soccer-ball",
+    "name": "Soccer Ball",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-kingdom",
+      "germany",
+      "france",
+      "israel",
+      "ussr",
+      "japan"
+    ],
+    "description": "Black-and-white panels bounced across schoolyards and neighborhood parks.",
+    "imagePath": "images/exhibits/soccer-ball.svg",
+    "imageAuthor": "Pumbaa80",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Soccer_ball.svg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Ball_(association_football)",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Soccer ball.svg",
+    "tags": [
+      "football"
+    ],
+    "relatedIds": [
+      "basketball",
+      "roller-skates",
+      "hockey-stick",
+      "tennis-racket"
+    ]
+  },
+  {
+    "id": "roller-skates",
+    "slug": "roller-skates",
+    "name": "Roller Skates",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Quad skates filled rinks with disco lights and birthday parties.",
+    "imagePath": "images/exhibits/roller-skates.jpg",
+    "imageAuthor": "Tiia Monto",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Roller_skates.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Roller_skates",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Roller skates.jpg",
+    "tags": [
+      "skating"
+    ],
+    "relatedIds": [
+      "basketball",
+      "soccer-ball",
+      "hockey-stick",
+      "tennis-racket"
+    ]
+  },
+  {
+    "id": "bicycle",
+    "slug": "bicycle",
+    "name": "Bicycle",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Bikes meant freedom—to friends' houses, corner stores, and beyond the block.",
+    "imagePath": "images/exhibits/bicycle.jpg",
+    "imageAuthor": "Pratap555",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Three_rusty_bicycles.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Bicycle",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Bicycle.jpg",
+    "tags": [
+      "bike"
+    ],
+    "relatedIds": [
+      "swing-set",
+      "slide",
+      "teddy-bear",
+      "library-card"
+    ]
+  },
+  {
+    "id": "swing-set",
+    "slug": "swing-set",
+    "name": "Swing Set",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Backyard and park swings launched kids toward sky and scraped knees.",
+    "imagePath": "images/exhibits/swing-set.jpg",
+    "imageAuthor": "Everyday English",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Swing_set.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Swing_(seat)",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Swing set.jpg",
+    "tags": [
+      "playground"
+    ],
+    "relatedIds": [
+      "bicycle",
+      "slide",
+      "teddy-bear",
+      "library-card"
+    ]
+  },
+  {
+    "id": "slide",
+    "slug": "playground-slide",
+    "name": "Playground Slide",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Metal slides that burned in summer sun were playground rites of passage.",
+    "imagePath": "images/exhibits/playground-slide.jpg",
+    "imageAuthor": "Unknown",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Playground_slide.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Playground_slide",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Playground slide.jpg",
+    "tags": [
+      "playground"
+    ],
+    "relatedIds": [
+      "bicycle",
+      "swing-set",
+      "teddy-bear",
+      "library-card"
+    ]
+  },
+  {
+    "id": "teddy-bear",
+    "slug": "teddy-bear",
+    "name": "Teddy Bear",
+    "category": "childhood",
+    "introductionYear": 1902,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Stuffed bears kept watch from pillows through nightmares and sick days.",
+    "imagePath": "images/exhibits/teddy-bear.jpg",
+    "imageAuthor": "prawdapunk",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Teddy_bear.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Teddy_bear",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Teddy bear.jpg",
+    "tags": [
+      "plush"
+    ],
+    "relatedIds": [
+      "bicycle",
+      "swing-set",
+      "slide",
+      "library-card"
+    ]
+  },
+  {
+    "id": "yearbook",
+    "slug": "yearbook",
+    "name": "Yearbook",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Signed yearbooks froze friendships and hairstyles in glossy pages.",
+    "imagePath": "images/exhibits/yearbook.jpg",
+    "imageAuthor": "Manteo High School (Manteo, N.C.)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Manteo_High_School_Yearbook_(1956)_-_DPLA_-_76bc6b01396d2988d498910e8fa83f26_(page_28).jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Yearbook",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Manteo High School Yearbook (1956) - DPLA - 76bc6b01396d2988d498910e8fa83f26 (page 28).jpg",
+    "tags": [
+      "school"
+    ],
+    "relatedIds": [
+      "mixtape",
+      "diary",
+      "prom",
+      "pachinko"
+    ]
+  },
+  {
+    "id": "calculator",
+    "slug": "pocket-calculator",
+    "name": "Pocket Calculator",
+    "category": "technology",
+    "introductionYear": 1972,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "worldwide"
+    ],
+    "description": "Solar and battery calculators moved from novelty to required school gear.",
+    "imagePath": "images/exhibits/pocket-calculator.jpg",
+    "imageAuthor": "Dimljacic",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pocket_calculator.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Calculator",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Pocket calculator.jpg",
+    "tags": [
+      "math"
+    ],
+    "relatedIds": [
+      "digital-watch",
+      "tape-recorder",
+      "super-8",
+      "typewriter"
+    ]
+  },
+  {
+    "id": "digital-watch",
+    "slug": "digital-watch",
+    "name": "Digital Watch",
+    "category": "technology",
+    "introductionYear": 1972,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "worldwide"
+    ],
+    "description": "LED and LCD wristwatches flashed time with a button press.",
+    "imagePath": "images/exhibits/digital-watch.jpg",
+    "imageAuthor": "Paul Gauguin",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin-_Manao_tupapau_(The_Spirit_of_the_Dead_Keep_Watch).JPG",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Digital_watch",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Paul Gauguin- Manao tupapau (The Spirit of the Dead Keep Watch).JPG",
+    "tags": [
+      "watch"
+    ],
+    "relatedIds": [
+      "calculator",
+      "tape-recorder",
+      "super-8",
+      "typewriter"
+    ]
+  },
+  {
+    "id": "tape-recorder",
+    "slug": "cassette-recorder",
+    "name": "Cassette Recorder",
+    "category": "technology",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "japan",
+      "worldwide"
+    ],
+    "description": "Portable recorders captured radio hits, jokes, and bedroom interviews.",
+    "imagePath": "images/exhibits/cassette-recorder.jpg",
+    "imageAuthor": "Eddau",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cassette_Player_and_Recorder_for_the_Blind_IMG_0152.JPG",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Cassette_deck",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Cassette Player and Recorder for the Blind IMG 0152.JPG",
+    "tags": [
+      "audio"
+    ],
+    "relatedIds": [
+      "calculator",
+      "digital-watch",
+      "super-8",
+      "typewriter"
+    ]
+  },
+  {
+    "id": "lada",
+    "slug": "lada-car",
+    "name": "Lada Automobile",
+    "category": "cars",
+    "introductionYear": 1970,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "ussr",
+      "other"
+    ],
+    "description": "Lada family cars based on Fiat designs were everyday transportation across the Soviet sphere.",
+    "imagePath": "images/exhibits/lada-car.jpg",
+    "imageAuthor": "Charlie from United Kingdom",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1980s_Lada_Riva_1300_S_(10349639174).jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Lada",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "1980s Lada Riva 1300 S (10349639174).jpg",
+    "tags": [
+      "ussr",
+      "car"
+    ],
+    "relatedIds": [
+      "de-lorean",
+      "volkswagen-beetle",
+      "station-wagon",
+      "minivan"
+    ]
+  },
+  {
+    "id": "matryoshka",
+    "slug": "matryoshka",
+    "name": "Matryoshka Dolls",
+    "category": "toys",
+    "introductionYear": 1890,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "ussr",
+      "other"
+    ],
+    "description": "Nesting wooden dolls remained a familiar folk toy and souvenir across Soviet childhoods.",
+    "imagePath": "images/exhibits/matryoshka.jpg",
+    "imageAuthor": "SUN JIAYI's",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Matryoshka_doll.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Matryoshka_doll",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Matryoshka doll.jpg",
+    "tags": [
+      "ussr",
+      "folk"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "falafel",
+    "slug": "falafel",
+    "name": "Falafel",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "israel",
+      "other"
+    ],
+    "description": "Street falafel in pita was a defining after-school and weekend food for many Israeli kids.",
+    "imagePath": "images/exhibits/falafel.jpg",
+    "imageAuthor": "NB",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Falafel.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Falafel",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Falafel.jpg",
+    "tags": [
+      "israel",
+      "food"
+    ],
+    "relatedIds": [
+      "candy-cigarettes",
+      "pop-rocks",
+      "ice-cream-truck",
+      "penny-candy"
+    ]
+  },
+  {
+    "id": "game-watch",
+    "slug": "nintendo-game-and-watch",
+    "name": "Game & Watch",
+    "category": "video-games",
+    "introductionYear": 1980,
+    "commonYears": [
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "france",
+      "germany",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Nintendo's LCD handhelds with dual screens and flip cases predates the Game Boy.",
+    "imagePath": "images/exhibits/nintendo-game-and-watch.jpg",
+    "imageAuthor": "Evan-Amos",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Game%26watch-donkey-kong-2.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Game_%26_Watch",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Game&watch-donkey-kong-2.jpg",
+    "tags": [
+      "handheld"
+    ],
+    "relatedIds": [
+      "atari-2600",
+      "nes",
+      "game-boy",
+      "arcade-cabinet"
+    ]
+  },
+  {
+    "id": "pogs",
+    "slug": "pogs",
+    "name": "Pogs",
+    "category": "toys",
+    "introductionYear": 1991,
+    "commonYears": [
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Milk-cap stacking games and metal slashers swept schoolyards in the early 1990s.",
+    "imagePath": "images/exhibits/pogs.jpg",
+    "imageAuthor": "Brucevdk at Dutch Wikipedia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Flippos_verzameling.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pogs",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Flippos verzameling.jpg",
+    "tags": [
+      "90s"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "slap-bracelet",
+    "slug": "slap-bracelet",
+    "name": "Slap Bracelet",
+    "category": "fashion",
+    "introductionYear": 1990,
+    "commonYears": [
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Metal-core slap wraps coiled onto wrists and then into school bans.",
+    "imagePath": "images/exhibits/slap-bracelet.jpg",
+    "imageAuthor": "Will Rinehart / Wrinehart at en.wikipedia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Slapbracelet.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Slap_bracelet",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Slapbracelet.jpg",
+    "tags": [
+      "90s"
+    ],
+    "relatedIds": [
+      "denim-jeans",
+      "sneakers",
+      "leg-warmers",
+      "swatch-watch"
+    ]
+  },
+  {
+    "id": "discman",
+    "slug": "discman",
+    "name": "Discman",
+    "category": "music",
+    "introductionYear": 1984,
+    "commonYears": [
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "germany",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Sony's portable CD players brought skipping-prone digital albums on the go.",
+    "imagePath": "images/exhibits/discman.jpg",
+    "imageAuthor": "MiNe",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sony_Discman_D-145_face_20160921b.jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/CD_player",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Discman.jpg",
+    "tags": [
+      "cd",
+      "portable"
+    ],
+    "relatedIds": [
+      "boombox",
+      "vinyl-lp",
+      "record-player",
+      "headphones-80s"
+    ]
+  },
+  {
+    "id": "super-8",
+    "slug": "super-8-camera",
+    "name": "Super 8 Camera",
+    "category": "technology",
+    "introductionYear": 1965,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Home movie cameras captured birthdays and vacations on flickering film.",
+    "imagePath": "images/exhibits/super-8-camera.jpg",
+    "imageAuthor": "Phil vigeant",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Super_8_camera.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Super_8_film",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Super 8 camera.jpg",
+    "tags": [
+      "film"
+    ],
+    "relatedIds": [
+      "calculator",
+      "digital-watch",
+      "tape-recorder",
+      "typewriter"
+    ]
+  },
+  {
+    "id": "typewriter",
+    "slug": "typewriter",
+    "name": "Typewriter",
+    "category": "technology",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "germany",
+      "japan",
+      "ussr"
+    ],
+    "description": "Manual and electric typewriters clacked through school papers before word processors.",
+    "imagePath": "images/exhibits/typewriter.jpg",
+    "imageAuthor": "Miss Irina",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:IBM_Correcting_Selectric_III_Typewriter.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Typewriter",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Typewriter.jpg",
+    "tags": [
+      "writing"
+    ],
+    "relatedIds": [
+      "calculator",
+      "digital-watch",
+      "tape-recorder",
+      "super-8"
+    ]
+  },
+  {
+    "id": "etch-a-sketch",
+    "slug": "etch-a-sketch",
+    "name": "Etch A Sketch",
+    "category": "toys",
+    "introductionYear": 1960,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "france",
+      "worldwide"
+    ],
+    "description": "Two white knobs drew shaky lines on a gray screen that shook clean.",
+    "imagePath": "images/exhibits/etch-a-sketch.jpg",
+    "imageAuthor": "Kathy Knorr",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Etch_A_Sketch.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Etch_A_Sketch",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Etch A Sketch.jpg",
+    "tags": [
+      "drawing"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "magic-8-ball",
+    "slug": "magic-8-ball",
+    "name": "Magic 8 Ball",
+    "category": "toys",
+    "introductionYear": 1950,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "The fortune-telling sphere answered yes-or-no questions with floating wisdom.",
+    "imagePath": "images/exhibits/magic-8-ball.jpg",
+    "imageAuthor": "ChristianHeldt",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Magic8ball.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Magic_8_Ball",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Magic8ball.jpg",
+    "tags": [
+      "fortune"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "slinky",
+    "slug": "slinky",
+    "name": "Slinky",
+    "category": "toys",
+    "introductionYear": 1945,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "The walking spring toy tumbled downstairs in commercials and living rooms alike.",
+    "imagePath": "images/exhibits/slinky.jpg",
+    "imageAuthor": "Unknown",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Slinky.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Slinky",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Slinky.jpg",
+    "tags": [
+      "spring"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "sidewalk-chalk",
+    "slug": "sidewalk-chalk",
+    "name": "Sidewalk Chalk",
+    "category": "outdoor-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Giant chalk sticks turned driveways into temporary galleries.",
+    "imagePath": "images/exhibits/sidewalk-chalk.jpg",
+    "imageAuthor": "Nakaner",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sidewalk_chalk.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Sidewalk_chalk",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Sidewalk chalk.jpg",
+    "tags": [
+      "art"
+    ],
+    "relatedIds": [
+      "frisbee",
+      "skateboard",
+      "marbles",
+      "hula-hoop"
+    ]
+  },
+  {
+    "id": "water-gun",
+    "slug": "water-gun",
+    "name": "Water Gun",
+    "category": "outdoor-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada"
+    ],
+    "description": "Plastic pistols and later high-capacity blasters ruled summer backyard wars.",
+    "imagePath": "images/exhibits/water-gun.jpg",
+    "imageAuthor": "Anne-Cathrine Nyberg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Water_gun_fight.jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Water_gun",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Water gun fight.jpg",
+    "tags": [
+      "summer"
+    ],
+    "relatedIds": [
+      "frisbee",
+      "skateboard",
+      "marbles",
+      "hula-hoop"
+    ]
+  },
+  {
+    "id": "kite",
+    "slug": "kite",
+    "name": "Kite",
+    "category": "outdoor-games",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Diamond kites and tangled string filled windy park afternoons.",
+    "imagePath": "images/exhibits/kite.jpg",
+    "imageAuthor": "CEphoto, Uwe Aranas",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dalian_Liaoning_China_Flying-a-kite-01.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Kite",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Dalian Liaoning China Flying-a-kite-01.jpg",
+    "tags": [
+      "park"
+    ],
+    "relatedIds": [
+      "frisbee",
+      "skateboard",
+      "marbles",
+      "hula-hoop"
+    ]
+  },
+  {
+    "id": "jenga",
+    "slug": "jenga",
+    "name": "Jenga",
+    "category": "toys",
+    "introductionYear": 1983,
+    "commonYears": [
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-kingdom",
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Wooden block towers tested steady hands at family tables.",
+    "imagePath": "images/exhibits/jenga.jpg",
+    "imageAuthor": "BrunoGirgenti",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Jenga.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Jenga",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Jenga.jpg",
+    "tags": [
+      "board-game"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "connect-four",
+    "slug": "connect-four",
+    "name": "Connect Four",
+    "category": "toys",
+    "introductionYear": 1974,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Gravity-drop discs raced to four-in-a-row on a vertical grid.",
+    "imagePath": "images/exhibits/connect-four.jpg",
+    "imageAuthor": "Popperipopp",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Connect_Four.jpg",
+    "imageLicense": "CC BY 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Connect_Four",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Connect Four.jpg",
+    "tags": [
+      "board-game"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "diary",
+    "slug": "lockable-diary",
+    "name": "Lockable Diary",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Tiny keys guarded crushes, secrets, and sticker-covered pages.",
+    "imagePath": "images/exhibits/lockable-diary.jpg",
+    "imageAuthor": "Kadiv",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Diary.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Diary",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Diary.jpg",
+    "tags": [
+      "journal"
+    ],
+    "relatedIds": [
+      "mixtape",
+      "yearbook",
+      "prom",
+      "pachinko"
+    ]
+  },
+  {
+    "id": "backpack",
+    "slug": "school-backpack",
+    "name": "School Backpack",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Overstuffed packs carried books, notes, and the weight of the school day.",
+    "imagePath": "images/exhibits/school-backpack.jpg",
+    "imageAuthor": "Joe_from_Backpack_and_Gear(BackpackandGear (talk))",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Backpack.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Backpack",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Backpack.jpg",
+    "tags": [
+      "school"
+    ],
+    "relatedIds": [
+      "trapper-keeper",
+      "chalkboard",
+      "pencil-case",
+      "overhead-projector"
+    ]
+  },
+  {
+    "id": "protractor",
+    "slug": "protractor",
+    "name": "Protractor",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Clear plastic half-circles measured angles in geometry class.",
+    "imagePath": "images/exhibits/protractor.svg",
+    "imageAuthor": "yamachem",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Protractor.svg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Protractor",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Protractor.svg",
+    "tags": [
+      "math"
+    ],
+    "relatedIds": [
+      "trapper-keeper",
+      "chalkboard",
+      "pencil-case",
+      "overhead-projector"
+    ]
+  },
+  {
+    "id": "filmstrip",
+    "slug": "filmstrip-projector",
+    "name": "Filmstrip Projector",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Beeping filmstrips advanced frame by frame in darkened classrooms.",
+    "imagePath": "images/exhibits/filmstrip-projector.jpg",
+    "imageAuthor": "Berthold Werner",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Zett_Fafix_BW_1.JPG",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Filmstrip",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Zett Fafix BW 1.JPG",
+    "tags": [
+      "classroom"
+    ],
+    "relatedIds": [
+      "trapper-keeper",
+      "chalkboard",
+      "pencil-case",
+      "overhead-projector"
+    ]
+  },
+  {
+    "id": "library-card",
+    "slug": "library-card",
+    "name": "Library Card",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "A stamped card was a passport to Saturday stacks and summer reading.",
+    "imagePath": "images/exhibits/library-card.jpg",
+    "imageAuthor": "Tammy",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Library_card.jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Library_card",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Library card.jpg",
+    "tags": [
+      "books"
+    ],
+    "relatedIds": [
+      "bicycle",
+      "swing-set",
+      "slide",
+      "teddy-bear"
+    ]
+  },
+  {
+    "id": "penny-candy",
+    "slug": "penny-candy",
+    "name": "Penny Candy",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Corner-store jars of cheap sweets stretched allowance into many small joys.",
+    "imagePath": "images/exhibits/penny-candy.jpg",
+    "imageAuthor": "Lciuffo",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Candy.jpg",
+    "imageLicense": "CC BY 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Penny_candy",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Candy.jpg",
+    "tags": [
+      "candy"
+    ],
+    "relatedIds": [
+      "candy-cigarettes",
+      "pop-rocks",
+      "ice-cream-truck",
+      "falafel"
+    ]
+  },
+  {
+    "id": "bubblegum",
+    "slug": "bubblegum",
+    "name": "Bubblegum",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Pink gumballs and comic wrappers filled pockets and bike baskets.",
+    "imagePath": "images/exhibits/bubblegum.jpg",
+    "imageAuthor": "Mary (Mayr) from Southern California, U.S.A.",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bubblegum.jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Bubble_gum",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Bubblegum.jpg",
+    "tags": [
+      "candy"
+    ],
+    "relatedIds": [
+      "candy-cigarettes",
+      "pop-rocks",
+      "ice-cream-truck",
+      "falafel"
+    ]
+  },
+  {
+    "id": "popsicle",
+    "slug": "popsicle",
+    "name": "Ice Pop",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Frozen sugar on a stick dripped down wrists on hot afternoons.",
+    "imagePath": "images/exhibits/popsicle.jpg",
+    "imageAuthor": "stu_spivack",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Popsicle.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Ice_pop",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Popsicle.jpg",
+    "tags": [
+      "summer"
+    ],
+    "relatedIds": [
+      "candy-cigarettes",
+      "pop-rocks",
+      "ice-cream-truck",
+      "falafel"
+    ]
+  },
+  {
+    "id": "wall-phone",
+    "slug": "wall-telephone",
+    "name": "Wall Telephone",
+    "category": "communications",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Kitchen wall phones with long cords stretched into hallways for privacy.",
+    "imagePath": "images/exhibits/wall-telephone.jpg",
+    "imageAuthor": "JGKlein",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Antique_Wall_telephone_w_hand_crank.JPG",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Telephone",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Antique Wall telephone w hand crank.JPG",
+    "tags": [
+      "phone"
+    ],
+    "relatedIds": [
+      "rotary-phone",
+      "push-button-phone",
+      "pager",
+      "answering-machine"
+    ]
+  },
+  {
+    "id": "toaster",
+    "slug": "toaster",
+    "name": "Toaster",
+    "category": "household",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Pop-up toasters browned morning bread in kitchens everywhere.",
+    "imagePath": "images/exhibits/toaster.jpg",
+    "imageAuthor": "Donovan Govan",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Toaster.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Toaster",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Toaster.jpg",
+    "tags": [
+      "kitchen"
+    ],
+    "relatedIds": [
+      "microwave",
+      "polaroid-camera",
+      "lava-lamp",
+      "blender"
+    ]
+  },
+  {
+    "id": "blender",
+    "slug": "blender",
+    "name": "Blender",
+    "category": "household",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "worldwide",
+      "united-states"
+    ],
+    "description": "Countertop blenders whirred milkshakes and family recipes.",
+    "imagePath": "images/exhibits/blender.jpg",
+    "imageAuthor": "Myself",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Blender.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Blender",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Blender.jpg",
+    "tags": [
+      "kitchen"
+    ],
+    "relatedIds": [
+      "microwave",
+      "polaroid-camera",
+      "lava-lamp",
+      "toaster"
+    ]
+  },
+  {
+    "id": "hockey-stick",
+    "slug": "hockey-stick",
+    "name": "Hockey Stick",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "canada",
+      "united-states",
+      "ussr",
+      "other"
+    ],
+    "description": "Wooden sticks and frozen ponds defined winters for many Canadian and northern kids.",
+    "imagePath": "images/exhibits/hockey-stick.jpg",
+    "imageAuthor": "Arthur Farrell (1877–1909)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hockey,_Canada%27s_Royal_Winter_Game.djvu",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Hockey_stick",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Hockey, Canada's Royal Winter Game.djvu",
+    "tags": [
+      "canada",
+      "hockey"
+    ],
+    "relatedIds": [
+      "basketball",
+      "soccer-ball",
+      "roller-skates",
+      "tennis-racket"
+    ]
+  },
+  {
+    "id": "tennis-racket",
+    "slug": "tennis-racket",
+    "name": "Tennis Racket",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "united-kingdom",
+      "france",
+      "germany"
+    ],
+    "description": "Wooden and early graphite rackets rode the tennis boom into suburban clubs.",
+    "imagePath": "images/exhibits/tennis-racket.jpg",
+    "imageAuthor": "Timothy Takemoto from Yamaguchi, Japan",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Tennis_racket.jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Tennis_racket",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Tennis racket.jpg",
+    "tags": [
+      "tennis"
+    ],
+    "relatedIds": [
+      "basketball",
+      "soccer-ball",
+      "roller-skates",
+      "hockey-stick"
+    ]
+  },
+  {
+    "id": "football",
+    "slug": "american-football",
+    "name": "American Football",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Pigskin spirals filled autumn yards and Friday-night lights.",
+    "imagePath": "images/exhibits/american-football.svg",
+    "imageAuthor": "Simanek",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:American_football.svg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/American_football",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "American football.svg",
+    "tags": [
+      "football"
+    ],
+    "relatedIds": [
+      "basketball",
+      "soccer-ball",
+      "roller-skates",
+      "hockey-stick"
+    ]
+  },
+  {
+    "id": "mad-magazine",
+    "slug": "mad-magazine",
+    "name": "MAD Magazine",
+    "category": "magazines",
+    "introductionYear": 1952,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Satirical folds and Alfred E. Neuman grins filled backpacks with subversive humor.",
+    "imagePath": "images/exhibits/mad-magazine.png",
+    "imageAuthor": "Paul Coker Jr.",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Paulcokerjr.png",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Mad_(magazine)",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Paulcokerjr.png",
+    "tags": [
+      "satire"
+    ],
+    "relatedIds": [
+      "national-geographic",
+      "comic-book",
+      "tv-guide"
+    ]
+  },
+  {
+    "id": "computer-mouse",
+    "slug": "computer-mouse",
+    "name": "Computer Mouse",
+    "category": "computers",
+    "introductionYear": 1984,
+    "commonYears": [
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "worldwide"
+    ],
+    "description": "The pointing device became essential as graphical interfaces spread from Macs to PCs.",
+    "imagePath": "images/exhibits/computer-mouse.jpg",
+    "imageAuthor": "Clonewayx",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Computer_mouse_1.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Computer_mouse",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Computer mouse.jpg",
+    "tags": [
+      "input"
+    ],
+    "relatedIds": [
+      "ibm-pc",
+      "macintosh",
+      "commodore-64",
+      "apple-ii"
+    ]
+  },
+  {
+    "id": "keyboard",
+    "slug": "computer-keyboard",
+    "name": "Computer Keyboard",
+    "category": "computers",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Clicky keys and beige cases typed BASIC, essays, and early chats.",
+    "imagePath": "images/exhibits/computer-keyboard.jpg",
+    "imageAuthor": "Joe lope",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Computer_keyboard.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Computer_keyboard",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Computer keyboard.jpg",
+    "tags": [
+      "input"
+    ],
+    "relatedIds": [
+      "ibm-pc",
+      "macintosh",
+      "commodore-64",
+      "apple-ii"
+    ]
+  },
+  {
+    "id": "monitor-crt",
+    "slug": "crt-monitor",
+    "name": "CRT Computer Monitor",
+    "category": "computers",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Heavy glass monitors glowed green or full color on bedroom desks.",
+    "imagePath": "images/exhibits/crt-monitor.jpg",
+    "imageAuthor": "Unknown",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Computer_monitor_screen_image_simulated.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Computer_monitor",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Computer monitor screen image simulated.jpg",
+    "tags": [
+      "display"
+    ],
+    "relatedIds": [
+      "ibm-pc",
+      "macintosh",
+      "commodore-64",
+      "apple-ii"
+    ]
+  },
+  {
+    "id": "joystick-atari",
+    "slug": "atari-joystick",
+    "name": "Atari Joystick",
+    "category": "video-games",
+    "introductionYear": 1977,
+    "commonYears": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "The single-button CX40 stick was the iconic controller of early console gaming.",
+    "imagePath": "images/exhibits/atari-joystick.jpg",
+    "imageAuthor": "Evan-Amos",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Atari-2600-Joystick.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Atari_CX40_joystick",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Atari-2600-Joystick.jpg",
+    "tags": [
+      "controller"
+    ],
+    "relatedIds": [
+      "atari-2600",
+      "nes",
+      "game-boy",
+      "arcade-cabinet"
+    ]
+  },
+  {
+    "id": "nintendo-controller",
+    "slug": "nes-controller",
+    "name": "NES Controller",
+    "category": "video-games",
+    "introductionYear": 1985,
+    "commonYears": [
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "The cross-pad and red buttons taught a generation precise thumb control.",
+    "imagePath": "images/exhibits/nes-controller.jpg",
+    "imageAuthor": "Justin Beader ; Cropped, contrast by ed g2s • talk.",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:NES_controller.jpg",
+    "imageLicense": "CC BY 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_controller",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "NES controller.jpg",
+    "tags": [
+      "controller"
+    ],
+    "relatedIds": [
+      "atari-2600",
+      "nes",
+      "game-boy",
+      "arcade-cabinet"
+    ]
+  },
+  {
+    "id": "walkman-headphones",
+    "slug": "foam-headphones",
+    "name": "Foam Headphones",
+    "category": "music",
+    "introductionYear": 1979,
+    "commonYears": [
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "japan",
+      "worldwide"
+    ],
+    "description": "Orange foam earpads sealed personal cassette soundtracks from the world.",
+    "imagePath": "images/exhibits/foam-headphones.jpg",
+    "imageAuthor": "Birmingham Museums Trust",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Thinktank_Birmingham_-_object_1986S03911.00001(1).jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Headphones",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Thinktank Birmingham - object 1986S03911.00001(1).jpg",
+    "tags": [
+      "audio"
+    ],
+    "relatedIds": [
+      "boombox",
+      "vinyl-lp",
+      "record-player",
+      "headphones-80s"
+    ]
+  },
+  {
+    "id": "jukebox",
+    "slug": "jukebox",
+    "name": "Jukebox",
+    "category": "music",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Coin-fed jukeboxes curated diners and arcades with glowing song lists.",
+    "imagePath": "images/exhibits/jukebox.jpg",
+    "imageAuthor": "© Copyright 2010 Small Batch, Inc. Typekit",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Jukebox.jpg",
+    "imageLicense": "CC BY 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Jukebox",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Jukebox.jpg",
+    "tags": [
+      "music"
+    ],
+    "relatedIds": [
+      "boombox",
+      "vinyl-lp",
+      "record-player",
+      "headphones-80s"
+    ]
+  },
+  {
+    "id": "eight-track",
+    "slug": "eight-track",
+    "name": "8-Track Cartridge",
+    "category": "music",
+    "introductionYear": 1964,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Chunky tape cartridges ruled car stereos before cassettes fully took over.",
+    "imagePath": "images/exhibits/eight-track.jpg",
+    "imageAuthor": "User Isis on en.wikipedia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:8track_inside.JPG",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/8-track_cartridge",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "8track inside.JPG",
+    "tags": [
+      "tape"
+    ],
+    "relatedIds": [
+      "boombox",
+      "vinyl-lp",
+      "record-player",
+      "headphones-80s"
+    ]
+  },
+  {
+    "id": "coloring-book",
+    "slug": "coloring-book",
+    "name": "Coloring Book",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Crayons and printed outlines filled rainy afternoons at the kitchen table.",
+    "imagePath": "images/exhibits/coloring-book.jpg",
+    "imageAuthor": "Emmufin",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Coloring_book.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Coloring_book",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Coloring book.jpg",
+    "tags": [
+      "art"
+    ],
+    "relatedIds": [
+      "bicycle",
+      "swing-set",
+      "slide",
+      "teddy-bear"
+    ]
+  },
+  {
+    "id": "boardwalk",
+    "slug": "roller-coaster",
+    "name": "Amusement Park Ride",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada",
+      "japan",
+      "germany"
+    ],
+    "description": "Summer theme-park trips meant tickets, cotton candy, and stomach-flipping rides.",
+    "imagePath": "images/exhibits/roller-coaster.jpg",
+    "imageAuthor": "TribhuwanKumar",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Roller_coaster.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Roller_coaster",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Roller coaster.jpg",
+    "tags": [
+      "summer"
+    ],
+    "relatedIds": [
+      "bicycle",
+      "swing-set",
+      "slide",
+      "teddy-bear"
+    ]
+  },
+  {
+    "id": "campfire",
+    "slug": "campfire",
+    "name": "Campfire",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide",
+      "canada",
+      "united-states"
+    ],
+    "description": "Scout and family campfires meant songs, smoke, and sticky marshmallows.",
+    "imagePath": "images/exhibits/campfire.jpg",
+    "imageAuthor": "F.A. Mac Donald, Inverness, Nova Scotia, Canada",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Campfire.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Campfire",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Campfire.jpg",
+    "tags": [
+      "outdoors"
+    ],
+    "relatedIds": [
+      "bicycle",
+      "swing-set",
+      "slide",
+      "teddy-bear"
+    ]
+  },
+  {
+    "id": "scout-uniform",
+    "slug": "scout-uniform",
+    "name": "Scout Uniform",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "worldwide",
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "israel"
+    ],
+    "description": "Badges on khaki shirts marked skills earned at meetings and camps.",
+    "imagePath": "images/exhibits/scout-uniform.jpg",
+    "imageAuthor": "JAn Dudík",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Czech_Scout_uniform_Three_Eagle_Feathers.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Scouting",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Czech Scout uniform Three Eagle Feathers.jpg",
+    "tags": [
+      "scouts"
+    ],
+    "relatedIds": [
+      "bicycle",
+      "swing-set",
+      "slide",
+      "teddy-bear"
+    ]
+  },
+  {
+    "id": "report-card",
+    "slug": "report-card",
+    "name": "Report Card",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Envelope grades brought pride or dread at the end of each term.",
+    "imagePath": "images/exhibits/report-card.svg",
+    "imageAuthor": "Iconathon",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Report_Card_-_The_Noun_Project.svg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Report_card",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Report Card - The Noun Project.svg",
+    "tags": [
+      "school"
+    ],
+    "relatedIds": [
+      "trapper-keeper",
+      "chalkboard",
+      "pencil-case",
+      "overhead-projector"
+    ]
+  },
+  {
+    "id": "hall-pass",
+    "slug": "hall-pass",
+    "name": "Hall Pass",
+    "category": "school",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Wooden or paper passes authorized the rare mid-class hallway walk.",
+    "imagePath": "images/exhibits/hall-pass.jpg",
+    "imageAuthor": "Eva Rinaldi",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:DJ_Ashba_Hall_Pass_Red_Carpet.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Hall_pass",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "DJ Ashba Hall Pass Red Carpet.jpg",
+    "tags": [
+      "school"
+    ],
+    "relatedIds": [
+      "trapper-keeper",
+      "chalkboard",
+      "pencil-case",
+      "overhead-projector"
+    ]
+  },
+  {
+    "id": "bell-bottoms",
+    "slug": "bell-bottoms",
+    "name": "Bell-Bottom Pants",
+    "category": "fashion",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980
+    ],
+    "countries": [
+      "united-states",
+      "united-kingdom",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Flared jeans carried late-1970s style into early Gen X wardrobes.",
+    "imagePath": "images/exhibits/bell-bottoms.svg",
+    "imageAuthor": "Liftarn",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bellbottoms_sm.svg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Bell-bottoms",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Bellbottoms sm.svg",
+    "tags": [
+      "70s"
+    ],
+    "relatedIds": [
+      "denim-jeans",
+      "sneakers",
+      "leg-warmers",
+      "swatch-watch"
+    ]
+  },
+  {
+    "id": "minivan",
+    "slug": "minivan",
+    "name": "Minivan",
+    "category": "cars",
+    "introductionYear": 1984,
+    "commonYears": [
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Sliding-door family vans replaced many station wagons for 1990s carpools.",
+    "imagePath": "images/exhibits/minivan.jpg",
+    "imageAuthor": "Accord14",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Minivan.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Minivan",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Minivan.jpg",
+    "tags": [
+      "family-car"
+    ],
+    "relatedIds": [
+      "de-lorean",
+      "volkswagen-beetle",
+      "station-wagon",
+      "lada"
+    ]
+  },
+  {
+    "id": "traffic-light",
+    "slug": "traffic-light",
+    "name": "Traffic Light",
+    "category": "childhood",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Learning to cross with the light was an early independence milestone.",
+    "imagePath": "images/exhibits/traffic-light.jpg",
+    "imageAuthor": "Raizkgh",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Traffic_light.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Traffic_light",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Traffic light.jpg",
+    "tags": [
+      "street"
+    ],
+    "relatedIds": [
+      "bicycle",
+      "swing-set",
+      "slide",
+      "teddy-bear"
+    ]
+  },
+  {
+    "id": "prom",
+    "slug": "prom-corsage",
+    "name": "Prom Corsage",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Wrist flowers and rented tuxes marked formal dances at the end of school years.",
+    "imagePath": "images/exhibits/prom-corsage.jpg",
+    "imageAuthor": "Tai Gray from Provo, USA",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Wrist_corsage.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Prom",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Wrist corsage.jpg",
+    "tags": [
+      "dance"
+    ],
+    "relatedIds": [
+      "mixtape",
+      "yearbook",
+      "diary",
+      "pachinko"
+    ]
+  },
+  {
+    "id": "modem",
+    "slug": "dial-up-modem",
+    "name": "Dial-Up Modem",
+    "category": "technology",
+    "introductionYear": 1981,
+    "commonYears": [
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Screeching handshakes connected early BBSes and later the web over phone lines.",
+    "imagePath": "images/exhibits/dial-up-modem.jpg",
+    "imageAuthor": "Bramfab",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Modem.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Modem",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Modem.jpg",
+    "tags": [
+      "internet"
+    ],
+    "relatedIds": [
+      "calculator",
+      "digital-watch",
+      "tape-recorder",
+      "super-8"
+    ]
+  },
+  {
+    "id": "vhs-camcorder",
+    "slug": "vhs-camcorder",
+    "name": "VHS Camcorder",
+    "category": "technology",
+    "introductionYear": 1983,
+    "commonYears": [
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Shoulder-mounted camcorders recorded birthdays in noisy autofocus glory.",
+    "imagePath": "images/exhibits/vhs-camcorder.jpg",
+    "imageAuthor": "Baum332",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Camcorder.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Camcorder",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Camcorder.jpg",
+    "tags": [
+      "video"
+    ],
+    "relatedIds": [
+      "calculator",
+      "digital-watch",
+      "tape-recorder",
+      "super-8"
+    ]
+  },
+  {
+    "id": "cordless-phone",
+    "slug": "cordless-phone",
+    "name": "Cordless Phone",
+    "category": "communications",
+    "introductionYear": 1980,
+    "commonYears": [
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "japan",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Base-station handsets freed conversations from the kitchen wall cord.",
+    "imagePath": "images/exhibits/cordless-phone.svg",
+    "imageAuthor": "Unknown",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cordless_phone_icon.svg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Cordless_telephone",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Cordless phone icon.svg",
+    "tags": [
+      "phone"
+    ],
+    "relatedIds": [
+      "rotary-phone",
+      "push-button-phone",
+      "pager",
+      "answering-machine"
+    ]
+  },
+  {
+    "id": "stereo-system",
+    "slug": "hi-fi-stereo",
+    "name": "Hi-Fi Stereo System",
+    "category": "music",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "germany",
+      "worldwide"
+    ],
+    "description": "Component stereos with equalizers were living-room status symbols.",
+    "imagePath": "images/exhibits/hi-fi-stereo.jpg",
+    "imageAuthor": "Ookami-no-rei",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sansui_Hi-Fi_Component_System_AU-317II_(cropped).jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/High_fidelity",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Sansui Hi-Fi Component System AU-317II (cropped).jpg",
+    "tags": [
+      "audio"
+    ],
+    "relatedIds": [
+      "boombox",
+      "vinyl-lp",
+      "record-player",
+      "headphones-80s"
+    ]
+  },
+  {
+    "id": "equalizer",
+    "slug": "graphic-equalizer",
+    "name": "Graphic Equalizer",
+    "category": "music",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "worldwide"
+    ],
+    "description": "Sliding EQ bands glowed on stereo racks as listeners fine-tuned bass.",
+    "imagePath": "images/exhibits/graphic-equalizer.jpg",
+    "imageAuthor": "Rodrigo César",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Graphic_equalizer.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Equalization_(audio)",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Graphic equalizer.jpg",
+    "tags": [
+      "audio"
+    ],
+    "relatedIds": [
+      "boombox",
+      "vinyl-lp",
+      "record-player",
+      "headphones-80s"
+    ]
+  },
+  {
+    "id": "french-baguette",
+    "slug": "baguette",
+    "name": "Baguette",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "france",
+      "worldwide"
+    ],
+    "description": "Fresh baguettes under the arm were an everyday French childhood errand.",
+    "imagePath": "images/exhibits/baguette.jpg",
+    "imageAuthor": "Lionel Allorge",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Baguette.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Baguette",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Baguette.jpg",
+    "tags": [
+      "france",
+      "food"
+    ],
+    "relatedIds": [
+      "candy-cigarettes",
+      "pop-rocks",
+      "ice-cream-truck",
+      "falafel"
+    ]
+  },
+  {
+    "id": "fish-and-chips",
+    "slug": "fish-and-chips",
+    "name": "Fish and Chips",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-kingdom"
+    ],
+    "description": "Newspaper-wrapped chip-shop meals were a British childhood treat.",
+    "imagePath": "images/exhibits/fish-and-chips.jpg",
+    "imageAuthor": "Andrew Dunn",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_and_chips.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Fish_and_chips",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Fish and chips.jpg",
+    "tags": [
+      "uk",
+      "food"
+    ],
+    "relatedIds": [
+      "candy-cigarettes",
+      "pop-rocks",
+      "ice-cream-truck",
+      "falafel"
+    ]
+  },
+  {
+    "id": "pretzel",
+    "slug": "pretzel",
+    "name": "Soft Pretzel",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "germany",
+      "united-states",
+      "worldwide"
+    ],
+    "description": "Salted pretzels were bakery and street-snack staples in German childhoods and beyond.",
+    "imagePath": "images/exhibits/pretzel.jpg",
+    "imageAuthor": "Unknown",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pretzel.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pretzel",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Pretzel.jpg",
+    "tags": [
+      "germany",
+      "food"
+    ],
+    "relatedIds": [
+      "candy-cigarettes",
+      "pop-rocks",
+      "ice-cream-truck",
+      "falafel"
+    ]
+  },
+  {
+    "id": "bento",
+    "slug": "bento-box",
+    "name": "Bento Box",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan"
+    ],
+    "description": "Carefully packed lunch boxes were everyday school fare for Japanese kids.",
+    "imagePath": "images/exhibits/bento-box.jpg",
+    "imageAuthor": "Joseolgon",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bento.jpg",
+    "imageLicense": "CC BY 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Bento",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": false
+    },
+    "commonsFile": "Bento.jpg",
+    "tags": [
+      "japan",
+      "food"
+    ],
+    "relatedIds": [
+      "candy-cigarettes",
+      "pop-rocks",
+      "ice-cream-truck",
+      "falafel"
+    ]
+  },
+  {
+    "id": "pachinko",
+    "slug": "pachinko",
+    "name": "Pachinko",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan"
+    ],
+    "description": "Cascading pinball parlors were a loud fixture of Japanese urban youth culture.",
+    "imagePath": "images/exhibits/pachinko.jpg",
+    "imageAuthor": "Jbeaver1",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pachinko.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Pachinko",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Pachinko.jpg",
+    "tags": [
+      "japan"
+    ],
+    "relatedIds": [
+      "mixtape",
+      "yearbook",
+      "diary",
+      "prom"
+    ]
+  },
+  {
+    "id": "autobahn-sign",
+    "slug": "autobahn",
+    "name": "Autobahn Signage",
+    "category": "cars",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "germany"
+    ],
+    "description": "Unlimited-speed stretches and bold road signs shaped German driving culture.",
+    "imagePath": "images/exhibits/autobahn.jpg",
+    "imageAuthor": "N. Ahting Ballupoenen",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Autobahn.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Autobahn",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Autobahn.jpg",
+    "tags": [
+      "germany"
+    ],
+    "relatedIds": [
+      "de-lorean",
+      "volkswagen-beetle",
+      "station-wagon",
+      "lada"
+    ]
+  },
+  {
+    "id": "double-decker",
+    "slug": "double-decker-bus",
+    "name": "Double-Decker Bus",
+    "category": "cars",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-kingdom"
+    ],
+    "description": "Red double-deckers were the everyday skyline of British childhood streets.",
+    "imagePath": "images/exhibits/double-decker-bus.jpg",
+    "imageAuthor": "Mashkawat.ahsan",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Double-decker_bus.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Double-decker_bus",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Double-decker bus.jpg",
+    "tags": [
+      "uk"
+    ],
+    "relatedIds": [
+      "de-lorean",
+      "volkswagen-beetle",
+      "station-wagon",
+      "lada"
+    ]
+  },
+  {
+    "id": "maple-syrup",
+    "slug": "maple-syrup",
+    "name": "Maple Syrup",
+    "category": "food-candy",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "canada"
+    ],
+    "description": "Pancake Sundays and sugar-shack visits sweetened Canadian childhoods.",
+    "imagePath": "images/exhibits/maple-syrup.jpg",
+    "imageAuthor": "User:Miguel Andrade",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Maple_syrup.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Maple_syrup",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Maple syrup.jpg",
+    "tags": [
+      "canada",
+      "food"
+    ],
+    "relatedIds": [
+      "candy-cigarettes",
+      "pop-rocks",
+      "ice-cream-truck",
+      "falafel"
+    ]
+  },
+  {
+    "id": "stretch-armstrong",
+    "slug": "stretch-armstrong",
+    "name": "Stretch Armstrong",
+    "category": "toys",
+    "introductionYear": 1976,
+    "commonYears": [
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom"
+    ],
+    "description": "Kenner's stretchable action figure invited kids to pull, twist, and reshape a gel-filled hero.",
+    "imagePath": "images/exhibits/stretch-armstrong.jpg",
+    "imageAuthor": "Alex Beattie on Flickr",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Stretch_Armstrong_toy.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Stretch_Armstrong",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Stretch Armstrong toy.jpg",
+    "tags": [
+      "action-figure"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "he-man",
+    "slug": "he-man",
+    "name": "He-Man Action Figure",
+    "category": "toys",
+    "introductionYear": 1982,
+    "commonYears": [
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "germany",
+      "france",
+      "worldwide"
+    ],
+    "description": "Masters of the Universe figures brought Castle Grayskull into living rooms across the early 1980s.",
+    "imagePath": "images/exhibits/he-man.jpg",
+    "imageAuthor": "Anonymous (Category:Roman Empire)Unknown author",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Roman_-_Figure_of_a_Man_-_Walters_71304.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/He-Man",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Roman - Figure of a Man - Walters 71304.jpg",
+    "tags": [
+      "action-figure"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "g-i-joe",
+    "slug": "g-i-joe",
+    "name": "G.I. Joe Figure",
+    "category": "toys",
+    "introductionYear": 1982,
+    "commonYears": [
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "The 3.75-inch Real American Hero relaunch made G.I. Joe a major 1980s action-figure franchise.",
+    "imagePath": "images/exhibits/g-i-joe.png",
+    "imageAuthor": "Unknown authorUnknown author",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Geyper_man_logo.png",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/G.I._Joe",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Geyper man logo.png",
+    "tags": [
+      "action-figure"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "view-master",
+    "slug": "view-master",
+    "name": "View-Master",
+    "category": "toys",
+    "introductionYear": 1939,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Stereoscopic reel viewers kept delivering 3D postcard scenes and movie stills into Gen X bedrooms.",
+    "imagePath": "images/exhibits/view-master.jpg",
+    "imageAuthor": "Junkyardsparkle",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sawyer_model_g_view-master_viewer.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/View-Master",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Sawyer model g view-master viewer.jpg",
+    "tags": [
+      "viewer"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "silly-putty",
+    "slug": "silly-putty",
+    "name": "Silly Putty",
+    "category": "toys",
+    "introductionYear": 1950,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "The bouncing, stretching putty in its plastic egg remained a classic impulse toy for decades.",
+    "imagePath": "images/exhibits/silly-putty.jpg",
+    "imageAuthor": "Glitch010101",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Silly_putty_dripping.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Silly_Putty",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Silly putty dripping.jpg",
+    "tags": [
+      "putty"
+    ],
+    "relatedIds": [
+      "rubiks-cube",
+      "hot-wheels-car",
+      "lego-bricks",
+      "simon"
+    ]
+  },
+  {
+    "id": "sega-genesis",
+    "slug": "sega-genesis",
+    "name": "Sega Genesis / Mega Drive",
+    "category": "video-games",
+    "introductionYear": 1988,
+    "commonYears": [
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "united-states",
+      "united-kingdom",
+      "france",
+      "germany",
+      "canada",
+      "worldwide"
+    ],
+    "description": "Sega's 16-bit console (Mega Drive / Genesis) battled Nintendo for living-room supremacy.",
+    "imagePath": "images/exhibits/sega-genesis.jpg",
+    "imageAuthor": "Evan-Amos",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sega-Genesis-Mod2-Set.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Sega_Genesis",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Sega-Genesis-Mod2-Set.jpg",
+    "tags": [
+      "console",
+      "16-bit"
+    ],
+    "relatedIds": [
+      "atari-2600",
+      "nes",
+      "game-boy",
+      "arcade-cabinet"
+    ]
+  },
+  {
+    "id": "mustang",
+    "slug": "ford-mustang",
+    "name": "Ford Mustang",
+    "category": "cars",
+    "introductionYear": 1964,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Mustang pony cars remained cultural icons on posters and in driveways across North America.",
+    "imagePath": "images/exhibits/ford-mustang.jpg",
+    "imageAuthor": "Truckfan1990",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1995_Ford_Mustang_GT_Convertible_at_a_muscle_car_show_in_Moultrie_Georgia.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Ford_Mustang",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "1995 Ford Mustang GT Convertible at a muscle car show in Moultrie Georgia.jpg",
+    "tags": [
+      "muscle-car"
+    ],
+    "relatedIds": [
+      "de-lorean",
+      "volkswagen-beetle",
+      "station-wagon",
+      "lada"
+    ]
+  },
+  {
+    "id": "scrunchie",
+    "slug": "scrunchie",
+    "name": "Scrunchie",
+    "category": "fashion",
+    "introductionYear": 1987,
+    "commonYears": [
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "united-kingdom",
+      "worldwide"
+    ],
+    "description": "Fabric-covered elastic hair ties became a late-1980s and 1990s signature accessory.",
+    "imagePath": "images/exhibits/scrunchie.jpg",
+    "imageAuthor": "Durova",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Crochet_scrunchies.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Scrunchie",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Crochet scrunchies.jpg",
+    "tags": [
+      "hair"
+    ],
+    "relatedIds": [
+      "denim-jeans",
+      "sneakers",
+      "leg-warmers",
+      "swatch-watch"
+    ]
+  },
+  {
+    "id": "tv-dinner",
+    "slug": "tv-dinner",
+    "name": "TV Dinner",
+    "category": "food-candy",
+    "introductionYear": 1953,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada"
+    ],
+    "description": "Compartmented frozen trays heated in ovens for evenings in front of the set.",
+    "imagePath": "images/exhibits/tv-dinner.jpg",
+    "imageAuthor": "User:Mattes",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Frozen_microwave_food_(TV_dinner)_Currywurst_with_French_fries.JPG",
+    "imageLicense": "CC BY-SA 2.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/TV_dinner",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Frozen microwave food (TV dinner) Currywurst with French fries.JPG",
+    "tags": [
+      "frozen"
+    ],
+    "relatedIds": [
+      "candy-cigarettes",
+      "pop-rocks",
+      "ice-cream-truck",
+      "falafel"
+    ]
+  },
+  {
+    "id": "film-camera",
+    "slug": "35mm-camera",
+    "name": "35mm Film Camera",
+    "category": "household",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "japan",
+      "germany",
+      "united-states",
+      "worldwide"
+    ],
+    "description": "Point-and-shoot and SLR film cameras documented childhood before digital snapshots.",
+    "imagePath": "images/exhibits/35mm-camera.jpg",
+    "imageAuthor": "Uberprutser",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Rolleimatic_35mm_film_camera.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/135_film",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "Rolleimatic 35mm film camera.jpg",
+    "tags": [
+      "photography"
+    ],
+    "relatedIds": [
+      "microwave",
+      "polaroid-camera",
+      "lava-lamp",
+      "toaster"
+    ]
+  },
+  {
+    "id": "alarm-clock",
+    "slug": "digital-alarm-clock",
+    "name": "Digital Alarm Clock",
+    "category": "household",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "LED and flip clocks glowed on nightstands, waking kids for school.",
+    "imagePath": "images/exhibits/digital-alarm-clock.jpg",
+    "imageAuthor": "Woodarelaisku",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:SK_Korea_tour_%E9%A6%96%E7%88%BE_%E6%9C%80%E4%BD%B3%E8%A5%BF%E6%96%B9_%E9%A6%96%E7%88%BE%E8%8A%B1%E5%9C%92%E9%85%92%E5%BA%97_Best_Western_Premier_Seoul_Garden_Hotel_room_interior_desk-top_tel_alarm_clock_Writing_pad_n_pen_July-2013.JPG",
+    "imageLicense": "CC BY-SA 3.0",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Alarm_clock",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": true,
+      "shareAlike": true
+    },
+    "commonsFile": "SK Korea tour 首爾 最佳西方 首爾花園酒店 Best Western Premier Seoul Garden Hotel room interior desk-top tel alarm clock Writing pad n pen July-2013.JPG",
+    "tags": [
+      "bedroom"
+    ],
+    "relatedIds": [
+      "microwave",
+      "polaroid-camera",
+      "lava-lamp",
+      "toaster"
+    ]
+  },
+  {
+    "id": "baseball-glove",
+    "slug": "baseball-glove",
+    "name": "Baseball Glove",
+    "category": "sports",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "japan"
+    ],
+    "description": "Oiled leather gloves and sandlot games filled summers for countless kids.",
+    "imagePath": "images/exhibits/baseball-glove.jpg",
+    "imageAuthor": "Unknown",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Baseball_glove_front_back.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Baseball_glove",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Baseball glove front back.jpg",
+    "tags": [
+      "baseball"
+    ],
+    "relatedIds": [
+      "basketball",
+      "soccer-ball",
+      "roller-skates",
+      "hockey-stick"
+    ]
+  },
+  {
+    "id": "sleepover",
+    "slug": "sleeping-bag",
+    "name": "Sleeping Bag",
+    "category": "teenage-life",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995
+    ],
+    "countries": [
+      "worldwide"
+    ],
+    "description": "Sleepovers meant bags on the floor, flashlights, and whispered secrets.",
+    "imagePath": "images/exhibits/sleeping-bag.jpg",
+    "imageAuthor": "Smack (talk)",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mummy_bag.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Sleeping_bag",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Mummy bag.jpg",
+    "tags": [
+      "sleepover"
+    ],
+    "relatedIds": [
+      "mixtape",
+      "yearbook",
+      "diary",
+      "prom"
+    ]
+  },
+  {
+    "id": "walkie-talkie",
+    "slug": "walkie-talkie",
+    "name": "Walkie-Talkie",
+    "category": "technology",
+    "introductionYear": 1975,
+    "commonYears": [
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "countries": [
+      "united-states",
+      "canada",
+      "japan",
+      "worldwide"
+    ],
+    "description": "Kid-sized radios stretched neighborhood adventures across a few blocks.",
+    "imagePath": "images/exhibits/walkie-talkie.jpg",
+    "imageAuthor": "w:en:User:Heterodyne.",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Motorola_HT1000.jpg",
+    "imageLicense": "Public Domain",
+    "historicalSourceUrl": "https://en.wikipedia.org/wiki/Walkie-talkie",
+    "sharingPermissions": {
+      "allowShareCards": true,
+      "attributionRequired": false,
+      "shareAlike": false
+    },
+    "commonsFile": "Motorola HT1000.jpg",
+    "tags": [
+      "radio"
+    ],
+    "relatedIds": [
+      "calculator",
+      "digital-watch",
+      "tape-recorder",
+      "super-8"
+    ]
+  }
+]

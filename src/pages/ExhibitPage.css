@@ -1,0 +1,68 @@
+.exhibit__crumb {
+  margin: 0 0 0.75rem;
+}
+
+.exhibit__layout {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 860px) {
+  .exhibit__layout {
+    grid-template-columns: 1.1fr 1fr;
+    align-items: start;
+  }
+}
+
+.exhibit__media {
+  overflow: hidden;
+  padding: 0;
+}
+
+.exhibit__media img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.exhibit__info h1 {
+  font-size: clamp(2.1rem, 6vw, 3.4rem);
+  line-height: 0.95;
+}
+
+.exhibit__meta {
+  color: var(--ink-muted);
+  margin: 0.55rem 0 0;
+}
+
+.exhibit__desc {
+  font-size: 1.05rem;
+  line-height: 1.55;
+  margin: 1rem 0;
+}
+
+.exhibit__credits {
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+}
+
+.exhibit__credits dt {
+  font-family: var(--font-type);
+  font-size: 0.78rem;
+  margin-bottom: 0.15rem;
+}
+
+.exhibit__credits dd {
+  margin: 0;
+}
+
+.exhibit__related {
+  margin-top: 2.5rem;
+}
+
+.exhibit__related h2 {
+  margin-bottom: 0.85rem;
+}

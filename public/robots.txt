@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://denislopdev.github.io/genx-museum/sitemap.xml

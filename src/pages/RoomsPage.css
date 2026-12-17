@@ -1,0 +1,84 @@
+.rooms h1 {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+}
+
+.rooms__lead {
+  color: var(--ink-muted);
+}
+
+.rooms__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 1rem 0;
+}
+
+.room-scene {
+  position: relative;
+  min-height: 360px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.room-scene__decor {
+  position: absolute;
+  inset: 12% 10% 18%;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(232, 160, 92, 0.15), transparent 40%),
+    radial-gradient(circle at 80% 60%, rgba(120, 160, 200, 0.12), transparent 35%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.04), transparent 40%);
+  box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.35);
+}
+
+.room-hotspot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border: 2px solid rgba(232, 160, 92, 0.85);
+  background: rgba(20, 12, 8, 0.65);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.45rem 0.7rem;
+  cursor: pointer;
+  font-size: 0.78rem;
+  box-shadow: 0 0 0 6px rgba(232, 160, 92, 0.12);
+  animation: hotspotPulse 2.4s ease-in-out infinite;
+}
+
+.room-hotspot.is-active {
+  background: rgba(232, 160, 92, 0.25);
+}
+
+@keyframes hotspotPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 4px rgba(232, 160, 92, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(232, 160, 92, 0.18);
+  }
+}
+
+.room-scene__note {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.75rem;
+  margin: 0;
+  font-size: 0.75rem;
+  color: rgba(243, 230, 212, 0.7);
+  background: rgba(0, 0, 0, 0.35);
+  padding: 0.35rem 0.55rem;
+  border-radius: 4px;
+}
+
+.room-detail {
+  margin-top: 1rem;
+  padding: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .room-hotspot {
+    animation: none;
+  }
+}
