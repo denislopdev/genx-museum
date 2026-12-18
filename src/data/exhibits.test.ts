@@ -28,4 +28,15 @@ describe('exhibits database', () => {
       expect(e.sharingPermissions).toBeTruthy();
     }
   });
+
+  it('gives every category a licensed photo cover', () => {
+    const exhibitIds = new Set(data.map((e) => e.id));
+    for (const c of CATEGORIES) {
+      expect(c.coverImagePath).toMatch(/^images\/categories\/.+\.jpe?g$/i);
+      expect(exhibitIds.has(c.coverSourceExhibitId)).toBe(true);
+      const source = data.find((e) => e.id === c.coverSourceExhibitId);
+      expect(source?.category).toBe(c.id);
+    }
+  });
 });
+

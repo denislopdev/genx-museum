@@ -1,54 +1,95 @@
 .cat-card {
   position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  min-height: 140px;
-  padding: 1rem;
-  border-radius: 8px;
+  display: block;
+  aspect-ratio: 1;
+  border-radius: 6px;
   overflow: hidden;
   text-decoration: none;
   color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   box-shadow: var(--shadow);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  isolation: isolate;
 }
 
-.cat-card::after {
-  content: '';
+.cat-card__photo {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 30%, rgba(0, 0, 0, 0.55) 100%);
-  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.95) contrast(1.06);
+  transition: transform 0.35s ease, filter 0.35s ease;
 }
 
-.cat-card:hover {
-  transform: translateY(-3px) scale(1.01);
-  text-decoration: none;
-  box-shadow: 0 22px 40px rgba(0, 0, 0, 0.5);
+.cat-card__veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 42%,
+    rgba(12, 8, 5, 0.45) 72%,
+    rgba(8, 5, 3, 0.82) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
 }
 
 .cat-card__name,
 .cat-card__count {
-  position: relative;
-  z-index: 1;
+  position: absolute;
+  z-index: 2;
+  left: 0.7rem;
+  right: 0.7rem;
 }
 
 .cat-card__name {
+  bottom: 1.55rem;
   font-family: var(--font-display);
-  font-size: 1.55rem;
+  font-size: clamp(1.15rem, 2.8vw, 1.55rem);
   letter-spacing: 0.05em;
   line-height: 1;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
 }
 
 .cat-card__count {
-  margin-top: 0.35rem;
-  font-size: 0.8rem;
-  color: rgba(255, 255, 255, 0.75);
+  bottom: 0.55rem;
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.78);
+  font-variant-numeric: tabular-nums;
+}
+
+.cat-card__count::after {
+  content: ' exhibits';
+}
+
+.cat-card:hover,
+.cat-card:focus-visible {
+  transform: translateY(-3px) scale(1.015);
+  text-decoration: none;
+  border-color: rgba(232, 160, 92, 0.45);
+  box-shadow: 0 22px 40px rgba(0, 0, 0, 0.55);
+}
+
+.cat-card:hover .cat-card__photo,
+.cat-card:focus-visible .cat-card__photo {
+  transform: scale(1.06);
+  filter: saturate(1.05) contrast(1.08);
+}
+
+.cat-card:focus-visible {
+  outline: 2px solid var(--accent-soft);
+  outline-offset: 3px;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cat-card:hover {
+  .cat-card:hover,
+  .cat-card:focus-visible {
+    transform: none;
+  }
+
+  .cat-card:hover .cat-card__photo,
+  .cat-card:focus-visible .cat-card__photo {
     transform: none;
   }
 }

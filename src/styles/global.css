@@ -189,13 +189,20 @@ h3 {
 
 .grid-cats {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 0.85rem;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 0.75rem;
 }
 
 @media (min-width: 720px) {
   .grid-cats {
-    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+    gap: 0.9rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-cats {
+    grid-template-columns: repeat(6, 1fr);
     gap: 1rem;
   }
 }

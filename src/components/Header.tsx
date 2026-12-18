@@ -1,5 +1,7 @@
-import { NavLink, Link } from 'react-router-dom';
+import { NavLink, Link, useLocation } from 'react-router-dom';
 import { SITE_SUBTITLE, SITE_TITLE } from '../data/captions';
+import { CategoryPhotoNav } from './CategoryPhotoNav';
+import type { CategoryId } from '../types/exhibit';
 import './Header.css';
 
 const links = [
@@ -10,7 +12,15 @@ const links = [
   { to: '/rooms', label: 'Rooms' },
 ];
 
+function activeCategoryFromPath(pathname: string): CategoryId | undefined {
+  const match = pathname.match(/^\/category\/([^/]+)\/?$/);
+  return match?.[1] as CategoryId | undefined;
+}
+
 export function Header() {
+  const location = useLocation();
+  const activeCategory = activeCategoryFromPath(location.pathname);
+
   return (
     <header className="site-header">
       <div className="site-header__inner">
@@ -30,6 +40,14 @@ export function Header() {
             </NavLink>
           ))}
         </nav>
+      </div>
+      <div className="site-header__photos">
+        <CategoryPhotoNav
+          mode="link"
+          activeId={activeCategory}
+          size="sm"
+          label="Browse museum categories as photos"
+        />
       </div>
     </header>
   );

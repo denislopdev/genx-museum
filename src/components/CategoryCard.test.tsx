@@ -5,13 +5,19 @@ import { CategoryCard } from './CategoryCard';
 import { CATEGORIES } from '../data/categories';
 
 describe('CategoryCard', () => {
-  it('renders category name and count', () => {
+  it('renders category name, count, and photo cover', () => {
+    const category = CATEGORIES[0]!;
     render(
       <MemoryRouter>
-        <CategoryCard category={CATEGORIES[0]!} count={12} />
+        <CategoryCard category={category} count={12} />
       </MemoryRouter>,
     );
-    expect(screen.getByText(CATEGORIES[0]!.name)).toBeInTheDocument();
-    expect(screen.getByText('12 exhibits')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: `${category.name}, 12 exhibits` })).toBeInTheDocument();
+    expect(screen.getByText(category.name)).toBeInTheDocument();
+    const img = screen.getByRole('presentation', { hidden: true }) as HTMLImageElement | null;
+    const photo = document.querySelector('.cat-card__photo') as HTMLImageElement;
+    expect(photo).toBeTruthy();
+    expect(photo.getAttribute('src')).toContain(category.coverImagePath);
+    expect(img || photo).toBeTruthy();
   });
 });

@@ -45,7 +45,6 @@ export function HomePage() {
   return (
     <div className="home fade-in">
       <section className="hero">
-        <p className="hero__eyebrow">Digital nostalgia museum</p>
         <h1 className="hero__title">{SITE_TITLE}</h1>
         <p className="hero__tag">{SITE_TAGLINE}</p>
         <div className="hero__cta">
@@ -71,10 +70,10 @@ export function HomePage() {
         ) : null}
       </section>
 
-      <section>
+      <section className="home-categories">
         <div className="section-head">
-          <h2>Explore by category</h2>
-          <p>{EXHIBITS.length} verified exhibits</p>
+          <h2>Browse the photographs</h2>
+          <p>{EXHIBITS.length} verified exhibits · {CATEGORIES.length} rooms</p>
         </div>
         <div className="grid-cats">
           {CATEGORIES.map((c) => (
@@ -86,7 +85,7 @@ export function HomePage() {
       <section className="home-discovery">
         <div className="section-head">
           <h2>Discover</h2>
-          <p>Search, filter, and revisit</p>
+          <p>Search, filter by photo, and revisit</p>
         </div>
         <FilterBar
           query={query}

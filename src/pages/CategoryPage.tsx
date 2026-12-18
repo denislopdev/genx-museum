@@ -1,11 +1,13 @@
 import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { getCategory } from '../data/categories';
+import { CategoryPhotoNav } from '../components/CategoryPhotoNav';
 import { ExhibitCard } from '../components/ExhibitCard';
 import { FilterBar } from '../components/FilterBar';
 import { EXHIBITS } from '../hooks/useExhibits';
-import { filterExhibits } from '../lib/filters';
+import { assetUrl, filterExhibits } from '../lib/filters';
 import type { CategoryId, CountryId } from '../types/exhibit';
+import './CategoryPage.css';
 
 export function CategoryPage() {
   const { categoryId } = useParams();
@@ -45,11 +47,36 @@ export function CategoryPage() {
   }
 
   return (
-    <div className="fade-in">
-      <p>
-        <Link to="/">← All categories</Link>
+    <div className="category-page fade-in">
+      <p className="category-page__back">
+        <Link to="/">← All photographs</Link>
       </p>
-      <h1 style={{ fontSize: 'clamp(2rem, 6vw, 3.2rem)', margin: '0.5rem 0' }}>{meta.name}</h1>
+
+      <header className="category-page__hero">
+        <div
+          className="category-page__cover"
+          style={{ background: meta.coverGradient }}
+        >
+          <img
+            src={assetUrl(meta.coverImagePath)}
+            alt=""
+            width={640}
+            height={640}
+            decoding="async"
+          />
+        </div>
+        <div className="category-page__intro">
+          <h1>{meta.name}</h1>
+          <p>{items.length} exhibits in this room</p>
+          <CategoryPhotoNav
+            mode="link"
+            activeId={meta.id}
+            size="md"
+            label="Jump to another category"
+          />
+        </div>
+      </header>
+
       <FilterBar
         query={query}
         onQuery={setQuery}
@@ -59,6 +86,7 @@ export function CategoryPage() {
         onCountry={setCountry}
         compareCountry={compare}
         onCompareCountry={setCompare}
+        showCategoryPhotos={false}
       />
       <div className="grid-exhibits">
         {items.map((e) => (
@@ -66,9 +94,9 @@ export function CategoryPage() {
         ))}
       </div>
       {compare !== 'none' ? (
-        <section style={{ marginTop: '2rem' }}>
+        <section className="category-page__compare">
           <h2>Comparison region</h2>
-          <p style={{ color: 'var(--ink-muted)' }}>
+          <p>
             Exhibits tagged for the comparison country/region within this category.
           </p>
           <div className="grid-exhibits">

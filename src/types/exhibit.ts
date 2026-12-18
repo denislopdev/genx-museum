@@ -72,8 +72,13 @@ export interface Exhibit {
 export interface CategoryMeta {
   id: CategoryId;
   name: string;
-  coverGradient: string;
   shortLabel: string;
+  /** Local square cover photograph (Commons/PD/CC crop of a museum exhibit) */
+  coverImagePath: string;
+  /** Exhibit id whose licensed photo was cropped for the cover */
+  coverSourceExhibitId: string;
+  /** Fallback wash if the image fails to load */
+  coverGradient: string;
 }
 
 export interface CountryMeta {

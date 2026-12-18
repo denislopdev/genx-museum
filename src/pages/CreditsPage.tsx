@@ -10,6 +10,10 @@ export function CreditsPage() {
         sources. Share cards are only offered when the image license permits derivatives; attribution
         and ShareAlike terms are preserved on each card.
       </p>
+      <p style={{ color: 'var(--ink-muted)', maxWidth: 720 }}>
+        Homepage and navigation category covers are square crops of those same licensed exhibit
+        photographs (not AI-generated). Attribution follows the source exhibit listed below.
+      </p>
       <p>
         Virtual room scenes are original CSS illustrations and are labeled as such — they are not
         archival photographs.

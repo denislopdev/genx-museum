@@ -5,41 +5,38 @@
 }
 
 .hero {
-  padding: 1.5rem 0 0.5rem;
-}
-
-.hero__eyebrow {
-  margin: 0;
-  font-family: var(--font-type);
-  color: var(--ink-muted);
-  font-size: 0.9rem;
+  padding: 0.35rem 0 0.15rem;
 }
 
 .hero__title {
-  margin-top: 0.35rem;
-  font-size: clamp(2.8rem, 10vw, 5.2rem);
+  margin: 0;
+  font-size: clamp(2.6rem, 9vw, 4.6rem);
   line-height: 0.92;
   color: var(--accent-soft);
   text-shadow: 0 8px 40px rgba(212, 120, 58, 0.25);
 }
 
 .hero__tag {
-  margin: 0.75rem 0 0;
+  margin: 0.55rem 0 0;
   max-width: 28rem;
   color: var(--ink-muted);
-  font-size: 1.05rem;
+  font-size: 1.02rem;
 }
 
 .hero__cta {
   display: flex;
   flex-wrap: wrap;
   gap: 0.55rem;
-  margin-top: 1.15rem;
+  margin-top: 0.95rem;
 }
 
 .hero__random {
-  margin: 0.9rem 0 0;
+  margin: 0.75rem 0 0;
   color: var(--ink-muted);
+}
+
+.home-categories {
+  margin-top: -0.25rem;
 }
 
 .section-head {

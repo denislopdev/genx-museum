@@ -1,5 +1,5 @@
-import { CATEGORIES } from '../data/categories';
 import { COUNTRIES } from '../data/countries';
+import { CategoryPhotoNav } from './CategoryPhotoNav';
 import type { CategoryId, CountryId } from '../types/exhibit';
 import './FilterBar.css';
 
@@ -12,6 +12,8 @@ type Props = {
   onCountry: (v: CountryId | 'all') => void;
   compareCountry?: CountryId | 'none';
   onCompareCountry?: (v: CountryId | 'none') => void;
+  /** When false, hide category photo strip (e.g. already on a category page) */
+  showCategoryPhotos?: boolean;
 };
 
 export function FilterBar({
@@ -23,6 +25,7 @@ export function FilterBar({
   onCountry,
   compareCountry,
   onCompareCountry,
+  showCategoryPhotos = true,
 }: Props) {
   return (
     <div className="filter-bar panel">
@@ -36,21 +39,19 @@ export function FilterBar({
           type="search"
         />
       </label>
-      <label>
-        <span>Category</span>
-        <select
-          className="field"
-          value={category}
-          onChange={(e) => onCategory(e.target.value as CategoryId | 'all')}
-        >
-          <option value="all">All categories</option>
-          {CATEGORIES.map((c) => (
-            <option key={c.id} value={c.id}>
-              {c.name}
-            </option>
-          ))}
-        </select>
-      </label>
+      {showCategoryPhotos ? (
+        <div className="filter-bar__cats">
+          <span className="filter-bar__label">Category</span>
+          <CategoryPhotoNav
+            mode="select"
+            value={category}
+            onSelect={onCategory}
+            includeAll
+            size="sm"
+            label="Filter by category photo"
+          />
+        </div>
+      ) : null}
       <label>
         <span>Country / region</span>
         <select
