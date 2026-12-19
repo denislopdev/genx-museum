@@ -19,7 +19,7 @@ export default function App() {
 
   return (
     <div className={immersive ? 'app-shell app-shell--map' : 'app-shell'}>
-      <Header />
+      {immersive ? null : <Header />}
       <main className="main">
         <Routes>
           <Route path="/" element={<HomePage />} />

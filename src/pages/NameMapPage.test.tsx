@@ -2,6 +2,7 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { describe, expect, it } from 'vitest';
 import { EXHIBITS } from '../hooks/useExhibits';
+import { suggestWords } from '../lib/nameMap';
 import { NameMapPage } from './NameMapPage';
 
 function renderMap() {
@@ -13,38 +14,60 @@ function renderMap() {
 }
 
 describe('NameMapPage', () => {
-  it('renders verified exhibit names as text, not invented labels', () => {
+  it('suggests verified exhibit names hidden in the letter field', () => {
     renderMap();
-    const sample = EXHIBITS[0]!;
+    const picks = suggestWords(
+      EXHIBITS.map((exhibit) => ({ id: exhibit.id, name: exhibit.name })),
+      1985,
+      4,
+    );
     expect(screen.getByRole('heading', { name: 'Name Map' })).toBeInTheDocument();
-    expect(screen.getAllByRole('button', { name: sample.name }).length).toBeGreaterThan(0);
-    expect(screen.getByText(`${EXHIBITS.length} names`)).toBeInTheDocument();
+    expect(screen.getByText(new RegExp(`${EXHIBITS.length} names`))).toBeInTheDocument();
+    for (const pick of picks) {
+      expect(screen.getByRole('button', { name: pick.name })).toBeInTheDocument();
+    }
   });
 
   it('opens a peek card on double-click with photo, description, and exhibit link', () => {
     renderMap();
-    const sample = EXHIBITS.find((e) => e.slug === 'sony-walkman') || EXHIBITS[0]!;
-    const buttons = screen.getAllByRole('button', { name: sample.name });
-    const target = buttons[1] || buttons[0]!;
-    fireEvent.click(target);
+    const sample = suggestWords(
+      EXHIBITS.map((exhibit) => ({ id: exhibit.id, name: exhibit.name })),
+      1985,
+      4,
+    )[0]!;
+    const exhibit = EXHIBITS.find((item) => item.id === sample.id)!;
+    const target = screen.getByRole('button', { name: sample.name });
     fireEvent.click(target);
     fireEvent.doubleClick(target);
     const dialog = screen.getByRole('dialog');
-    expect(dialog).toHaveTextContent(sample.name);
-    expect(dialog).toHaveTextContent(sample.description);
-    expect(screen.getByRole('img', { name: sample.name })).toHaveAttribute(
+    expect(dialog).toHaveTextContent(exhibit.name);
+    expect(dialog).toHaveTextContent(exhibit.description);
+    expect(screen.getByRole('img', { name: exhibit.name })).toHaveAttribute(
       'src',
-      expect.stringContaining(sample.imagePath),
+      expect.stringContaining(exhibit.imagePath),
     );
     expect(screen.getByRole('link', { name: 'Open exhibit' })).toHaveAttribute(
       'href',
-      `/exhibit/${sample.slug}`,
+      `/exhibit/${exhibit.slug}`,
     );
   });
 
-  it('filters names from the search field', () => {
+  it('keeps search, statistics, and the verified coffee link', () => {
     renderMap();
     fireEvent.change(screen.getByPlaceholderText('Find a name…'), { target: { value: 'walkman' } });
-    expect(screen.getByText(/matching/)).toBeInTheDocument();
+    expect(screen.getByPlaceholderText('Find a name…')).toHaveValue('walkman');
+    expect(screen.getByRole('button', { name: 'Статистика' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Buy me a coffee' })).toHaveAttribute(
+      'href',
+      'https://buymeacoffee.com/denislopdev',
+    );
+    fireEvent.click(screen.getByRole('button', { name: 'Статистика' }));
+    const dialog = screen.getByRole('dialog');
+    expect(dialog).toHaveTextContent('Statistics');
+    expect(dialog).toHaveTextContent('In spirit of');
+    expect(screen.getByRole('link', { name: 'Plain Sight' })).toHaveAttribute(
+      'href',
+      'https://motion-pieces.pages.dev/plain-sight/',
+    );
   });
 });

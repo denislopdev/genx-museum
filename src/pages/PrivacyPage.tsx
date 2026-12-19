@@ -11,9 +11,9 @@ export function PrivacyPage() {
         browser removes your local memories.
       </p>
       <p>
-        Optional privacy-friendly analytics or donation links appear in the footer only when
-        explicitly configured via environment variables — nothing is fabricated or enabled by
-        default.
+        The Name Map keeps visit counts in this browser and, on the public site, adds anonymous
+        totals through the free Abacus counter used by the KeySpace 3D statistics page. No visit
+        numbers are invented. Buy me a coffee opens Denis Lop’s public page.
       </p>
       <p>
         Social share buttons open third-party sites (Facebook, WhatsApp, Telegram) or use the

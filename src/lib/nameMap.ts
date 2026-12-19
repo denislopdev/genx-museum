@@ -3,27 +3,20 @@ export type NameMapItem = {
   name: string;
 };
 
-export type NamePlacement = {
-  id: string;
+export type FieldWord = {
+  exhibitId: string;
   name: string;
-  x: number;
-  y: number;
-  size: number;
-  font: 'display' | 'type';
+  letters: string;
+  col: number;
+  row: number;
 };
 
-export type NameMapLayout = {
-  placements: NamePlacement[];
-  width: number;
-  height: number;
-};
+export const TILE_COLS = 46;
+export const TILE_ROWS = 30;
+export const SUPER_TILES = 8;
 
-const PAD_X = 28;
-const PAD_Y = 22;
-const GAP_X = 22;
-const GAP_Y = 10;
+const TONES = ['#4c5fd4', '#e24d3c', '#d7b24a', '#2f9a6c', '#c45d8a', '#3d8eb8'] as const;
 
-/** Mulberry32 — stable layout so the map does not reshuffle on every visit. */
 export function mulberry32(seed: number): () => number {
   let t = seed >>> 0;
   return () => {
@@ -43,15 +36,28 @@ export function hashSeed(input: string): number {
   return h >>> 0;
 }
 
-export function wrapOffset(offset: number, width: number): number {
-  if (!(width > 0) || !Number.isFinite(offset)) return 0;
-  const wrapped = offset % width;
-  return wrapped < 0 ? wrapped + width : wrapped;
+export function wrapOffset(offset: number, size: number): number {
+  if (!(size > 0) || !Number.isFinite(offset)) return 0;
+  const wrapped = offset % size;
+  return wrapped < 0 ? wrapped + size : wrapped;
 }
 
-export function estimateNameWidth(name: string, size: number, font: NamePlacement['font']): number {
-  const factor = font === 'display' ? 0.56 : 0.64;
-  return Math.ceil(name.length * size * factor + 10);
+export function lettersOf(name: string): string {
+  return name.normalize('NFKD').replace(/[^A-Za-z0-9]/g, '').toUpperCase();
+}
+
+export function toneFor(id: string): string {
+  return TONES[hashSeed(id) % TONES.length]!;
+}
+
+export function nameMatchesQuery(name: string, query: string): boolean {
+  const q = query.trim().toLowerCase();
+  if (!q) return true;
+  return name.toLowerCase().includes(q);
+}
+
+function mod(n: number, size: number): number {
+  return ((n % size) + size) % size;
 }
 
 function shuffle<T>(items: T[], rand: () => number): T[] {
@@ -63,63 +69,107 @@ function shuffle<T>(items: T[], rand: () => number): T[] {
   return next;
 }
 
-export function layoutNameMap(
-  items: NameMapItem[],
-  opts: { rows?: number; seed?: number; minWidth?: number; targetHeight?: number } = {},
-): NameMapLayout {
-  const rows = Math.max(4, opts.rows ?? 11);
-  const rand = mulberry32(opts.seed ?? 1985);
-  const shuffled = shuffle(items, rand);
-  const buckets: NameMapItem[][] = Array.from({ length: rows }, () => []);
-  shuffled.forEach((item, index) => {
-    buckets[index % rows]!.push(item);
-  });
-
-  const placements: NamePlacement[] = [];
-  let maxRowWidth = 0;
-  let y = PAD_Y;
-
-  for (let row = 0; row < rows; row += 1) {
-    const rowItems = buckets[row]!;
-    const size = 22 + Math.round(rand() * 14);
-    const font: NamePlacement['font'] = rand() > 0.72 ? 'type' : 'display';
-    const jitter = (rand() - 0.5) * 8;
-    let x = PAD_X + (row % 2 === 0 ? 0 : 36 + rand() * 28);
-    let rowHeight = size + 10;
-
-    for (const item of rowItems) {
-      const itemSize = Math.max(18, size + Math.round((rand() - 0.5) * 6));
-      const width = estimateNameWidth(item.name, itemSize, font);
-      placements.push({
-        id: item.id,
-        name: item.name,
-        x,
-        y: y + jitter,
-        size: itemSize,
-        font,
-      });
-      x += width + GAP_X + rand() * 18;
-      rowHeight = Math.max(rowHeight, itemSize + 12);
-    }
-
-    maxRowWidth = Math.max(maxRowWidth, x + PAD_X);
-    y += rowHeight + GAP_Y;
-  }
-
-  const width = Math.max(opts.minWidth ?? 1600, Math.ceil(maxRowWidth));
-  let height = Math.ceil(y + PAD_Y);
-  if (opts.targetHeight && opts.targetHeight > height && placements.length) {
-    const scale = (opts.targetHeight - PAD_Y) / height;
-    for (const place of placements) {
-      place.y = Math.min(opts.targetHeight - place.size - 6, place.y * scale);
-    }
-    height = Math.ceil(opts.targetHeight);
-  }
-  return { placements, width, height };
+export function usableNames(items: NameMapItem[]): Array<NameMapItem & { letters: string }> {
+  return items
+    .map((item) => ({ ...item, letters: lettersOf(item.name) }))
+    .filter((item) => item.letters.length > 0 && item.letters.length <= TILE_COLS);
 }
 
-export function nameMatchesQuery(name: string, query: string): boolean {
-  const q = query.trim().toLowerCase();
-  if (!q) return true;
-  return name.toLowerCase().includes(q);
+export function wordsInTile(
+  items: NameMapItem[],
+  tileX: number,
+  tileY: number,
+  seed = 1985,
+): FieldWord[] {
+  const usable = usableNames(items);
+  if (!usable.length) return [];
+  const sx = mod(tileX, SUPER_TILES);
+  const sy = mod(tileY, SUPER_TILES);
+  const rand = mulberry32(hashSeed(`${seed}:${sx}:${sy}`));
+  const order = shuffle(usable, rand);
+  const start = Math.floor(rand() * order.length);
+  const words: FieldWord[] = [];
+  const taken = new Set<string>();
+  let placed = 0;
+  for (let n = 0; n < order.length && placed < 7; n += 1) {
+    const item = order[(start + n) % order.length]!;
+    const row = Math.floor(rand() * TILE_ROWS);
+    const maxCol = TILE_COLS - item.letters.length;
+    const col = Math.floor(rand() * (maxCol + 1));
+    let free = true;
+    for (let i = 0; i < item.letters.length; i += 1) {
+      if (taken.has(`${col + i}:${row}`)) {
+        free = false;
+        break;
+      }
+    }
+    if (!free) continue;
+    for (let i = 0; i < item.letters.length; i += 1) taken.add(`${col + i}:${row}`);
+    words.push({
+      exhibitId: item.id,
+      name: item.name,
+      letters: item.letters,
+      col,
+      row,
+    });
+    placed += 1;
+  }
+  return words;
+}
+
+export function letterAt(
+  items: NameMapItem[],
+  worldCol: number,
+  worldRow: number,
+  seed = 1985,
+): { letter: string; word: FieldWord | null } {
+  const tileX = Math.floor(worldCol / TILE_COLS);
+  const tileY = Math.floor(worldRow / TILE_ROWS);
+  const col = mod(worldCol, TILE_COLS);
+  const row = mod(worldRow, TILE_ROWS);
+  const words = wordsInTile(items, tileX, tileY, seed);
+  for (const word of words) {
+    if (row === word.row && col >= word.col && col < word.col + word.letters.length) {
+      return { letter: word.letters[col - word.col]!, word: { ...word, col: tileX * TILE_COLS + word.col, row: tileY * TILE_ROWS + word.row } };
+    }
+  }
+  const usable = usableNames(items);
+  const pool = usable.flatMap((item) => item.letters.split(''));
+  const letter = pool[hashSeed(`${seed}:${worldCol}:${worldRow}`) % Math.max(1, pool.length)] || 'X';
+  return { letter, word: null };
+}
+
+export function findWordNear(
+  items: NameMapItem[],
+  exhibitId: string,
+  nearCol: number,
+  nearRow: number,
+  seed = 1985,
+): FieldWord | null {
+  const originX = Math.floor(nearCol / TILE_COLS);
+  const originY = Math.floor(nearRow / TILE_ROWS);
+  for (let radius = 0; radius < 12; radius += 1) {
+    for (let dy = -radius; dy <= radius; dy += 1) {
+      for (let dx = -radius; dx <= radius; dx += 1) {
+        if (Math.max(Math.abs(dx), Math.abs(dy)) !== radius) continue;
+        const tileX = originX + dx;
+        const tileY = originY + dy;
+        const hit = wordsInTile(items, tileX, tileY, seed).find((word) => word.exhibitId === exhibitId);
+        if (hit) {
+          return {
+            ...hit,
+            col: tileX * TILE_COLS + hit.col,
+            row: tileY * TILE_ROWS + hit.row,
+          };
+        }
+      }
+    }
+  }
+  return null;
+}
+
+export function suggestWords(items: NameMapItem[], seed: number, count = 4): NameMapItem[] {
+  const usable = usableNames(items);
+  const order = shuffle(usable, mulberry32(seed));
+  return order.slice(0, Math.min(count, order.length)).map(({ id, name }) => ({ id, name }));
 }
