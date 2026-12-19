@@ -9,8 +9,8 @@ export function AboutPage() {
       <p>{SITE_TAGLINE}</p>
       <p>
         An interactive nostalgia museum for Generation X childhood culture (roughly 1975–1995).
-        Browse categories, travel the Time Machine, collect personal memories on your device, and
-        share licensed exhibit cards.
+        Browse categories, pan the Name Map of verified object names, travel the Time Machine,
+        collect personal memories on your device, and share licensed exhibit cards.
       </p>
       <p>
         Currently showing <strong>{EXHIBITS.length}</strong> verified exhibits with openly licensed

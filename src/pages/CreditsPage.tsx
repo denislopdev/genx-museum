@@ -18,6 +18,16 @@ export function CreditsPage() {
         Virtual room scenes are original CSS illustrations and are labeled as such — they are not
         archival photographs.
       </p>
+      <p style={{ color: 'var(--ink-muted)', maxWidth: 720 }}>
+        The Name Map letter field is an original Three.js drawing for this museum. Plain Sight by Tonami
+        Komuro is a visual reference only:{' '}
+        <a href="https://motion-pieces.pages.dev/plain-sight/" target="_blank" rel="noreferrer">
+          motion-pieces.pages.dev/plain-sight
+        </a>
+        . No Plain Sight source code is included; that work is published without a reuse license.
+        Visit counts follow the public KeySpace 3D statistics pattern and the free Abacus counter.
+        The 3D letters use Liberation Sans Bold, licensed under the SIL Open Font License.
+      </p>
       <div className="panel" style={{ padding: '1rem', marginTop: '1rem', overflow: 'auto' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.88rem' }}>
           <thead>

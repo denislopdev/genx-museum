@@ -77,7 +77,7 @@ Unconfigured donation/analytics links stay hidden — nothing is faked.
 
 ## Features
 
-- Category grid, Time Machine (1975–1995), country/region filters
+- Category grid, Name Map letter field of verified object names, Time Machine (1975–1995), country/region filters
 - Exhibit gallery with **I Had This!**, **Save**, **Share**
 - Share cards (1080×1080, 1080×1920, 1200×630) · Vintage / Retro Neon / Classic Museum
 - Native Web Share + Facebook / WhatsApp / Telegram / copy / download fallbacks

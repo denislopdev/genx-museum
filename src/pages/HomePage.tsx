@@ -51,6 +51,9 @@ export function HomePage() {
           <Link className="btn btn-primary" to="/timeline">
             Open Time Machine
           </Link>
+          <Link className="btn" to="/names">
+            Browse the Name Map
+          </Link>
           <Link className="btn" to="/remember">
             Remember Your Childhood
           </Link>

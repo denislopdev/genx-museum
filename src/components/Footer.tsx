@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom';
 import { AUTHOR, SITE_TITLE, SITE_URL } from '../data/captions';
+import { BUY_ME_A_COFFEE_URL } from '../data/support';
 import { copyText } from '../lib/share';
 import { useState } from 'react';
 import './Footer.css';
 
-const BUY_ME_COFFEE_URL = import.meta.env.VITE_BUY_ME_COFFEE_URL as string | undefined;
+const BUY_ME_COFFEE_URL =
+  (import.meta.env.VITE_BUY_ME_COFFEE_URL as string | undefined) || BUY_ME_A_COFFEE_URL;
 const ANALYTICS_ID = import.meta.env.VITE_ANALYTICS_ID as string | undefined;
 
 export function Footer() {
