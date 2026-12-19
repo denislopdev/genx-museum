@@ -119,6 +119,12 @@ h3 {
   padding: 1.25rem 0 calc(3rem + var(--safe-bottom));
 }
 
+.app-shell--map .main {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
 .btn {
   appearance: none;
   border: 1px solid var(--line);
