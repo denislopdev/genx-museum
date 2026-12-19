@@ -26,7 +26,7 @@ export function CreditsPage() {
         </a>
         . No Plain Sight source code is included; that work is published without a reuse license.
         Visit counts follow the public KeySpace 3D statistics pattern and the free Abacus counter.
-        The 3D letters use Barlow Condensed Black, licensed under the SIL Open Font License.
+        The 3D letters use Anton by Vernon Adams, licensed under the SIL Open Font License. The license text is included with the font files.
       </p>
       <div className="panel" style={{ padding: '1rem', marginTop: '1rem', overflow: 'auto' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.88rem' }}>

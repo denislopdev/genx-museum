@@ -1,19 +1,19 @@
 import * as THREE from 'three';
 import { FontLoader, type Font } from 'three/examples/jsm/loaders/FontLoader.js';
 import { TextGeometry } from 'three/examples/jsm/geometries/TextGeometry.js';
-import fontJson from '../assets/barlow-condensed-bold.typeface.json';
+import fontJson from '../assets/anton.typeface.json';
 import { letterAt, type FieldWord, type NameMapItem } from './nameMap';
 
 const GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-const WINDOW_COLS = 148;
-const WINDOW_ROWS = 96;
-const MAX_PER_GLYPH = 6400;
-const LETTER_SIZE = 0.78;
-const LETTER_DEPTH = 0.04;
-const CONDENSE = 0.96;
-const TRACK = 0.008;
-const SPACE = 0.14;
-const ROW_GAP = 0.022;
+const WINDOW_COLS = 168;
+const WINDOW_ROWS = 118;
+const MAX_PER_GLYPH = 7600;
+const LETTER_SIZE = 0.66;
+const LETTER_DEPTH = 0.046;
+const CONDENSE = 1;
+const TRACK = 0.001;
+const SPACE = 0.062;
+const ROW_GAP = 0.004;
 const FIELD = '#d5cfc6';
 const FACE = '#f4eee4';
 const LIFT_TONES = ['#2c4fd4', '#de3b32', '#e09a22'] as const;
@@ -67,33 +67,34 @@ export class LetterScene {
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
 
-    this.camera = new THREE.PerspectiveCamera(28, 1, 0.1, 320);
-    this.scene.fog = new THREE.Fog(FIELD, 46, 104);
+    this.camera = new THREE.PerspectiveCamera(30, 1, 0.1, 340);
+    this.scene.fog = new THREE.Fog(FIELD, 52, 124);
     this.scene.background = new THREE.Color(FIELD);
 
-    const hemi = new THREE.HemisphereLight('#fffdf8', '#b3aba1', 1.05);
+    const hemi = new THREE.HemisphereLight('#fffdf8', '#b3aba1', 0.92);
     this.scene.add(hemi);
-    this.key = new THREE.DirectionalLight('#fffaf4', 2.15);
-    this.key.position.set(-16, 9, 5);
+    this.key = new THREE.DirectionalLight('#fffaf4', 2.2);
+    this.key.position.set(-10, 6, 8);
     this.key.castShadow = true;
     this.key.shadow.mapSize.set(2048, 2048);
     this.key.shadow.camera.near = 1;
-    this.key.shadow.camera.far = 160;
-    this.key.shadow.camera.left = -56;
-    this.key.shadow.camera.right = 56;
-    this.key.shadow.camera.top = 48;
-    this.key.shadow.camera.bottom = -48;
-    this.key.shadow.bias = -0.0002;
-    this.key.shadow.radius = 8;
+    this.key.shadow.camera.far = 180;
+    this.key.shadow.camera.left = -64;
+    this.key.shadow.camera.right = 64;
+    this.key.shadow.camera.top = 56;
+    this.key.shadow.camera.bottom = -56;
+    this.key.shadow.bias = -0.00018;
+    this.key.shadow.normalBias = 0.02;
+    this.key.shadow.radius = 22;
     this.scene.add(this.key);
     this.scene.add(this.key.target);
-    const fill = new THREE.DirectionalLight('#f4eee6', 0.55);
+    const fill = new THREE.DirectionalLight('#f4eee6', 0.32);
     fill.position.set(8, 5, 12);
     this.scene.add(fill);
 
     this.ground = new THREE.Mesh(
       new THREE.PlaneGeometry(640, 640),
-      new THREE.MeshStandardMaterial({ color: '#c8c1b6', roughness: 0.94, metalness: 0 }),
+      new THREE.MeshStandardMaterial({ color: '#c2bbb2', roughness: 0.96, metalness: 0 }),
     );
     this.ground.rotation.x = -Math.PI / 2;
     this.ground.position.y = -0.002;
@@ -109,8 +110,8 @@ export class LetterScene {
       const geometry = this.makeGlyph(glyph, LETTER_DEPTH);
       const mesh = new THREE.InstancedMesh(geometry, face, MAX_PER_GLYPH);
       mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-      mesh.castShadow = true;
-      mesh.receiveShadow = false;
+      mesh.castShadow = false;
+      mesh.receiveShadow = true;
       mesh.frustumCulled = false;
       mesh.count = 0;
       this.pools.set(glyph, mesh);
@@ -210,7 +211,7 @@ export class LetterScene {
       font: this.font,
       size: LETTER_SIZE,
       depth,
-      curveSegments: 4,
+      curveSegments: 5,
       bevelEnabled: false,
     });
     geometry.computeBoundingBox();
@@ -232,16 +233,16 @@ export class LetterScene {
     const col = Math.round(cam.x);
     const target = new THREE.Vector3(this.centerX(col, row), 0.02, -cam.y * this.cellZ);
     const pull = 1 / zoom;
-    this.camera.position.set(target.x + 1.42 * pull, 10.55 * pull, target.z + 3.95 * pull);
-    this.camera.lookAt(target.x - 0.4, 0.02, target.z - 1.95);
+    this.camera.position.set(target.x + 0.72 * pull, 9.35 * pull, target.z + 3.35 * pull);
+    this.camera.lookAt(target.x - 0.16, 0.02, target.z - 1.35);
     this.ground.position.x = target.x;
     this.ground.position.z = target.z;
-    this.key.position.set(target.x - 12, 13.5, target.z + 4.6);
-    this.key.target.position.set(target.x + 0.4, 0, target.z - 0.6);
+    this.key.position.set(target.x + 7.4, 2.35, target.z - 8.4);
+    this.key.target.position.set(target.x - 1.4, 0, target.z + 1.9);
     this.key.target.updateMatrixWorld();
     if (this.scene.fog instanceof THREE.Fog) {
-      this.scene.fog.near = 44 * pull;
-      this.scene.fog.far = 108 * pull;
+      this.scene.fog.near = 50 * pull;
+      this.scene.fog.far = 128 * pull;
     }
   }
 
@@ -268,8 +269,8 @@ export class LetterScene {
     const originRow = Math.round(cam.y);
     const token = hover ? this.tokenSpan(hover, this.hoverCol ?? hover.col) : null;
 
-    for (let row = originRow - 18; row < originRow - 18 + WINDOW_ROWS; row += 1) {
-      for (let col = originCol - 64; col < originCol - 64 + WINDOW_COLS; col += 1) {
+    for (let row = originRow - 28; row < originRow - 28 + WINDOW_ROWS; row += 1) {
+      for (let col = originCol - 74; col < originCol - 74 + WINDOW_COLS; col += 1) {
         const cell = letterAt(this.items, col, row);
         if (cell.letter === ' ') continue;
         const lifted =
@@ -319,9 +320,9 @@ export class LetterScene {
     const width = Math.max(0.28, widest * 0.98);
     const depth = this.letterHeight * 0.92;
     const pitch = Math.min(
-      this.letterHeight * 0.5,
-      width * 0.92,
-      (this.letterHeight * 3.35) / Math.max(1, token.letters.length),
+      this.letterHeight * 0.42,
+      width * 0.86,
+      (this.letterHeight * 1.9) / Math.max(1, token.letters.length),
     );
     const height = Math.max(0.12, token.letters.length * pitch * lift);
     const start = this.leftEdge(token.start, hover.row);
