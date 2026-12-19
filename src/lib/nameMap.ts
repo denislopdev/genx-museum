@@ -102,23 +102,29 @@ export function wordsInTile(
     const order = shuffle(usable, rand);
     let col = 0;
     let cursor = Math.floor(rand() * order.length);
-    let guard = 0;
-    while (col < TILE_COLS && guard < order.length * 3) {
-      guard += 1;
-      const item = order[cursor % order.length]!;
-      cursor += 1;
+    while (col < TILE_COLS) {
       const gap = col === 0 ? 0 : 1;
       const room = TILE_COLS - col - gap;
-      if (item.letters.length > room) continue;
+      if (room <= 0) break;
+      let chosen: (typeof order)[number] | null = null;
+      for (let n = 0; n < order.length; n += 1) {
+        const item = order[(cursor + n) % order.length]!;
+        if (item.letters.length <= room) {
+          chosen = item;
+          cursor += n + 1;
+          break;
+        }
+      }
+      if (!chosen) break;
       col += gap;
       words.push({
-        exhibitId: item.id,
-        name: item.name,
-        letters: item.letters,
+        exhibitId: chosen.id,
+        name: chosen.name,
+        letters: chosen.letters,
         col,
         row,
       });
-      col += item.letters.length;
+      col += chosen.letters.length;
     }
   }
   byTile.set(cacheKey, words);
