@@ -11,8 +11,8 @@ export type FieldWord = {
   row: number;
 };
 
-export const TILE_COLS = 46;
-export const TILE_ROWS = 30;
+export const TILE_COLS = 72;
+export const TILE_ROWS = 32;
 export const SUPER_TILES = 8;
 
 const TONES = ['#4c5fd4', '#e24d3c', '#d7b24a', '#2f9a6c', '#c45d8a', '#3d8eb8'] as const;
@@ -43,7 +43,13 @@ export function wrapOffset(offset: number, size: number): number {
 }
 
 export function lettersOf(name: string): string {
-  return name.normalize('NFKD').replace(/[^A-Za-z0-9]/g, '').toUpperCase();
+  return name
+    .normalize('NFKD')
+    .replace(/['’]/g, '')
+    .replace(/[^A-Za-z0-9]+/g, ' ')
+    .trim()
+    .replace(/\s+/g, ' ')
+    .toUpperCase();
 }
 
 export function toneFor(id: string): string {
@@ -115,7 +121,13 @@ export function wordsInTile(
           break;
         }
       }
-      if (!chosen) break;
+      if (!chosen) {
+        const shortest = usable
+          .filter((item) => item.letters.length <= room)
+          .sort((a, b) => a.letters.length - b.letters.length)[0];
+        if (!shortest) break;
+        chosen = shortest;
+      }
       col += gap;
       words.push({
         exhibitId: chosen.id,
@@ -144,7 +156,10 @@ export function letterAt(
   const words = wordsInTile(items, tileX, tileY, seed);
   for (const word of words) {
     if (row === word.row && col >= word.col && col < word.col + word.letters.length) {
-      return { letter: word.letters[col - word.col]!, word: { ...word, col: tileX * TILE_COLS + word.col, row: tileY * TILE_ROWS + word.row } };
+      return {
+        letter: word.letters[col - word.col]!,
+        word: { ...word, col: tileX * TILE_COLS + word.col, row: tileY * TILE_ROWS + word.row },
+      };
     }
   }
   return { letter: ' ', word: null };

@@ -37,9 +37,9 @@ describe('wrapOffset', () => {
 });
 
 describe('lettersOf', () => {
-  it('keeps only letters and digits from verified names', () => {
-    expect(lettersOf("Rubik's Cube")).toBe('RUBIKSCUBE');
-    expect(lettersOf('Yo-Yo')).toBe('YOYO');
+  it('keeps exhibit words and the spaces between them', () => {
+    expect(lettersOf("Rubik's Cube")).toBe('RUBIKS CUBE');
+    expect(lettersOf('Yo-Yo')).toBe('YO YO');
   });
 });
 

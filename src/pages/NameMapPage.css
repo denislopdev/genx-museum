@@ -1,7 +1,7 @@
 .name-map {
   position: relative;
   min-height: 100dvh;
-  background: #cfc6ba;
+  background: #d2cdc4;
   color: #1a1714;
   overflow: hidden;
 }
@@ -16,7 +16,7 @@
 
 .name-map__chrome h1 {
   font-family: 'IBM Plex Sans', sans-serif;
-  font-size: 0.92rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0;
   color: #1a1714;
@@ -61,9 +61,9 @@
 
 .name-map__dock a,
 .name-map__dock button {
-  font: 600 0.72rem 'IBM Plex Sans', sans-serif;
+  font: 600 0.64rem 'IBM Plex Sans', sans-serif;
   color: #1a1714;
-  background: rgba(247, 243, 236, 0.35);
+  background: transparent;
   border: 0;
   padding: 0.15rem 0.2rem;
   text-decoration: none;

@@ -5,19 +5,18 @@ import fontJson from '../assets/barlow-condensed-bold.typeface.json';
 import { letterAt, type FieldWord, type NameMapItem } from './nameMap';
 
 const GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-const CELL_Z = 0.56;
-const WINDOW_COLS = 120;
-const WINDOW_ROWS = 88;
-const MAX_PER_GLYPH = 2400;
-const LETTER_SIZE = 0.76;
-const LETTER_DEPTH = 0.046;
-const CONDENSE = 1;
-const TRACK = -0.018;
+const WINDOW_COLS = 148;
+const WINDOW_ROWS = 78;
+const MAX_PER_GLYPH = 5200;
+const LETTER_SIZE = 1;
+const LETTER_DEPTH = 0.038;
+const CONDENSE = 0.92;
+const TRACK = -0.128;
 const SPACE = 0.07;
-const LIFT_HEIGHT = 2.35;
-const LIFT_TONES = ['#2f55d4', '#e23d32', '#e0a12a', '#2f9a6c'] as const;
-
-type GlyphInfo = { ha: number };
+const ROW_GAP = -0.068;
+const FIELD = '#d4cfc6';
+const FACE = '#f3eee4';
+const LIFT_TONES = ['#2c4fd4', '#de3b32', '#e09a22'] as const;
 
 export type SceneCamera = { x: number; y: number; zoom: number };
 
@@ -37,61 +36,72 @@ export class LetterScene {
   private width = 1;
   private height = 1;
   private advances = new Map<string, number>();
+  private inkWidths = new Map<string, number>();
   private edgeCache = new Map<string, number>();
+  private cellZ = 0.67;
+  private letterHeight = 0.7;
+  private hoverCol: number | null = null;
 
   constructor(canvas: HTMLCanvasElement, items: NameMapItem[]) {
     this.items = items;
-    const glyphs = (fontJson as { glyphs: Record<string, GlyphInfo>; resolution: number }).glyphs;
-    const resolution = (fontJson as { resolution: number }).resolution;
+    const loader = new FontLoader();
+    this.font = loader.parse(fontJson);
     for (const glyph of GLYPHS) {
-      const ha = glyphs[glyph]?.ha ?? 700;
-      this.advances.set(glyph, Math.max(0.08, (ha / resolution) * LETTER_SIZE * CONDENSE + TRACK));
+      const geometry = this.makeGlyph(glyph, LETTER_DEPTH);
+      geometry.computeBoundingBox();
+      const box = geometry.boundingBox!;
+      const ink = Math.max(0.08, box.max.x - box.min.x);
+      this.inkWidths.set(glyph, ink);
+      this.advances.set(glyph, Math.max(0.06, ink + TRACK));
+      if (glyph === 'H') {
+        this.letterHeight = box.max.y - box.min.y;
+        this.cellZ = this.letterHeight + ROW_GAP;
+      }
+      geometry.dispose();
     }
 
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false });
-    this.renderer.setClearColor('#cfc6ba', 1);
+    this.renderer.setClearColor(FIELD, 1);
     this.renderer.shadowMap.enabled = true;
-    this.renderer.shadowMap.type = THREE.PCFShadowMap;
+    this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
 
-    this.camera = new THREE.PerspectiveCamera(28, 1, 0.1, 280);
-    this.scene.fog = new THREE.Fog('#cfc6ba', 48, 100);
-    this.scene.background = new THREE.Color('#cfc6ba');
+    this.camera = new THREE.PerspectiveCamera(32, 1, 0.1, 420);
+    this.scene.fog = new THREE.Fog(FIELD, 36, 92);
+    this.scene.background = new THREE.Color(FIELD);
 
-    const hemi = new THREE.HemisphereLight('#ffffff', '#b7aea3', 0.38);
+    const hemi = new THREE.HemisphereLight('#fffdf8', '#9e978e', 0.95);
     this.scene.add(hemi);
-    this.key = new THREE.DirectionalLight('#fffaf2', 3.6);
-    this.key.position.set(-12, 13, 5);
+    this.key = new THREE.DirectionalLight('#fffaf4', 2.25);
+    this.key.position.set(-16, 9, 5);
     this.key.castShadow = true;
     this.key.shadow.mapSize.set(2048, 2048);
     this.key.shadow.camera.near = 1;
-    this.key.shadow.camera.far = 80;
-    this.key.shadow.camera.left = -42;
-    this.key.shadow.camera.right = 42;
-    this.key.shadow.camera.top = 32;
-    this.key.shadow.camera.bottom = -32;
-    this.key.shadow.bias = -0.00035;
-    this.key.shadow.radius = 4;
+    this.key.shadow.camera.far = 160;
+    this.key.shadow.camera.left = -56;
+    this.key.shadow.camera.right = 56;
+    this.key.shadow.camera.top = 48;
+    this.key.shadow.camera.bottom = -48;
+    this.key.shadow.bias = -0.0002;
+    this.key.shadow.radius = 8;
     this.scene.add(this.key);
     this.scene.add(this.key.target);
-    const fill = new THREE.DirectionalLight('#f4ebe1', 0.22);
-    fill.position.set(10, 8, 12);
+    const fill = new THREE.DirectionalLight('#f4eee6', 0.55);
+    fill.position.set(8, 5, 12);
     this.scene.add(fill);
 
     this.ground = new THREE.Mesh(
-      new THREE.PlaneGeometry(360, 360),
-      new THREE.ShadowMaterial({ opacity: 0.34 }),
+      new THREE.PlaneGeometry(640, 640),
+      new THREE.MeshStandardMaterial({ color: '#b7b1a8', roughness: 0.96, metalness: 0 }),
     );
     this.ground.rotation.x = -Math.PI / 2;
     this.ground.position.y = -0.002;
     this.ground.receiveShadow = true;
     this.scene.add(this.ground);
 
-    const loader = new FontLoader();
-    this.font = loader.parse(fontJson);
     const face = new THREE.MeshStandardMaterial({
-      color: '#fffdf9',
-      roughness: 0.38,
+      color: FACE,
+      roughness: 0.72,
       metalness: 0,
     });
     for (const glyph of GLYPHS) {
@@ -99,7 +109,7 @@ export class LetterScene {
       const mesh = new THREE.InstancedMesh(geometry, face, MAX_PER_GLYPH);
       mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
       mesh.castShadow = true;
-      mesh.receiveShadow = true;
+      mesh.receiveShadow = false;
       mesh.frustumCulled = false;
       mesh.count = 0;
       this.pools.set(glyph, mesh);
@@ -118,7 +128,8 @@ export class LetterScene {
     this.camera.updateProjectionMatrix();
   }
 
-  render(cam: SceneCamera, hover: FieldWord | null, lift: number) {
+  render(cam: SceneCamera, hover: FieldWord | null, lift: number, hoverCol: number | null = null) {
+    this.hoverCol = hoverCol;
     this.placeCamera(cam);
     this.layoutField(cam, hover);
     this.layoutLift(hover, lift);
@@ -129,20 +140,23 @@ export class LetterScene {
     this.pointer.x = ((clientX - rect.left) / rect.width) * 2 - 1;
     this.pointer.y = -((clientY - rect.top) / rect.height) * 2 + 1;
     this.raycaster.setFromCamera(this.pointer, this.camera);
+    const lifted = this.raycaster.intersectObjects(this.liftGroup.children, false)[0];
+    const cell = lifted?.object.userData.cell as { col: number; row: number } | undefined;
+    if (cell) return cell;
     const hit = new THREE.Vector3();
-    const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -0.03);
+    const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -LETTER_DEPTH);
     if (!this.raycaster.ray.intersectPlane(plane, hit)) return null;
-    const row = Math.round(-hit.z / CELL_Z);
-    const guess = Math.round(hit.x / 0.28);
+    const row = Math.round(-hit.z / this.cellZ);
+    const guess = Math.round(hit.x / 0.3);
     let best: { col: number; row: number } | null = null;
     let bestDist = Infinity;
-    for (let col = guess - 22; col <= guess + 22; col += 1) {
+    for (let col = guess - 42; col <= guess + 42; col += 1) {
       const letter = letterAt(this.items, col, row).letter;
       if (letter === ' ') continue;
       const center = this.centerX(col, row);
       const half = this.advance(letter) / 2;
       const dist = Math.abs(hit.x - center);
-      if (dist <= half + 0.03 && dist < bestDist) {
+      if (dist <= half + 0.04 && dist < bestDist) {
         best = { col, row };
         bestDist = dist;
       }
@@ -156,12 +170,18 @@ export class LetterScene {
       mesh.geometry.dispose();
       (mesh.material as THREE.Material).dispose();
     }
+    this.ground.geometry.dispose();
+    (this.ground.material as THREE.Material).dispose();
     this.clearLift();
   }
 
   private advance(letter: string) {
     if (letter === ' ') return SPACE;
-    return this.advances.get(letter) ?? 0.28;
+    return this.advances.get(letter) ?? 0.3;
+  }
+
+  private inkWidth(letter: string) {
+    return this.inkWidths.get(letter) ?? this.advance(letter);
   }
 
   private leftEdge(col: number, row: number) {
@@ -175,7 +195,7 @@ export class LetterScene {
       for (let c = col; c < 0; c += 1) x -= this.advance(letterAt(this.items, c, row).letter);
     }
     this.edgeCache.set(key, x);
-    if (this.edgeCache.size > 24000) this.edgeCache.clear();
+    if (this.edgeCache.size > 48000) this.edgeCache.clear();
     return x;
   }
 
@@ -189,38 +209,55 @@ export class LetterScene {
       font: this.font,
       size: LETTER_SIZE,
       depth,
-      curveSegments: 3,
-      bevelEnabled: true,
-      bevelThickness: 0.006,
-      bevelSize: 0.004,
-      bevelSegments: 1,
+      curveSegments: 4,
+      bevelEnabled: false,
     });
     geometry.computeBoundingBox();
     const box = geometry.boundingBox!;
-    geometry.translate(-(box.min.x + box.max.x) / 2, -(box.min.y + box.max.y) / 2, 0);
+    geometry.translate(-(box.min.x + box.max.x) / 2, -(box.min.y + box.max.y) / 2, -depth / 2);
     geometry.scale(CONDENSE, 1, 1);
     return geometry;
   }
 
   private placeFlat(target: THREE.Object3D, x: number, z: number) {
-    target.position.set(x, 0, z);
+    target.position.set(x, LETTER_DEPTH / 2, z);
     target.rotation.set(-Math.PI / 2, 0, 0);
     target.scale.set(1, 1, 1);
   }
 
   private placeCamera(cam: SceneCamera) {
-    const zoom = Math.max(0.55, cam.zoom);
+    const zoom = Math.max(0.42, cam.zoom);
     const row = Math.round(cam.y);
     const col = Math.round(cam.x);
-    const target = new THREE.Vector3(this.centerX(col, row), 0.02, -cam.y * CELL_Z);
-    const distance = 3.35 / zoom;
-    this.camera.position.set(target.x + 1.55, 10.4 / Math.sqrt(zoom), target.z + distance);
-    this.camera.lookAt(target.x - 0.42, 0.0, target.z - 1.9);
+    const target = new THREE.Vector3(this.centerX(col, row), 0.02, -cam.y * this.cellZ);
+    const pull = 1 / zoom;
+    this.camera.position.set(target.x + 0.52 * pull, 4.15 * pull, target.z + 7.05 * pull);
+    this.camera.lookAt(target.x - 0.1, 0.35, target.z - 1.35);
     this.ground.position.x = target.x;
     this.ground.position.z = target.z;
-    this.key.position.set(target.x - 12, 13, target.z + 5);
-    this.key.target.position.set(target.x, 0, target.z);
+    this.key.position.set(target.x - 13, 6.8, target.z + 2.6);
+    this.key.target.position.set(target.x + 2.2, 0, target.z - 0.8);
     this.key.target.updateMatrixWorld();
+    if (this.scene.fog instanceof THREE.Fog) {
+      this.scene.fog.near = 32 * pull;
+      this.scene.fog.far = 84 * pull;
+    }
+  }
+
+  private tokenSpan(hover: FieldWord, col: number) {
+    const letters = hover.letters;
+    let index = Math.max(0, Math.min(letters.length - 1, col - hover.col));
+    if (letters[index] === ' ') {
+      const right = letters.slice(index).search(/\S/);
+      const left = letters.slice(0, index).search(/\S\s*$/);
+      if (right >= 0) index += right;
+      else if (left >= 0) index = left;
+    }
+    let start = index;
+    let end = index + 1;
+    while (start > 0 && letters[start - 1] !== ' ') start -= 1;
+    while (end < letters.length && letters[end] !== ' ') end += 1;
+    return { start: hover.col + start, letters: letters.slice(start, end) };
   }
 
   private layoutField(cam: SceneCamera, hover: FieldWord | null) {
@@ -228,23 +265,27 @@ export class LetterScene {
     for (const glyph of GLYPHS) counts.set(glyph, 0);
     const originCol = Math.round(cam.x);
     const originRow = Math.round(cam.y);
+    const token = hover ? this.tokenSpan(hover, this.hoverCol ?? hover.col) : null;
 
-    for (let row = originRow - 16; row < originRow - 16 + WINDOW_ROWS; row += 1) {
-      for (let col = originCol - 36; col < originCol - 36 + WINDOW_COLS; col += 1) {
+    for (let row = originRow - 22; row < originRow - 22 + WINDOW_ROWS; row += 1) {
+      for (let col = originCol - 58; col < originCol - 58 + WINDOW_COLS; col += 1) {
         const cell = letterAt(this.items, col, row);
         if (cell.letter === ' ') continue;
         const lifted =
-          hover &&
+          token &&
           cell.word &&
+          hover &&
           cell.word.exhibitId === hover.exhibitId &&
           cell.word.col === hover.col &&
-          cell.word.row === hover.row;
+          cell.word.row === hover.row &&
+          col >= token.start &&
+          col < token.start + token.letters.length;
         if (lifted) continue;
         const pool = this.pools.get(cell.letter);
         if (!pool) continue;
         const index = counts.get(cell.letter) || 0;
         if (index >= MAX_PER_GLYPH) continue;
-        this.placeFlat(this.dummy, this.centerX(col, row), -row * CELL_Z);
+        this.placeFlat(this.dummy, this.centerX(col, row), -row * this.cellZ);
         this.dummy.updateMatrix();
         pool.setMatrixAt(index, this.dummy.matrix);
         counts.set(cell.letter, index + 1);
@@ -260,45 +301,71 @@ export class LetterScene {
   private layoutLift(hover: FieldWord | null, lift: number) {
     this.clearLift();
     if (!hover || lift <= 0) return;
+    const token = this.tokenSpan(hover, this.hoverCol ?? hover.col);
+    if (!token.letters) return;
     const tone = new THREE.Color(LIFT_TONES[Math.abs(hashTone(hover.exhibitId)) % LIFT_TONES.length]!);
-    const material = new THREE.MeshStandardMaterial({
-      color: tone,
-      roughness: 0.42,
+    const slabMaterial = new THREE.MeshStandardMaterial({
+      color: tone.clone().offsetHSL(0, 0.02, -0.04),
+      roughness: 0.4,
       metalness: 0.02,
     });
-    const height = LETTER_DEPTH + lift * LIFT_HEIGHT;
-    const start = this.leftEdge(hover.col, hover.row);
-    const end = this.leftEdge(hover.col + hover.letters.length, hover.row);
-    const width = Math.max(0.2, end - start);
-    const slab = new THREE.Mesh(new THREE.BoxGeometry(width + 0.02, height, LETTER_SIZE * 0.72), material);
-    slab.position.set(start + width / 2, height / 2, -hover.row * CELL_Z);
+    const faceMaterial = new THREE.MeshStandardMaterial({
+      color: tone.clone().offsetHSL(0, -0.04, 0.22),
+      roughness: 0.34,
+      metalness: 0.02,
+    });
+    const widest = Math.max(...token.letters.split('').map((letter) => this.inkWidth(letter)));
+    const width = Math.max(0.32, widest * 0.9);
+    const depth = this.letterHeight * 0.94;
+    const pitch = Math.min(this.letterHeight * 0.48, width * 0.92);
+    const height = Math.max(0.12, token.letters.length * pitch * lift);
+    const start = this.leftEdge(token.start, hover.row);
+    const end = this.leftEdge(token.start + token.letters.length, hover.row);
+    const cx = (start + end) / 2;
+    const cz = -hover.row * this.cellZ;
+    const slab = new THREE.Mesh(new THREE.BoxGeometry(width, height, depth), slabMaterial);
+    slab.position.set(cx, height / 2, cz);
     slab.castShadow = true;
     slab.receiveShadow = true;
+    slab.userData.cell = { col: token.start, row: hover.row };
     this.liftGroup.add(slab);
-    for (let i = 0; i < hover.letters.length; i += 1) {
-      const letter = hover.letters[i]!;
-      const geometry = this.makeGlyph(letter, LETTER_DEPTH);
-      const mesh = new THREE.Mesh(geometry, material);
-      const col = hover.col + i;
-      this.placeFlat(mesh, this.centerX(col, hover.row), -hover.row * CELL_Z);
-      mesh.position.y = height;
-      mesh.userData.cell = { col, row: hover.row };
+
+    for (let i = 0; i < token.letters.length; i += 1) {
+      const letter = token.letters[i]!;
+      const geometry = this.makeGlyph(letter, LETTER_DEPTH * 0.7);
+      const mesh = new THREE.Mesh(geometry, faceMaterial);
+      const ink = this.inkWidth(letter);
+      if (i === 0) {
+        const fit = Math.min(0.82, (width * 0.82) / ink, (depth * 0.8) / this.letterHeight);
+        mesh.scale.set(fit, fit, 1);
+        mesh.rotation.set(-Math.PI / 2, 0, 0);
+        mesh.position.set(cx, height + LETTER_DEPTH * 0.35, cz);
+      } else {
+        const fit = Math.min(0.8, (width * 0.8) / Math.max(ink, 0.08), (pitch * 0.92) / this.letterHeight);
+        mesh.scale.set(fit, fit, 1);
+        const y = height - (i - 0.15) * pitch * lift;
+        mesh.position.set(cx, Math.max(pitch * 0.42 * lift, y), cz + depth / 2 + 0.008);
+        mesh.rotation.set(0, 0, 0);
+      }
+      mesh.userData.cell = { col: token.start + i, row: hover.row };
       mesh.castShadow = true;
-      mesh.receiveShadow = true;
+      mesh.receiveShadow = false;
       this.liftGroup.add(mesh);
     }
   }
 
   private clearLift() {
+    const materials = new Set<THREE.Material>();
     for (const child of [...this.liftGroup.children]) {
       this.liftGroup.remove(child);
       if (child instanceof THREE.Mesh) {
         child.geometry.dispose();
         const material = child.material;
-        if (Array.isArray(material)) material.forEach((item) => item.dispose());
-        else material.dispose();
+        if (Array.isArray(material)) material.forEach((item) => materials.add(item));
+        else materials.add(material);
       }
     }
+    for (const material of materials) material.dispose();
   }
 }
 

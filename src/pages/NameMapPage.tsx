@@ -12,8 +12,8 @@ import type { Exhibit } from '../types/exhibit';
 import './NameMapPage.css';
 
 const ITEMS = EXHIBITS.map((exhibit) => ({ id: exhibit.id, name: exhibit.name }));
-const MIN_ZOOM = 0.55;
-const MAX_ZOOM = 2.2;
+const MIN_ZOOM = 0.5;
+const MAX_ZOOM = 2.4;
 
 type Camera = { x: number; y: number; zoom: number };
 
@@ -26,6 +26,7 @@ export function NameMapPage() {
   const liftRef = useRef(0);
   const foundRef = useRef<Set<string>>(new Set());
   const hoverRef = useRef<FieldWord | null>(null);
+  const hoverColRef = useRef<number | null>(null);
   const dragRef = useRef({
     active: false,
     moved: false,
@@ -67,7 +68,7 @@ export function NameMapPage() {
   const paint = useCallback(() => {
     const scene = sceneRef.current;
     if (!scene) return;
-    scene.render(cameraRef.current, hoverRef.current, liftRef.current);
+    scene.render(cameraRef.current, hoverRef.current, liftRef.current, hoverColRef.current);
   }, []);
 
   useEffect(() => {
@@ -153,6 +154,7 @@ export function NameMapPage() {
     if (!rect || !scene) return null;
     const cell = scene.pick(clientX, clientY, rect);
     if (!cell) return null;
+    hoverColRef.current = cell.col;
     return letterAt(ITEMS, cell.col, cell.row).word;
   };
 
@@ -160,6 +162,7 @@ export function NameMapPage() {
     const prev = hoverRef.current;
     if (prev?.exhibitId === word?.exhibitId && prev?.col === word?.col && prev?.row === word?.row) return;
     hoverRef.current = word;
+    if (!word) hoverColRef.current = null;
     setHoverName(word?.name ?? null);
     if (word) markFound(word);
     tickLift();
