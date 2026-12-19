@@ -75,6 +75,8 @@ export function usableNames(items: NameMapItem[]): Array<NameMapItem & { letters
     .filter((item) => item.letters.length > 0 && item.letters.length <= TILE_COLS);
 }
 
+const tileCache = new WeakMap<NameMapItem[], Map<string, FieldWord[]>>();
+
 export function wordsInTile(
   items: NameMapItem[],
   tileX: number,
@@ -85,35 +87,41 @@ export function wordsInTile(
   if (!usable.length) return [];
   const sx = mod(tileX, SUPER_TILES);
   const sy = mod(tileY, SUPER_TILES);
-  const rand = mulberry32(hashSeed(`${seed}:${sx}:${sy}`));
-  const order = shuffle(usable, rand);
-  const start = Math.floor(rand() * order.length);
-  const words: FieldWord[] = [];
-  const taken = new Set<string>();
-  let placed = 0;
-  for (let n = 0; n < order.length && placed < 7; n += 1) {
-    const item = order[(start + n) % order.length]!;
-    const row = Math.floor(rand() * TILE_ROWS);
-    const maxCol = TILE_COLS - item.letters.length;
-    const col = Math.floor(rand() * (maxCol + 1));
-    let free = true;
-    for (let i = 0; i < item.letters.length; i += 1) {
-      if (taken.has(`${col + i}:${row}`)) {
-        free = false;
-        break;
-      }
-    }
-    if (!free) continue;
-    for (let i = 0; i < item.letters.length; i += 1) taken.add(`${col + i}:${row}`);
-    words.push({
-      exhibitId: item.id,
-      name: item.name,
-      letters: item.letters,
-      col,
-      row,
-    });
-    placed += 1;
+  let byTile = tileCache.get(items);
+  if (!byTile) {
+    byTile = new Map();
+    tileCache.set(items, byTile);
   }
+  const cacheKey = `${seed}:${sx}:${sy}`;
+  const cached = byTile.get(cacheKey);
+  if (cached) return cached;
+
+  const words: FieldWord[] = [];
+  for (let row = 0; row < TILE_ROWS; row += 1) {
+    const rand = mulberry32(hashSeed(`${seed}:${sx}:${sy}:${row}`));
+    const order = shuffle(usable, rand);
+    let col = 0;
+    let cursor = Math.floor(rand() * order.length);
+    let guard = 0;
+    while (col < TILE_COLS && guard < order.length * 3) {
+      guard += 1;
+      const item = order[cursor % order.length]!;
+      cursor += 1;
+      const gap = col === 0 ? 0 : 1;
+      const room = TILE_COLS - col - gap;
+      if (item.letters.length > room) continue;
+      col += gap;
+      words.push({
+        exhibitId: item.id,
+        name: item.name,
+        letters: item.letters,
+        col,
+        row,
+      });
+      col += item.letters.length;
+    }
+  }
+  byTile.set(cacheKey, words);
   return words;
 }
 
@@ -133,10 +141,7 @@ export function letterAt(
       return { letter: word.letters[col - word.col]!, word: { ...word, col: tileX * TILE_COLS + word.col, row: tileY * TILE_ROWS + word.row } };
     }
   }
-  const usable = usableNames(items);
-  const pool = usable.flatMap((item) => item.letters.split(''));
-  const letter = pool[hashSeed(`${seed}:${worldCol}:${worldRow}`) % Math.max(1, pool.length)] || 'X';
-  return { letter, word: null };
+  return { letter: ' ', word: null };
 }
 
 export function findWordNear(

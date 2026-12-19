@@ -8,81 +8,18 @@
 
 .name-map__chrome {
   position: absolute;
-  top: 0.85rem;
-  left: 1rem;
-  right: 1rem;
+  top: 0.7rem;
+  left: 0.85rem;
   z-index: 4;
-  display: flex;
-  justify-content: space-between;
-  gap: 0.8rem;
   pointer-events: none;
 }
 
 .name-map__chrome h1 {
   font-family: 'IBM Plex Sans', sans-serif;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 700;
   letter-spacing: 0;
   color: #1a1714;
-}
-
-.name-map__chrome p,
-.name-map__tools,
-.name-map__hunt {
-  font-family: 'IBM Plex Sans', sans-serif;
-  font-size: 0.72rem;
-  color: #3d3832;
-}
-
-.name-map__tools,
-.name-map__hunt,
-.name-map__dock,
-.name-map__zoom {
-  pointer-events: auto;
-}
-
-.name-map__tools {
-  display: flex;
-  gap: 0.45rem;
-  align-items: start;
-}
-
-.name-map__tools a,
-.name-map__dock a,
-.name-map__dock button,
-.name-map__zoom button,
-.name-map__hunt button {
-  font: inherit;
-  color: #1a1714;
-  background: rgba(247, 243, 236, 0.55);
-  border: 1px solid rgba(40, 32, 24, 0.1);
-  padding: 0.18rem 0.38rem;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-.name-map__tools input {
-  width: min(180px, 42vw);
-  border: 1px solid rgba(40, 32, 24, 0.16);
-  background: rgba(247, 243, 236, 0.9);
-  color: #1a1714;
-  padding: 0.28rem 0.45rem;
-}
-
-.name-map__hunt {
-  position: absolute;
-  top: 3.3rem;
-  left: 1rem;
-  right: 1rem;
-  z-index: 4;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-}
-
-.name-map__hunt button.is-found {
-  background: #1a1714;
-  color: #f4efe8;
 }
 
 .name-map__stage {
@@ -103,63 +40,38 @@
   height: 100%;
 }
 
-.name-map__hover {
+.name-map__fallback {
   position: absolute;
   left: 1rem;
-  bottom: 3.4rem;
+  bottom: 3.2rem;
   margin: 0;
-  font: 600 0.78rem 'IBM Plex Sans', sans-serif;
-  color: #1a1714;
-}
-
-.name-map__zoom {
-  position: absolute;
-  right: 1rem;
-  bottom: 3.3rem;
-  z-index: 4;
-  display: flex;
-  gap: 0.35rem;
+  font: 600 0.85rem 'IBM Plex Sans', sans-serif;
 }
 
 .name-map__dock {
   position: absolute;
-  left: 1rem;
-  right: 1rem;
-  bottom: 0.7rem;
+  left: 0.85rem;
+  right: 0.85rem;
+  bottom: 0.65rem;
   z-index: 4;
   display: flex;
   justify-content: space-between;
   gap: 0.5rem;
 }
 
-.name-map__dock a {
-  background: #ffdd00;
-  border-color: #e2c400;
-  font-weight: 700;
+.name-map__dock a,
+.name-map__dock button {
+  font: 600 0.72rem 'IBM Plex Sans', sans-serif;
+  color: #1a1714;
+  background: rgba(247, 243, 236, 0.35);
+  border: 0;
+  padding: 0.15rem 0.2rem;
+  text-decoration: none;
+  cursor: pointer;
 }
 
-@media (max-width: 720px) {
-  .name-map__chrome {
-    top: 0.55rem;
-    left: 0.6rem;
-    right: 0.6rem;
-  }
-
-  .name-map__hunt {
-    top: 3.6rem;
-    left: 0.6rem;
-    right: 0.6rem;
-  }
-
-  .name-map__zoom {
-    right: 0.6rem;
-    bottom: 3.1rem;
-  }
-
-  .name-map__dock {
-    left: 0.6rem;
-    right: 0.6rem;
-  }
+.name-map__dock a {
+  color: #3a332c;
 }
 
 @media (prefers-reduced-motion: reduce) {
