@@ -6,16 +6,16 @@ import { letterAt, type FieldWord, type NameMapItem } from './nameMap';
 
 const GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
 const WINDOW_COLS = 148;
-const WINDOW_ROWS = 78;
-const MAX_PER_GLYPH = 5200;
-const LETTER_SIZE = 1;
-const LETTER_DEPTH = 0.038;
-const CONDENSE = 0.92;
-const TRACK = -0.128;
-const SPACE = 0.07;
-const ROW_GAP = -0.068;
-const FIELD = '#d4cfc6';
-const FACE = '#f3eee4';
+const WINDOW_ROWS = 96;
+const MAX_PER_GLYPH = 6400;
+const LETTER_SIZE = 0.78;
+const LETTER_DEPTH = 0.04;
+const CONDENSE = 0.96;
+const TRACK = 0.008;
+const SPACE = 0.14;
+const ROW_GAP = 0.022;
+const FIELD = '#d5cfc6';
+const FACE = '#f4eee4';
 const LIFT_TONES = ['#2c4fd4', '#de3b32', '#e09a22'] as const;
 
 export type SceneCamera = { x: number; y: number; zoom: number };
@@ -51,8 +51,9 @@ export class LetterScene {
       geometry.computeBoundingBox();
       const box = geometry.boundingBox!;
       const ink = Math.max(0.08, box.max.x - box.min.x);
+      const advance = Math.max(0.08, ink + TRACK);
       this.inkWidths.set(glyph, ink);
-      this.advances.set(glyph, Math.max(0.06, ink + TRACK));
+      this.advances.set(glyph, advance);
       if (glyph === 'H') {
         this.letterHeight = box.max.y - box.min.y;
         this.cellZ = this.letterHeight + ROW_GAP;
@@ -66,13 +67,13 @@ export class LetterScene {
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
 
-    this.camera = new THREE.PerspectiveCamera(32, 1, 0.1, 420);
-    this.scene.fog = new THREE.Fog(FIELD, 36, 92);
+    this.camera = new THREE.PerspectiveCamera(28, 1, 0.1, 320);
+    this.scene.fog = new THREE.Fog(FIELD, 46, 104);
     this.scene.background = new THREE.Color(FIELD);
 
-    const hemi = new THREE.HemisphereLight('#fffdf8', '#9e978e', 0.95);
+    const hemi = new THREE.HemisphereLight('#fffdf8', '#b3aba1', 1.05);
     this.scene.add(hemi);
-    this.key = new THREE.DirectionalLight('#fffaf4', 2.25);
+    this.key = new THREE.DirectionalLight('#fffaf4', 2.15);
     this.key.position.set(-16, 9, 5);
     this.key.castShadow = true;
     this.key.shadow.mapSize.set(2048, 2048);
@@ -92,7 +93,7 @@ export class LetterScene {
 
     this.ground = new THREE.Mesh(
       new THREE.PlaneGeometry(640, 640),
-      new THREE.MeshStandardMaterial({ color: '#b7b1a8', roughness: 0.96, metalness: 0 }),
+      new THREE.MeshStandardMaterial({ color: '#c8c1b6', roughness: 0.94, metalness: 0 }),
     );
     this.ground.rotation.x = -Math.PI / 2;
     this.ground.position.y = -0.002;
@@ -101,7 +102,7 @@ export class LetterScene {
 
     const face = new THREE.MeshStandardMaterial({
       color: FACE,
-      roughness: 0.72,
+      roughness: 0.58,
       metalness: 0,
     });
     for (const glyph of GLYPHS) {
@@ -231,16 +232,16 @@ export class LetterScene {
     const col = Math.round(cam.x);
     const target = new THREE.Vector3(this.centerX(col, row), 0.02, -cam.y * this.cellZ);
     const pull = 1 / zoom;
-    this.camera.position.set(target.x + 0.52 * pull, 4.15 * pull, target.z + 7.05 * pull);
-    this.camera.lookAt(target.x - 0.1, 0.35, target.z - 1.35);
+    this.camera.position.set(target.x + 1.42 * pull, 10.55 * pull, target.z + 3.95 * pull);
+    this.camera.lookAt(target.x - 0.4, 0.02, target.z - 1.95);
     this.ground.position.x = target.x;
     this.ground.position.z = target.z;
-    this.key.position.set(target.x - 13, 6.8, target.z + 2.6);
-    this.key.target.position.set(target.x + 2.2, 0, target.z - 0.8);
+    this.key.position.set(target.x - 12, 13.5, target.z + 4.6);
+    this.key.target.position.set(target.x + 0.4, 0, target.z - 0.6);
     this.key.target.updateMatrixWorld();
     if (this.scene.fog instanceof THREE.Fog) {
-      this.scene.fog.near = 32 * pull;
-      this.scene.fog.far = 84 * pull;
+      this.scene.fog.near = 44 * pull;
+      this.scene.fog.far = 108 * pull;
     }
   }
 
@@ -267,8 +268,8 @@ export class LetterScene {
     const originRow = Math.round(cam.y);
     const token = hover ? this.tokenSpan(hover, this.hoverCol ?? hover.col) : null;
 
-    for (let row = originRow - 22; row < originRow - 22 + WINDOW_ROWS; row += 1) {
-      for (let col = originCol - 58; col < originCol - 58 + WINDOW_COLS; col += 1) {
+    for (let row = originRow - 18; row < originRow - 18 + WINDOW_ROWS; row += 1) {
+      for (let col = originCol - 64; col < originCol - 64 + WINDOW_COLS; col += 1) {
         const cell = letterAt(this.items, col, row);
         if (cell.letter === ' ') continue;
         const lifted =
@@ -315,9 +316,13 @@ export class LetterScene {
       metalness: 0.02,
     });
     const widest = Math.max(...token.letters.split('').map((letter) => this.inkWidth(letter)));
-    const width = Math.max(0.32, widest * 0.9);
-    const depth = this.letterHeight * 0.94;
-    const pitch = Math.min(this.letterHeight * 0.48, width * 0.92);
+    const width = Math.max(0.28, widest * 0.98);
+    const depth = this.letterHeight * 0.92;
+    const pitch = Math.min(
+      this.letterHeight * 0.5,
+      width * 0.92,
+      (this.letterHeight * 3.35) / Math.max(1, token.letters.length),
+    );
     const height = Math.max(0.12, token.letters.length * pitch * lift);
     const start = this.leftEdge(token.start, hover.row);
     const end = this.leftEdge(token.start + token.letters.length, hover.row);
@@ -336,12 +341,12 @@ export class LetterScene {
       const mesh = new THREE.Mesh(geometry, faceMaterial);
       const ink = this.inkWidth(letter);
       if (i === 0) {
-        const fit = Math.min(0.82, (width * 0.82) / ink, (depth * 0.8) / this.letterHeight);
+        const fit = Math.min(0.78, (width * 0.74) / ink, (depth * 0.74) / this.letterHeight);
         mesh.scale.set(fit, fit, 1);
         mesh.rotation.set(-Math.PI / 2, 0, 0);
         mesh.position.set(cx, height + LETTER_DEPTH * 0.35, cz);
       } else {
-        const fit = Math.min(0.8, (width * 0.8) / Math.max(ink, 0.08), (pitch * 0.92) / this.letterHeight);
+        const fit = Math.min(0.76, (width * 0.72) / Math.max(ink, 0.08), (pitch * 0.88) / this.letterHeight);
         mesh.scale.set(fit, fit, 1);
         const y = height - (i - 0.15) * pitch * lift;
         mesh.position.set(cx, Math.max(pitch * 0.42 * lift, y), cz + depth / 2 + 0.008);
