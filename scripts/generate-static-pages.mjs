@@ -108,7 +108,6 @@ async function main() {
     `${SITE}/credits`,
     `${SITE}/privacy`,
     `${SITE}/timeline`,
-    `${SITE}/names`,
     `${SITE}/memories`,
     `${SITE}/remember`,
     `${SITE}/rooms`,

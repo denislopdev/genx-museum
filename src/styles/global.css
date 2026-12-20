@@ -119,21 +119,6 @@ h3 {
   padding: 1.25rem 0 calc(3rem + var(--safe-bottom));
 }
 
-.app-shell--map .main {
-  width: 100%;
-  margin: 0;
-  padding: 0;
-}
-
-body.is-letter-wall {
-  background: #d5cfc6;
-  color: #1a1714;
-}
-
-body.is-letter-wall::before {
-  display: none;
-}
-
 .btn {
   appearance: none;
   border: 1px solid var(--line);

@@ -6,7 +6,6 @@ import './Header.css';
 
 const links = [
   { to: '/', label: 'Explore', end: true },
-  { to: '/names', label: 'Names' },
   { to: '/timeline', label: 'Time Machine' },
   { to: '/memories', label: 'My Memories' },
   { to: '/remember', label: 'Remember' },
@@ -21,10 +20,9 @@ function activeCategoryFromPath(pathname: string): CategoryId | undefined {
 export function Header() {
   const location = useLocation();
   const activeCategory = activeCategoryFromPath(location.pathname);
-  const compact = location.pathname === '/names' || location.pathname === '/names/';
 
   return (
-    <header className={compact ? 'site-header site-header--compact' : 'site-header'}>
+    <header className="site-header">
       <div className="site-header__inner">
         <Link to="/" className="brand" aria-label={`${SITE_TITLE} home`}>
           <span className="brand__title">{SITE_TITLE}</span>
@@ -43,16 +41,14 @@ export function Header() {
           ))}
         </nav>
       </div>
-      {compact ? null : (
-        <div className="site-header__photos">
-          <CategoryPhotoNav
-            mode="link"
-            activeId={activeCategory}
-            size="sm"
-            label="Browse museum categories as photos"
-          />
-        </div>
-      )}
+      <div className="site-header__photos">
+        <CategoryPhotoNav
+          mode="link"
+          activeId={activeCategory}
+          size="sm"
+          label="Browse museum categories as photos"
+        />
+      </div>
     </header>
   );
 }
