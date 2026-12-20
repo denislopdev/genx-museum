@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Sans:wght@400;500;600&family=Special+Elite&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=IBM+Plex+Sans:wght@400;500;600&family=Special+Elite&display=swap');
 
 :root {
   --bg-deep: #140f0c;
@@ -117,6 +117,21 @@ h3 {
   width: min(1180px, calc(100% - 2rem));
   margin: 0 auto;
   padding: 1.25rem 0 calc(3rem + var(--safe-bottom));
+}
+
+.app-shell--map .main {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body.is-letter-wall {
+  background: #d5cfc6;
+  color: #1a1714;
+}
+
+body.is-letter-wall::before {
+  display: none;
 }
 
 .btn {
