@@ -10,11 +10,7 @@ export function PrivacyPage() {
         There is no account system and no server-side personal collection. Clearing site data in your
         browser removes your local memories.
       </p>
-      <p>
-        The Name Map keeps visit counts in this browser and, on the public site, adds anonymous
-        totals through the free Abacus counter used by the KeySpace 3D statistics page. No visit
-        numbers are invented. Buy me a coffee opens Denis Lop’s public page.
-      </p>
+      <p>Buy me a coffee opens Denis Lop’s public page.</p>
       <p>
         Social share buttons open third-party sites (Facebook, WhatsApp, Telegram) or use the
         browser&apos;s native share sheet. Those services have their own privacy policies.
