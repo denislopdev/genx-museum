@@ -1,4 +1,4 @@
-import { Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { HomePage } from './pages/HomePage';
@@ -19,6 +19,8 @@ export default function App() {
       <main className="main">
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/names" element={<Navigate to="/" replace />} />
+          <Route path="/names/" element={<Navigate to="/" replace />} />
           <Route path="/category/:categoryId" element={<CategoryPage />} />
           <Route path="/timeline" element={<TimelinePage />} />
           <Route path="/exhibit/:slug" element={<ExhibitPage />} />
